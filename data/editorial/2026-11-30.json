@@ -1,0 +1,158 @@
+{
+  "schema_version": 1,
+  "edition_date": "2026-11-30",
+  "generated_at": "2026-11-30T08:03:19+09:00",
+  "window_start": "2026-11-29T08:00:00+09:00",
+  "window_end": "2026-11-30T08:03:19+09:00",
+  "lead": "スペイン総選挙で政権交代の可能性が高まり、中東ではサウジアラビアを巡る緊張が続く。OPECプラスの政策協議にも不透明感が残る。国内ではNHK文化センターの大規模な個人情報漏えいが報じられ、交通安全や野生動物被害も課題となった。",
+  "sections": [
+    {
+      "id": "international",
+      "name": "外交・国際情勢",
+      "importance": 5,
+      "items": [
+        {
+          "id": "international-001",
+          "title": "スペイン総選挙、サンチェス首相が敗北認める",
+          "summary": "29日の総選挙でサンチェス首相が敗北を認めたとEFE通信が報じ、政権交代に向けた連立交渉が焦点となった。",
+          "importance": 5,
+          "event_date": "2026-11-29",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/europe/spains-pm-sanchez-concedes-defeat-election-efe-reports-2026-11-29/"
+            }
+          ]
+        },
+        {
+          "id": "international-002",
+          "title": "パキスタン軍、サウジアラビアへの部隊派遣を公表",
+          "summary": "パキスタン軍は既存の防衛協力枠組みに基づく部隊派遣を29日に公表した。",
+          "importance": 4,
+          "event_date": "2026-11-29",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/asia-pacific/pakistan-deploys-troops-saudi-arabia-army-says-2026-11-29/"
+            }
+          ]
+        },
+        {
+          "id": "international-003",
+          "title": "フーシ派、サウジの港湾・ガス施設への攻撃を主張",
+          "summary": "フーシ派が攻撃を主張したが、サウジ当局による確認は報道時点で得られていない。",
+          "importance": 4,
+          "event_date": "2026-11-29",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/middle-east/houthis-threaten-saudi-red-sea-ports-after-coalition-calls-ras-isa-evacuation-2026-11-29/"
+            }
+          ]
+        },
+        {
+          "id": "international-004",
+          "title": "フィリピン副大統領、弾劾裁判で証言へ",
+          "summary": "ドゥテルテ副大統領が弾劾裁判で証言する予定だと弁護士が明らかにした。",
+          "importance": 4,
+          "event_date": "2026-11-29",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/asia-pacific/philippines-vp-duterte-testify-her-impeachment-trial-lawyer-says-2026-11-29/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "energy",
+      "name": "環境・エネルギー",
+      "importance": 5,
+      "items": [
+        {
+          "id": "energy-001",
+          "title": "OPECプラス、2027年の重要決定で進展せず",
+          "summary": "産油国間の意見の隔たりから、2027年の生産政策に関する重要な決定が進展しなかったと報じられた。",
+          "importance": 5,
+          "event_date": "2026-11-29",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/business/energy/opec-set-keep-oil-output-unchanged-iran-war-capacity-rifts-persist-2026-11-29/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "technology",
+      "name": "科学・AI・技術",
+      "importance": 4,
+      "items": [
+        {
+          "id": "technology-001",
+          "title": "NHK文化センター、約121万人分の情報漏えいの可能性",
+          "summary": "同社はサイトへの不正アクセスにより受講者の氏名や住所などが漏えいしたと発表し、対象は約121万人分に上る可能性がある。",
+          "importance": 4,
+          "event_date": "2026-11-29",
+          "sources": [
+            {
+              "name": "共同通信・琉球新報",
+              "url": "https://ryukyushimpo.jp/kyodo/entry-5620635.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "society",
+      "name": "教育・労働・人口・文化・その他社会",
+      "importance": 3,
+      "items": [
+        {
+          "id": "society-001",
+          "title": "東京外環道で死亡事故、上下方向の通行止め",
+          "summary": "千葉県松戸市付近の事故でバイクの男性が死亡し、内外回りの通行止めが報じられた。",
+          "importance": 3,
+          "event_date": "2026-11-29",
+          "sources": [
+            {
+              "name": "テレビ朝日",
+              "url": "https://news.tv-asahi.co.jp/news_society/articles/000551444.html"
+            }
+          ]
+        },
+        {
+          "id": "society-002",
+          "title": "静岡市街地でイノシシによる負傷者7人",
+          "summary": "静岡市で7人が負傷し、千葉県でもイノシシ被害が過去最悪のペースと報じられた。",
+          "importance": 3,
+          "event_date": "2026-11-29",
+          "sources": [
+            {
+              "name": "テレビ朝日",
+              "url": "https://news.tv-asahi.co.jp/news_society/articles/000551447.html"
+            }
+          ]
+        },
+        {
+          "id": "society-003",
+          "title": "三軒茶屋の傷害致死事件で容疑者逮捕",
+          "summary": "警視庁は男性が死亡した事件で29日に傷害致死容疑の男を逮捕した。",
+          "importance": 3,
+          "event_date": "2026-11-29",
+          "sources": [
+            {
+              "name": "テレビ朝日",
+              "url": "https://news.tv-asahi.co.jp/news_society/articles/000551420.html"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "warnings": [
+    "国内政治・行政、国内経済・産業、金融・企業、不動産、医療・公衆衛生は対象期間の独立した記事を十分確認できなかった。一次資料との照合は限定的。海外記事は現地日付。"
+  ]
+}
