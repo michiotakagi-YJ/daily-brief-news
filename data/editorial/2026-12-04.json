@@ -1,0 +1,218 @@
+{
+  "schema_version": 1,
+  "edition_date": "2026-12-04",
+  "generated_at": "2026-12-04T07:55:19+09:00",
+  "window_start": "2026-12-03T08:00:00+09:00",
+  "window_end": "2026-12-04T07:55:19+09:00",
+  "lead": "国内ではガソリン補助金の縮小と消費減税の審議が進み、日米財務相は為替協力を再確認した。米国ではサービス業の景況改善と新規失業保険申請の減少が報じられた。技術分野では暗号方式の移行、医療では経口肥満症治療薬の承認手続きが注目される。",
+  "sections": [
+    {
+      "id": "politics",
+      "name": "国内政治・法改正・行政",
+      "importance": 4,
+      "items": [
+        {
+          "id": "politics-001",
+          "title": "関文科相の続投方針を官房長官が表明",
+          "summary": "政治資金パーティー問題で与党内から辞任論が出る中、官房長官は引き続き説明を求める姿勢を示した。",
+          "importance": 4,
+          "event_date": "2026-12-03",
+          "sources": [
+            {
+              "name": "FNN",
+              "url": "https://www.fnn.jp/articles/-/1164241"
+            }
+          ]
+        },
+        {
+          "id": "politics-002",
+          "title": "消費減税の審議再開、追加支援も検討",
+          "summary": "片山財務相は減税効果が不十分な場合の対応に言及し、中低所得世帯への給付案も検討されている。",
+          "importance": 4,
+          "event_date": "2026-12-03",
+          "sources": [
+            {
+              "name": "テレビ朝日",
+              "url": "https://news.tv-asahi.co.jp/news_politics/articles/900205799.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "economy",
+      "name": "国内経済・産業",
+      "importance": 4,
+      "items": [
+        {
+          "id": "economy-001",
+          "title": "ガソリン補助金の段階的縮小開始",
+          "summary": "財政負担を背景に補助金を縮小し、全国平均小売価格を月内に175円程度とする方針。",
+          "importance": 4,
+          "event_date": "2026-12-03",
+          "sources": [
+            {
+              "name": "テレビ朝日",
+              "url": "https://news.tv-asahi.co.jp/news_politics/articles/000552563.html"
+            }
+          ]
+        },
+        {
+          "id": "economy-002",
+          "title": "日本カー・オブ・ザ・イヤーに日産エルグランド",
+          "summary": "最終候補10台中6台を電気自動車が占める中、全面改良された日産のミニバンが選ばれた。",
+          "importance": 3,
+          "event_date": "2026-12-03",
+          "sources": [
+            {
+              "name": "テレビ朝日",
+              "url": "https://news.tv-asahi.co.jp/news_economy/articles/000552532.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "name": "金融・企業",
+      "importance": 5,
+      "items": [
+        {
+          "id": "finance-001",
+          "title": "日米財務相、円安を受け為替協力を再確認",
+          "summary": "日米財務相が為替市場に関する協力を再確認した。",
+          "importance": 5,
+          "event_date": "2026-12-03",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/business/japans-katayama-us-treasurys-bessent-hold-online-meeting-thursday-source-says-2026-12-03/"
+            }
+          ]
+        },
+        {
+          "id": "finance-002",
+          "title": "米サービス業景況指数が55.8に上昇",
+          "summary": "11月のISMサービス業指数は前月54.5から上昇し、新規受注も2021年12月以来の高水準となった。",
+          "importance": 4,
+          "event_date": "2026-12-03",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/business/us-services-sector-activity-rises-november-orders-jump-near-five-year-high-2026-12-03/"
+            }
+          ]
+        },
+        {
+          "id": "finance-003",
+          "title": "インドJSW、中国技術を活用した自社ブランド車を発表",
+          "summary": "インドの企業グループJSWが中国の技術を活用して自社ブランドの自動車を投入した。",
+          "importance": 3,
+          "event_date": "2026-12-03",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/china/indias-jsw-launches-own-brand-car-leveraging-chinese-technology-2026-12-03/"
+            }
+          ]
+        },
+        {
+          "id": "finance-004",
+          "title": "エールフランスKLM、グループ名変更へ",
+          "summary": "航空大手がAravel Groupへの名称変更を発表した。",
+          "importance": 3,
+          "event_date": "2026-12-03",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/business/air-france-klm-change-name-aravel-group-2026-12-03/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "science",
+      "name": "科学・AI・技術",
+      "importance": 4,
+      "items": [
+        {
+          "id": "science-001",
+          "title": "米NSAと技術企業、暗号方式の移行を呼びかけ",
+          "summary": "AIの進歩によって量子計算機への備えの緊急性が増しているとして、先進的な暗号方式への移行を促した。",
+          "importance": 4,
+          "event_date": "2026-12-03",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/business/retail-consumer/us-tech-companies-tell-organizations-migrate-advanced-encryption-as-soon-2026-12-03/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "health",
+      "name": "医療・公衆衛生",
+      "importance": 4,
+      "items": [
+        {
+          "id": "health-001",
+          "title": "国内初の経口GLP-1肥満症治療薬の承認を部会が了承",
+          "summary": "厚労省の専門部会がフォンデイオの製造販売を了承し、適正使用策も議論した。正式承認とは区別が必要。",
+          "importance": 4,
+          "event_date": "2026-12-03",
+          "sources": [
+            {
+              "name": "FNN",
+              "url": "https://www.fnn.jp/articles/-/1164473"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "energy",
+      "name": "環境・エネルギー",
+      "importance": 4,
+      "items": [
+        {
+          "id": "energy-001",
+          "title": "原油価格が約2ドル下落",
+          "summary": "湾岸地域の船舶被害による供給懸念と供給増加の見通しが交錯する中、原油価格は下落した。",
+          "importance": 4,
+          "event_date": "2026-12-03",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/business/energy/oil-rises-third-day-gulf-shipping-attacks-increase-supply-worries-2026-12-03/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "society",
+      "name": "教育・労働・人口・文化・その他社会",
+      "importance": 4,
+      "items": [
+        {
+          "id": "society-001",
+          "title": "米新規失業保険申請18.1万件、1969年以来の低水準",
+          "summary": "週間新規申請は1万件減少した一方、継続受給件数は173万件に増加した。",
+          "importance": 4,
+          "event_date": "2026-12-03",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/us/us-weekly-jobless-claims-decline-further-2026-12-03/"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "warnings": [
+    "不動産・外交の独立記事は十分に検証できず未掲載。一次資料との照合および一部記事の厳密な掲載時刻確認は限定的。生成時刻は実行開始時刻を使用。"
+  ]
+}
