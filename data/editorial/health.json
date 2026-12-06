@@ -1,21 +1,13 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-06T23:52:45+09:00",
-  "expected_date": "2026-12-06",
+  "checked_at": "2026-12-07T07:10:21+09:00",
+  "expected_date": "2026-12-07",
   "last_published": {
     "date": "2026-12-06",
     "count": 13
   },
-  "current_day_present": true,
+  "current_day_present": false,
   "invalid_editions": [],
-  "attempt": {
-    "schema_version": 1,
-    "date": "2026-12-06",
-    "source": "chatgpt_scheduled_task",
-    "status": "published",
-    "started_at": "2026-12-06T08:02:22+09:00",
-    "published_commit_sha": "85e2f7f322a2d8eee0e466653c7b1d07df4436fc",
-    "published_at": "2026-12-05T23:03:14.711Z"
-  },
-  "status": "ready"
+  "attempt": null,
+  "status": "awaiting_edition"
 }
