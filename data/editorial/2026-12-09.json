@@ -1,0 +1,309 @@
+{
+  "schema_version": 1,
+  "edition_date": "2026-12-09",
+  "generated_at": "2026-12-09T08:01:48+09:00",
+  "window_start": "2026-12-08T08:00:00+09:00",
+  "window_end": "2026-12-09T08:01:48+09:00",
+  "lead": "国内ではGDPの下方修正と実質賃金の伸び鈍化が報じられ、医療費負担や出産費用の制度見直しも進む。海外ではドイツの州政権の変化、EUの巨大IT企業規制、AI関連輸入による米貿易赤字への影響が注目される。",
+  "sections": [
+    {
+      "id": "politics",
+      "name": "国内政治・法改正・行政",
+      "importance": 4,
+      "items": [
+        {
+          "id": "politics-001",
+          "title": "高齢者医療の3割負担対象拡大を検討",
+          "summary": "自民・維新が高齢者の医療費自己負担の対象拡大を検討している。",
+          "importance": 4,
+          "event_date": "2026-12-08",
+          "sources": [
+            {
+              "name": "テレビ朝日",
+              "url": "https://news.tv-asahi.co.jp/news_politics/articles/900206218.html"
+            }
+          ]
+        },
+        {
+          "id": "politics-002",
+          "title": "東京の税収を地方へ再配分する仕組みの拡充を検討",
+          "summary": "政府・与党が自治体間の税収格差への対応を検討している。",
+          "importance": 4,
+          "event_date": "2026-12-08",
+          "sources": [
+            {
+              "name": "ANN",
+              "url": "https://www.kfb.co.jp/news/ann?category=3&id=000512528"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "economy",
+      "name": "国内経済・産業",
+      "importance": 5,
+      "items": [
+        {
+          "id": "economy-001",
+          "title": "7～9月期GDP、年率0.8％減に下方修正",
+          "summary": "内閣府の二次速報で実質GDPの年率換算成長率が下方修正された。",
+          "importance": 5,
+          "event_date": "2026-12-08",
+          "sources": [
+            {
+              "name": "共同通信",
+              "url": "https://www.kumanichi.com/news/zenkoku/main?page=15"
+            },
+            {
+              "name": "内閣府",
+              "url": "https://www.esri.cao.go.jp/jp/sna/news/index.html"
+            }
+          ]
+        },
+        {
+          "id": "economy-002",
+          "title": "10月実質賃金0.9％増、伸び鈍化",
+          "summary": "毎月勤労統計速報で実質賃金は前年同月比プラスを維持したが伸びが縮小した。",
+          "importance": 4,
+          "event_date": "2026-12-08",
+          "sources": [
+            {
+              "name": "共同通信",
+              "url": "https://www.kumanichi.com/news/zenkoku/main?page=15"
+            },
+            {
+              "name": "厚生労働省",
+              "url": "https://www.mhlw.go.jp/stf/houdou/houdou_list_202612.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "name": "金融・企業",
+      "importance": 4,
+      "items": [
+        {
+          "id": "finance-001",
+          "title": "米貿易赤字、AI関連輸入が圧力",
+          "summary": "AI関連の輸入増加が米国の貿易赤字を押し上げる要因となっている。",
+          "importance": 4,
+          "event_date": "2026-12-08",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/business/us-trade-deficit-widens-october-imports-surge-record-high-2026-12-08/"
+            }
+          ]
+        },
+        {
+          "id": "finance-002",
+          "title": "ブラジルのMottu、評価額12億ドルに",
+          "summary": "二輪車レンタル・金融サービス企業MottuがUberの関与する資金調達でユニコーンとなった。",
+          "importance": 3,
+          "event_date": "2026-12-08",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/business/finance/brazil-gains-new-unicorn-uber-backed-funding-values-mottu-12-billion-2026-12-08/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "realestate",
+      "name": "不動産・住宅・建設",
+      "importance": 3,
+      "items": [
+        {
+          "id": "realestate-001",
+          "title": "大阪マルビル跡地で高さ190メートルの新ビル着工",
+          "summary": "大阪・梅田で旧ビルの名称を継承する新ビルの起工式が行われた。",
+          "importance": 3,
+          "event_date": "2026-12-08",
+          "sources": [
+            {
+              "name": "朝日新聞",
+              "url": "https://smart.asahi.com/v/article/ASVD821M7VD8PLFA00FM.php"
+            }
+          ]
+        },
+        {
+          "id": "realestate-002",
+          "title": "マンション長寿命化モデル事業の採択決定",
+          "summary": "国交省が老朽マンションの長寿命化を進めるモデル事業の第3回採択を発表した。",
+          "importance": 3,
+          "event_date": "2026-12-08",
+          "sources": [
+            {
+              "name": "国土交通省",
+              "url": "https://www.mlit.go.jp/report/press/jutaku_news.html"
+            }
+          ]
+        },
+        {
+          "id": "realestate-003",
+          "title": "大阪・河内長野の無許可造成、停止命令へ",
+          "summary": "大阪府が5000平方メートル超の無許可造成に対し停止命令を出す方針を示した。",
+          "importance": 3,
+          "event_date": "2026-12-08",
+          "sources": [
+            {
+              "name": "共同通信",
+              "url": "https://kumanichi.com/articles/2066493"
+            },
+            {
+              "name": "関西テレビ",
+              "url": "https://www.fnn.jp/articles/-/1167235"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "name": "外交・国際情勢",
+      "importance": 5,
+      "items": [
+        {
+          "id": "world-001",
+          "title": "ドイツでAfDの州首相選出、戦後初",
+          "summary": "ザクセン・アンハルト州議会でAfD候補が州首相に選ばれた。",
+          "importance": 5,
+          "event_date": "2026-12-08",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/germanys-far-right-afd-party-bids-win-power-saxony-anhalt-2026-12-08/"
+            }
+          ]
+        },
+        {
+          "id": "world-002",
+          "title": "ポーランド首相、中国主席とウクライナ・貿易を協議",
+          "summary": "トゥスク首相が北京で習近平主席と会談した。",
+          "importance": 4,
+          "event_date": "2026-12-08",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/china/polands-tusk-raises-ukraine-trade-with-chinas-xi-beijing-talks-2026-12-08/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "technology",
+      "name": "科学・AI・技術",
+      "importance": 5,
+      "items": [
+        {
+          "id": "technology-001",
+          "title": "EU、AmazonとMicrosoftにゲートキーパー規制への対応要求",
+          "summary": "EUが両社にデジタル市場のゲートキーパー規制への対応を求めた。",
+          "importance": 5,
+          "event_date": "2026-12-08",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/amazon-microsoft-ordered-comply-with-eus-big-tech-gatekeeper-rules-2026-12-08/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "health",
+      "name": "医療・公衆衛生",
+      "importance": 4,
+      "items": [
+        {
+          "id": "health-001",
+          "title": "出産無償化、分娩基本単価55万円で調整",
+          "summary": "厚労省が分娩費用の制度設計を調整している。",
+          "importance": 4,
+          "event_date": "2026-12-08",
+          "sources": [
+            {
+              "name": "ANN",
+              "url": "https://www.kfb.co.jp/news/ann?category=3&id=000512528"
+            }
+          ]
+        },
+        {
+          "id": "health-002",
+          "title": "新宿レディースクリニック会が破産手続き",
+          "summary": "東京・埼玉で4施設を運営していた医療法人が破産手続きに入り、患者への影響が生じている。",
+          "importance": 3,
+          "event_date": "2026-12-08",
+          "sources": [
+            {
+              "name": "FNN",
+              "url": "https://www.fnn.jp/articles/-/1167508"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "environment",
+      "name": "環境・エネルギー",
+      "importance": 4,
+      "items": [
+        {
+          "id": "environment-001",
+          "title": "原油価格反発、ブレント90.75ドル",
+          "summary": "中東の供給懸念と景気不安が交錯し、ブレント原油は90.75ドルで取引を終えた。",
+          "importance": 4,
+          "event_date": "2026-12-08",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/business/energy/oil-extends-decline-surplus-concern-outweighs-hormuz-shipping-risk-2026-12-08/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "society",
+      "name": "教育・労働・人口・文化・その他社会",
+      "importance": 4,
+      "items": [
+        {
+          "id": "society-001",
+          "title": "京都市バス、市民と市外利用者の二重運賃条例可決",
+          "summary": "京都市議会が市民200円、市外利用者360円とする運賃制度の条例を可決した。",
+          "importance": 4,
+          "event_date": "2026-12-08",
+          "sources": [
+            {
+              "name": "共同通信",
+              "url": "https://www.kumanichi.com/news/zenkoku/main?page=15"
+            }
+          ]
+        },
+        {
+          "id": "society-002",
+          "title": "米労働生産性、7～9月期を上方修正",
+          "summary": "米国の第3四半期労働生産性が大幅に上方修正された。",
+          "importance": 4,
+          "event_date": "2026-12-08",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/business/us-third-quarter-worker-productivity-revised-sharply-higher-2026-12-08/"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "warnings": [
+    "一部の出典は日付付きニュース一覧であり個別本文との照合は未実施。海外報道の厳密な掲載時刻は未確認。発生日は発表・報道日を含む。generated_atは実行開始時刻。網羅性には限界がある。"
+  ]
+}
