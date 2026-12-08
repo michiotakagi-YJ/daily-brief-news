@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-09T08:02:53.727903+09:00",
+  "updated_at": "2026-12-09T08:03:40.062136+09:00",
   "days": [
     {
       "date": "2026-12-09",
-      "count": 470,
+      "count": 487,
       "importance_A": 5,
-      "importance_B": 454
+      "importance_B": 471
     },
     {
       "date": "2026-12-08",
@@ -361,5 +361,5 @@
   "sources_failed": [
     "impress_crypto"
   ],
-  "new_items": 400
+  "new_items": 17
 }
