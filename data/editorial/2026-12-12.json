@@ -1,0 +1,306 @@
+{
+  "schema_version": 1,
+  "edition_date": "2026-12-12",
+  "generated_at": "2026-12-12T07:55:44+09:00",
+  "window_start": "2026-12-11T08:00:00+09:00",
+  "window_end": "2026-12-12T07:55:44+09:00",
+  "lead": "国内では防衛費の大幅増額方針と消費減税法案の採決日程が焦点となった。医療費負担や大学研究支援、就職活動日程にも制度変更の動きがある。金融市場ではAI投資に伴う信用リスクが意識され、技術分野ではAIの安全性や情報セキュリティに関する報道が続いた。国土交通省は不動産価格指数を公表した。",
+  "sections": [
+    {
+      "id": "politics",
+      "name": "国内政治・法改正・行政",
+      "importance": 5,
+      "items": [
+        {
+          "id": "politics-001",
+          "title": "防衛費5年間で66.3兆円、法人課税も検討",
+          "summary": "首相は2027年度からの5年間の防衛費を66.3兆円程度とする方針を示し、追加財源の一部について法人課税を含め検討する。",
+          "importance": 5,
+          "event_date": "2026-12-11",
+          "sources": [
+            {
+              "name": "テレビ朝日",
+              "url": "https://news.tv-asahi.co.jp/news_politics/articles/000554630.html"
+            }
+          ]
+        },
+        {
+          "id": "politics-002",
+          "title": "消費減税法案、14日に参院本会議採決へ",
+          "summary": "参院委員会で否決された消費減税法案は14日に本会議で採決される予定で、国会会期は23日まで延長された。",
+          "importance": 5,
+          "event_date": "2026-12-11",
+          "sources": [
+            {
+              "name": "共同通信",
+              "url": "https://www.kumanichi.com/news/zenkoku/main?page=10"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "economy",
+      "name": "国内経済・産業",
+      "importance": 3,
+      "items": [
+        {
+          "id": "economy-001",
+          "title": "秩父鉄道が運賃上限引き上げを申請",
+          "summary": "2027年春の改定を目指し、通学定期の増収率を31.6％と見込む一方、小児IC運賃は100円均一とする案を示した。",
+          "importance": 3,
+          "event_date": "2026-12-11",
+          "sources": [
+            {
+              "name": "Tokyo Brief",
+              "url": "https://tokyobrief.com/jp/articles/chichibu-railway-fare-ceiling-application-school-passes"
+            }
+          ]
+        },
+        {
+          "id": "economy-002",
+          "title": "東京湾アクアラインの時間帯別料金見直し",
+          "summary": "国土交通省は2027年4月からETC時間帯別料金の社会実験を継続しつつ料金を変更すると発表した。",
+          "importance": 3,
+          "event_date": "2026-12-11",
+          "sources": [
+            {
+              "name": "国土交通省",
+              "url": "https://www.mlit.go.jp/report/press/road01_hh_002179.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "name": "金融・企業",
+      "importance": 4,
+      "items": [
+        {
+          "id": "finance-001",
+          "title": "楽天証券、情報流出を受け顧客に2千円",
+          "summary": "共同通信は271万件の情報流出を受けた顧客対応として2千円の支払いを報じた。",
+          "importance": 4,
+          "event_date": "2026-12-11",
+          "sources": [
+            {
+              "name": "共同通信",
+              "url": "https://www.kumanichi.com/news/zenkoku/main?page=10"
+            }
+          ]
+        },
+        {
+          "id": "finance-002",
+          "title": "AI関連資金調達拡大で信用市場に警戒感",
+          "summary": "米低格付け社債のスプレッドが3カ月で117bp拡大し、資金調達競争や金利上昇が信用市場の負担となっていると報じられた。",
+          "importance": 4,
+          "event_date": "2026-12-11",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/legal/transactional/ai-debt-binge-is-starting-rattle-credit-markets-2026-12-11/"
+            }
+          ]
+        },
+        {
+          "id": "finance-003",
+          "title": "米株、ナスダックとS&P500が反発",
+          "summary": "技術株の売りが一服し、原油価格の下落も重なるなか両指数が上昇して取引を終えた。",
+          "importance": 3,
+          "event_date": "2026-12-11",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/business/us-stock-futures-inch-lower-after-ai-rate-hike-bets-drive-selloff-2026-12-11/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "realestate",
+      "name": "不動産・住宅・建設",
+      "importance": 4,
+      "items": [
+        {
+          "id": "realestate-001",
+          "title": "住宅価格指数1.9％低下、商業用0.4％上昇",
+          "summary": "国土交通省が8月の住宅価格指数と第2四半期の商業用不動産価格指数を公表した。住宅は前月比、商業用は前期比。",
+          "importance": 4,
+          "event_date": "2026-12-11",
+          "sources": [
+            {
+              "name": "国土交通省",
+              "url": "https://www.mlit.go.jp/report/press/tochi_fudousan_kensetsugyo05_hh_000001_00284.html"
+            }
+          ]
+        },
+        {
+          "id": "realestate-002",
+          "title": "防災・減災の緊急対策に48億円配分",
+          "summary": "国土交通省が豪雨災害などへの緊急対策を支援する予算配分を発表した。",
+          "importance": 3,
+          "event_date": "2026-12-11",
+          "sources": [
+            {
+              "name": "国土交通省",
+              "url": "https://www.mlit.go.jp/report/press/kokudoseisaku09_hh_000199.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "technology",
+      "name": "科学・AI・技術",
+      "importance": 4,
+      "items": [
+        {
+          "id": "technology-001",
+          "title": "AnthropicがAIの重大リスク評価を引き上げ",
+          "summary": "同社がAIによる壊滅的被害のリスク評価を引き上げたとReutersが報じた。",
+          "importance": 4,
+          "event_date": "2026-12-11",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/legal/legalindustry/anthropic-ceo-amodei-says-tech-leaders-misunderstand-ai-risks-2026-12-11/"
+            }
+          ]
+        },
+        {
+          "id": "technology-002",
+          "title": "OpenAI、中国本土初の子会社設立と報道",
+          "summary": "ReutersはOpenAIが中国本土に初の子会社を設立したと報じた。",
+          "importance": 4,
+          "event_date": "2026-12-11",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/china/openai-sets-up-first-mainland-china-subsidiary-2026-12-11/"
+            }
+          ]
+        },
+        {
+          "id": "technology-003",
+          "title": "Microsoft、悪用されている脆弱性の緊急修正",
+          "summary": "実際に攻撃に利用されている重大な脆弱性に対し緊急修正を公開したと報じられた。",
+          "importance": 4,
+          "event_date": "2026-12-10",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/business/microsoft-issues-emergency-fix-critical-flaw-under-active-attack-2026-12-10/"
+            }
+          ]
+        },
+        {
+          "id": "technology-004",
+          "title": "Deloitte、米従業員の給与データにサイバー被害",
+          "summary": "同社はサイバーセキュリティ事案が米国従業員の給与関連データに影響したと説明した。",
+          "importance": 3,
+          "event_date": "2026-12-11",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/technology/deloitte-says-us-employee-payroll-data-affected-by-cybersecurity-incident-2026-12-11/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "health",
+      "name": "医療・公衆衛生",
+      "importance": 4,
+      "items": [
+        {
+          "id": "health-001",
+          "title": "内密出産の指針改定を検討",
+          "summary": "出自情報を保全するため公証役場を活用する案が検討されていると報じられた。",
+          "importance": 4,
+          "event_date": "2026-12-11",
+          "sources": [
+            {
+              "name": "共同通信",
+              "url": "https://www.kumanichi.com/news/zenkoku/main?page=10"
+            }
+          ]
+        },
+        {
+          "id": "health-002",
+          "title": "70～74歳の医療費3割負担を段階的に拡大する案",
+          "summary": "政府・与党が自己負担割合の対象拡大案を検討していると報じられた。",
+          "importance": 4,
+          "event_date": "2026-12-12",
+          "sources": [
+            {
+              "name": "共同通信",
+              "url": "https://kumanichi.com/news/zenkoku/main?c=92619697908483575&page=107"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "energy",
+      "name": "環境・エネルギー",
+      "importance": 4,
+      "items": [
+        {
+          "id": "energy-001",
+          "title": "東京電力HDの非公開化案が浮上",
+          "summary": "国が過半を保持しながら外部資本を導入する案が報じられた。決定事項ではない。",
+          "importance": 4,
+          "event_date": "2026-12-11",
+          "sources": [
+            {
+              "name": "共同通信",
+              "url": "https://www.kumanichi.com/news/zenkoku/main?page=10"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "society",
+      "name": "教育・労働・人口・文化・社会",
+      "importance": 4,
+      "items": [
+        {
+          "id": "society-001",
+          "title": "東京大学、国際卓越研究大学に再び不認定",
+          "summary": "文部科学省が計画の具体化が不十分と判断したと報じられた。",
+          "importance": 4,
+          "event_date": "2026-12-11",
+          "sources": [
+            {
+              "name": "共同通信",
+              "url": "https://www.kumanichi.com/news/zenkoku/main?page=10"
+            }
+          ]
+        },
+        {
+          "id": "society-002",
+          "title": "就活開始時期を3カ月前倒しする動き",
+          "summary": "卒業1年前の3月からとする就職活動日程の変更が報じられた。",
+          "importance": 4,
+          "event_date": "2026-12-11",
+          "sources": [
+            {
+              "name": "共同通信",
+              "url": "https://www.kumanichi.com/news/zenkoku/main?page=10"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "warnings": [
+    "共同通信の一部は日付付き一覧の検索取得結果で確認。個別記事本文や一次資料との照合は限定的で、一覧は更新される。",
+    "外交・国際情勢は独立した記事の十分な検証に至らず未掲載。",
+    "海外記事の厳密な掲載時刻は一部未確認。発生日には発表日・報道日を含む。",
+    "generated_atとwindow_endは調査開始時刻を使用。"
+  ]
+}
