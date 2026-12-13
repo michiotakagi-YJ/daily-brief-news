@@ -1,0 +1,226 @@
+{
+  "schema_version": 1,
+  "edition_date": "2026-12-14",
+  "generated_at": "2026-12-14T07:56:40+09:00",
+  "window_start": "2026-12-13T08:00:00+09:00",
+  "window_end": "2026-12-14T07:56:40+09:00",
+  "lead": "G20首脳会議を前に日米中の外交と通商政策が焦点となっている。米下院選挙の議席確定、ウクライナ情勢、ロシアの核戦力強化も重要な動きである。国内では茨城県議選と全日空の会員サービス停止、学校検診の技術導入が報じられた。",
+  "sections": [
+    {
+      "id": "politics",
+      "name": "国内政治・法改正・行政",
+      "importance": 4,
+      "items": [
+        {
+          "id": "politics-001",
+          "title": "茨城県議選、自民党候補10人落選",
+          "summary": "任期満了に伴う県議選で全議席が確定し、自民党は全員当選の目標を達成できなかった。",
+          "importance": 4,
+          "event_date": "2026-12-13",
+          "sources": [
+            {
+              "name": "共同通信・大分合同新聞",
+              "url": "https://www.oita-press.co.jp/1002000000/2026/12/13/NP2026121301000721"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "economy",
+      "name": "国内経済・産業",
+      "importance": 4,
+      "items": [
+        {
+          "id": "economy-001",
+          "title": "全日空、会員サービスを一時停止",
+          "summary": "不正アクセスへの予防措置として会員向けサービスを停止し、情報流出の有無を調査している。",
+          "importance": 4,
+          "event_date": "2026-12-13",
+          "sources": [
+            {
+              "name": "共同通信・熊本日日新聞",
+              "url": "https://kumanichi.com/news/zenkoku/main"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "name": "外交・国際情勢",
+      "importance": 5,
+      "items": [
+        {
+          "id": "world-001",
+          "title": "高市首相、G20出席へ米国に出発",
+          "summary": "フロリダ州で開催される首脳会議に向けて羽田空港を出発した。",
+          "importance": 5,
+          "event_date": "2026-12-13",
+          "sources": [
+            {
+              "name": "共同通信・大分合同新聞",
+              "url": "https://www.oita-press.co.jp/1002000000/2026/12/13/NP2026121301000610"
+            }
+          ]
+        },
+        {
+          "id": "world-002",
+          "title": "米中首脳、15日に会談予定",
+          "summary": "G20に合わせた会談で期限が迫る関税休戦の延長などが議題となる見通しだが、合意内容は未確定。",
+          "importance": 5,
+          "event_date": "2026-12-13",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/china/what-expect-this-weeks-g20-summit-2026-12-13/"
+            }
+          ]
+        },
+        {
+          "id": "world-003",
+          "title": "ベトナム、米工業製品の関税撤廃へ",
+          "summary": "米通商代表はベトナムが米国産工業製品への関税をゼロにする方針だと述べた。",
+          "importance": 4,
+          "event_date": "2026-12-13",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/asia-pacific/vietnam-cut-tariffs-us-industrial-goods-zero-us-trade-chief-says-2026-12-13/"
+            }
+          ]
+        },
+        {
+          "id": "world-004",
+          "title": "米下院全議席確定、民主260・共和175",
+          "summary": "中間選挙の下院全議席が確定し、民主党が多数を占めたと共同通信が報じた。",
+          "importance": 5,
+          "event_date": "2026-12-13",
+          "sources": [
+            {
+              "name": "共同通信・熊本日日新聞",
+              "url": "https://kumanichi.com/news/zenkoku?page=123"
+            }
+          ]
+        },
+        {
+          "id": "world-005",
+          "title": "ウクライナ大統領、ロシアの攻撃激化に対応を要請",
+          "summary": "ロシアの攻撃で停電が発生する中、ゼレンスキー大統領が同盟国に対応を求めた。",
+          "importance": 5,
+          "event_date": "2026-12-13",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/russia-says-it-struck-three-cargo-ships-near-ukraines-odesa-2026-12-13/"
+            }
+          ]
+        },
+        {
+          "id": "world-006",
+          "title": "ロシア、新型ICBMの実戦配備を発表",
+          "summary": "ロシアが核戦力を強化する動きを示したと共同通信が報じた。",
+          "importance": 4,
+          "event_date": "2026-12-13",
+          "sources": [
+            {
+              "name": "共同通信・熊本日日新聞",
+              "url": "https://www.kumanichi.com/news/zenkoku?page=13"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "society",
+      "name": "教育・労働・人口・文化・その他社会",
+      "importance": 4,
+      "items": [
+        {
+          "id": "society-001",
+          "title": "セルビアの工場爆発、死者14人に",
+          "summary": "爆発による被害が拡大し、政府は原因が不明のまま安全保障会議を開いた。",
+          "importance": 4,
+          "event_date": "2026-12-13",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/europe/serbia-seeks-cause-blasts-explosives-plant-residents-sift-rubble-2026-12-13/"
+            }
+          ]
+        },
+        {
+          "id": "society-002",
+          "title": "愛媛沖の墜落小型機内で3人確認",
+          "summary": "捜索で機内の3人が確認されたが、安否は確認されていない。",
+          "importance": 3,
+          "event_date": "2026-12-13",
+          "sources": [
+            {
+              "name": "共同通信・熊本日日新聞",
+              "url": "https://www.kumanichi.com/news/zenkoku?page=13"
+            }
+          ]
+        },
+        {
+          "id": "society-003",
+          "title": "タイのフェリー事故、日本人5人負傷",
+          "summary": "バンコクの川でフェリーが桟橋に衝突し、日本人5人が負傷したと報じられた。",
+          "importance": 3,
+          "event_date": "2026-12-13",
+          "sources": [
+            {
+              "name": "共同通信・熊本日日新聞",
+              "url": "https://www.kumanichi.com/news/zenkoku?page=13"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "health",
+      "name": "医療・公衆衛生",
+      "importance": 3,
+      "items": [
+        {
+          "id": "health-001",
+          "title": "学校の脊柱検診、着衣のまま検査する機器導入",
+          "summary": "自治体で着衣のまま背骨を検査できる医療機器の導入が進んでいると報じられた。",
+          "importance": 3,
+          "event_date": "2026-12-13",
+          "sources": [
+            {
+              "name": "朝日新聞アルキキ",
+              "url": "https://listen.style/p/pyjfhr6u/tutlj2zg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "science",
+      "name": "科学・AI・技術",
+      "importance": 3,
+      "items": [
+        {
+          "id": "science-001",
+          "title": "米大統領、AI活用のサイバー防御を指示",
+          "summary": "AIを利用した脆弱性の洗い出しなどの防御施策を指示したと報じられた。",
+          "importance": 3,
+          "event_date": "2026-12-13",
+          "sources": [
+            {
+              "name": "朝日新聞アルキキ",
+              "url": "https://radiodore.com/episodes/ep_0c5d415c2099494fb2430d0416b3ae50"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "warnings": [
+    "金融・企業、不動産・住宅・建設、環境・エネルギーは十分な検証に至らず掲載なし。",
+    "一部は日付付きニュース一覧・番組概要で確認し、個別記事本文や一次資料の照合は限定的。海外記事の厳密な掲載時刻は未確認。event_dateは報道日を含む。",
+    "時刻は実行開始時点を使用。"
+  ]
+}
