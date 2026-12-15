@@ -1,0 +1,284 @@
+{
+  "schema_version": 1,
+  "edition_date": "2026-12-16",
+  "generated_at": "2026-12-16T07:59:45+09:00",
+  "window_start": "2026-12-15T08:00:00+09:00",
+  "window_end": "2026-12-16T07:59:45+09:00",
+  "lead": "G20では米政権と各国の政策上の隔たりが注目される。国内では外国人材受け入れ、地方税収格差、医療費負担の制度見直しが進む。主要都市の地価上昇が続く一方、インフラ長寿命化計画も策定された。米国では生産者物価の低下やAI半導体の対中出荷を巡る動きが報じられた。",
+  "sections": [
+    {
+      "id": "politics",
+      "name": "国内政治・法改正・行政",
+      "importance": 4,
+      "items": [
+        {
+          "id": "politics-001",
+          "title": "特定技能・育成就労の運用方針を閣議決定",
+          "summary": "政府は外国人材の受け入れに関する両制度の運用方針を決定した。",
+          "importance": 4,
+          "event_date": "2026-12-15",
+          "sources": [
+            {
+              "name": "首相官邸",
+              "url": "https://www.kantei.go.jp/jp/kakugi/2026/kakugi-2026121502.html"
+            }
+          ]
+        },
+        {
+          "id": "politics-002",
+          "title": "地方税収格差是正、地方配分５割案が有力",
+          "summary": "税収の地域間格差を縮小するため地方への配分割合を引き上げる案が報じられた。",
+          "importance": 4,
+          "event_date": "2026-12-15",
+          "sources": [
+            {
+              "name": "共同通信・熊本日日新聞",
+              "url": "https://www.kumanichi.com/news/zenkoku/politics"
+            }
+          ]
+        },
+        {
+          "id": "politics-003",
+          "title": "自治体共同のインフラ管理へ法案検討",
+          "summary": "国交省が自治体間の連携によるインフラ管理を進める法案を来年にも提出する方針と報じられた。",
+          "importance": 4,
+          "event_date": "2026-12-15",
+          "sources": [
+            {
+              "name": "共同通信・熊本日日新聞",
+              "url": "https://www.kumanichi.com/news/zenkoku/politics"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "economy",
+      "name": "経済・産業",
+      "importance": 4,
+      "items": [
+        {
+          "id": "economy-001",
+          "title": "米11月生産者物価が0.1％低下",
+          "summary": "米国の11月生産者物価が低下したと報じられた。",
+          "importance": 4,
+          "event_date": "2026-12-15",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-15/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "name": "金融・企業",
+      "importance": 3,
+      "items": [
+        {
+          "id": "finance-001",
+          "title": "オラクル上昇も米株下落",
+          "summary": "オラクルの株価が上昇した一方、エネルギー株が米株市場の重荷となった。",
+          "importance": 3,
+          "event_date": "2026-12-15",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/business/wall-st-futures-rebound-oracle-results-ease-ai-nervousness-2026-12-15/"
+            }
+          ]
+        },
+        {
+          "id": "finance-002",
+          "title": "世界の投資家は強気姿勢を維持",
+          "summary": "BofAの12月調査ではAIへの懸念にもかかわらず投資家の強気姿勢が続いた。",
+          "importance": 3,
+          "event_date": "2026-12-15",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/business/global-investors-stay-bullish-december-despite-ai-fears-bofa-survey-shows-2026-12-15/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "realestate",
+      "name": "不動産・住宅・建設",
+      "importance": 4,
+      "items": [
+        {
+          "id": "realestate-001",
+          "title": "主要都市の調査対象地価が11四半期連続で全地区上昇",
+          "summary": "国交省が第2・第3四半期の地価LOOKレポートを公表した。",
+          "importance": 4,
+          "event_date": "2026-12-15",
+          "sources": [
+            {
+              "name": "国土交通省",
+              "url": "https://www.mlit.go.jp/report/press/tochi_news.html"
+            }
+          ]
+        },
+        {
+          "id": "realestate-002",
+          "title": "第3次インフラ長寿命化計画を策定",
+          "summary": "国交省が戦略的なインフラ管理への転換を進める行動計画を策定した。",
+          "importance": 4,
+          "event_date": "2026-12-15",
+          "sources": [
+            {
+              "name": "国土交通省",
+              "url": "https://www.mlit.go.jp/report/press/sogo_news.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "name": "外交・国際情勢",
+      "importance": 5,
+      "items": [
+        {
+          "id": "world-001",
+          "title": "G20で各国首脳と米政権の隔たりが表面化",
+          "summary": "G20首脳会議で各国の政策姿勢とトランプ政権との相違が表面化したと報じられた。",
+          "importance": 5,
+          "event_date": "2026-12-15",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/china/trump-xi-take-centre-stage-g20-trade-truce-nears-expiry-2026-12-15/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "name": "科学・AI・技術",
+      "importance": 4,
+      "items": [
+        {
+          "id": "tech-001",
+          "title": "エヌビディア、中国向けAI半導体の一部出荷停止と報道",
+          "summary": "米輸出規則に適合する一部製品についても出荷を停止したと関係者が述べた。",
+          "importance": 4,
+          "event_date": "2026-12-15",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/china/nvidia-halts-china-shipments-ai-chips-that-comply-with-us-export-rules-sources-2026-12-15/"
+            }
+          ]
+        },
+        {
+          "id": "tech-002",
+          "title": "総務省がSNS偽情報対策の指針案を決定",
+          "summary": "SNS上の偽情報への対応に関する指針案が決まったと報じられた。",
+          "importance": 4,
+          "event_date": "2026-12-15",
+          "sources": [
+            {
+              "name": "共同通信・熊本日日新聞",
+              "url": "https://www.kumanichi.com/news/zenkoku/politics?page=12"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "health",
+      "name": "医療・公衆衛生",
+      "importance": 4,
+      "items": [
+        {
+          "id": "health-001",
+          "title": "70歳以上の医療費3割負担、2028年度にも対象拡大案",
+          "summary": "高齢者の医療費自己負担の対象拡大時期について報じられた。",
+          "importance": 4,
+          "event_date": "2026-12-15",
+          "sources": [
+            {
+              "name": "共同通信・熊本日日新聞",
+              "url": "https://www.kumanichi.com/news/zenkoku/politics"
+            }
+          ]
+        },
+        {
+          "id": "health-002",
+          "title": "米医療保険加入期間延長へと報道",
+          "summary": "米政権が医療保険制度の加入受付期間を延長する方針とWSJが報じた。",
+          "importance": 4,
+          "event_date": "2026-12-15",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/trump-administration-will-extend-affordable-care-act-enrollment-period-wsj-2026-12-15/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "environment",
+      "name": "環境・エネルギー",
+      "importance": 4,
+      "items": [
+        {
+          "id": "environment-001",
+          "title": "自動車排ガスに粒子数規制を導入",
+          "summary": "国交省が排出ガスの粒子数を規制するため保安基準関連告示の改正を発表した。",
+          "importance": 4,
+          "event_date": "2026-12-15",
+          "sources": [
+            {
+              "name": "国土交通省",
+              "url": "https://www.mlit.go.jp/report/press/jidosya_news.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "society",
+      "name": "教育・労働・人口・文化・社会",
+      "importance": 3,
+      "items": [
+        {
+          "id": "society-001",
+          "title": "外国人留学生の在籍管理に問題のある大学等を改善指導対象に指定",
+          "summary": "文科省が2026年度の改善指導対象校指定について公表した。",
+          "importance": 3,
+          "event_date": "2026-12-15",
+          "sources": [
+            {
+              "name": "文部科学省",
+              "url": "https://www.mext.go.jp/b_menu/houdou/2026/index.html"
+            }
+          ]
+        },
+        {
+          "id": "society-002",
+          "title": "サンタンデール、技術部門の人員削減案を縮小",
+          "summary": "労組によると予定される削減人数が2000人未満に縮小された。",
+          "importance": 3,
+          "event_date": "2026-12-15",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/business/world-at-work/santander-reduces-proposed-job-cuts-tech-unit-below-2000-union-says-2026-12-15/"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "warnings": [
+    "一部は日付付き報道一覧・官公庁発表一覧で確認し、個別本文との照合は限定的。海外記事の厳密な掲載時刻は未確認。発生日は発表・報道日を含む。国内経済・国際情勢等の網羅性には限界がある。時刻は実行開始時刻を使用。"
+  ]
+}
