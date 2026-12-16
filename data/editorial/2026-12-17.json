@@ -1,0 +1,298 @@
+{
+  "schema_version": 1,
+  "edition_date": "2026-12-17",
+  "generated_at": "2026-12-17T08:04:18+09:00",
+  "window_start": "2026-12-16T08:00:00+09:00",
+  "window_end": "2026-12-17T08:04:18+09:00",
+  "lead": "国内では原油輸入額の増加を背景に貿易赤字が拡大し、安全保障関連文書の改定や海底資源開発の動きが報じられた。海外ではロシアとウクライナの捕虜交換、インドの通商政策転換が注目される。金融市場では米技術株とドルが上昇し、原油価格も反発した。",
+  "sections": [
+    {
+      "id": "politics",
+      "name": "国内政治・法改正・行政",
+      "importance": 5,
+      "items": [
+        {
+          "id": "politics-001",
+          "title": "安保3文書、18日にも閣議決定へ",
+          "summary": "安全保障関連文書の改定について18日にも閣議決定する見通しが報じられた。",
+          "importance": 5,
+          "event_date": "2026-12-16",
+          "sources": [
+            {
+              "name": "共同通信",
+              "url": "https://www.kumanichi.com/news/zenkoku/politics"
+            }
+          ]
+        },
+        {
+          "id": "politics-002",
+          "title": "宮城県でネット中傷防止条例可決",
+          "summary": "悪質な投稿の削除要請を含む条例が可決された。",
+          "importance": 3,
+          "event_date": "2026-12-16",
+          "sources": [
+            {
+              "name": "共同通信",
+              "url": "https://www.kumanichi.com/news/zenkoku/politics"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "economy",
+      "name": "国内経済・産業",
+      "importance": 5,
+      "items": [
+        {
+          "id": "economy-001",
+          "title": "11月貿易赤字1兆2166億円",
+          "summary": "輸出は前年比11.5％増、輸入は27.5％増となり、原油などの輸入額増加で7カ月連続の赤字となった。",
+          "importance": 5,
+          "event_date": "2026-12-16",
+          "sources": [
+            {
+              "name": "財務省",
+              "url": "https://www.customs.go.jp/toukei/shinbun/trade-st/gaiyo2026_11.pdf#page=1"
+            }
+          ]
+        },
+        {
+          "id": "economy-002",
+          "title": "米11月小売売上高は横ばい",
+          "summary": "米国の11月小売売上高は前月から変わらず、消費動向を判断する材料となった。",
+          "importance": 4,
+          "event_date": "2026-12-16",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/africa/dollar-holds-ground-as-traders-brace-more-rate-rises-2026-12-16/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "name": "金融・企業",
+      "importance": 4,
+      "items": [
+        {
+          "id": "finance-001",
+          "title": "米株反発、ドルは21カ月ぶり高値",
+          "summary": "技術株主導でS&P500が1.17％上昇し、追加利上げ観測を背景にドルも上昇した。",
+          "importance": 4,
+          "event_date": "2026-12-16",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-16/"
+            }
+          ]
+        },
+        {
+          "id": "finance-002",
+          "title": "エーザイ、経営トップ交代へ",
+          "summary": "現CEOの長男がトップに就く39年ぶりの代替わりが報じられた。",
+          "importance": 3,
+          "event_date": "2026-12-16",
+          "sources": [
+            {
+              "name": "共同通信",
+              "url": "https://www.kumanichi.com/news/zenkoku?page=11"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "property",
+      "name": "不動産・住宅・建設",
+      "importance": 4,
+      "items": [
+        {
+          "id": "property-001",
+          "title": "2025年の水害被害額は約3100億円",
+          "summary": "国土交通省が全国の水害被害額の暫定値を公表した。",
+          "importance": 4,
+          "event_date": "2026-12-16",
+          "sources": [
+            {
+              "name": "国土交通省",
+              "url": "https://www.mlit.go.jp/report/press/houdou202612.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "name": "外交・国際情勢",
+      "importance": 5,
+      "items": [
+        {
+          "id": "world-001",
+          "title": "ロシアとウクライナ、さらに1000人の捕虜交換",
+          "summary": "米特使の立ち会いのもと大規模な捕虜交換が進んだ。",
+          "importance": 5,
+          "event_date": "2026-12-16",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/europe/us-envoys-arrive-belarus-second-day-major-prisoner-swap-2026-12-16/"
+            }
+          ]
+        },
+        {
+          "id": "world-002",
+          "title": "インド、先進国との自由貿易へ政策転換",
+          "summary": "米国・カナダとの交渉が進み、EUとの協定承認も見込まれると報じられた。",
+          "importance": 4,
+          "event_date": "2026-12-16",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/china/india-opens-free-trade-with-developed-world-historic-policy-pivot-2026-12-16/"
+            }
+          ]
+        },
+        {
+          "id": "world-003",
+          "title": "フィリピン副大統領弾劾、17日に判断へ",
+          "summary": "上院による罷免の是非の判断を前に市民集会が開かれた。",
+          "importance": 4,
+          "event_date": "2026-12-16",
+          "sources": [
+            {
+              "name": "共同通信",
+              "url": "https://www.kumanichi.com/news/zenkoku?page=11"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "technology",
+      "name": "科学・AI・技術",
+      "importance": 4,
+      "items": [
+        {
+          "id": "technology-001",
+          "title": "マイクロン、アップル向け米国製メモリー供給で合意",
+          "summary": "米国内で製造するメモリー半導体をアップル向けに供給する合意が報じられた。",
+          "importance": 4,
+          "event_date": "2026-12-16",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-16/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "health",
+      "name": "医療・公衆衛生",
+      "importance": 4,
+      "items": [
+        {
+          "id": "health-001",
+          "title": "医師・歯科医師26人に行政処分",
+          "summary": "免許取り消しや業務停止などの処分が報じられた。",
+          "importance": 3,
+          "event_date": "2026-12-16",
+          "sources": [
+            {
+              "name": "共同通信",
+              "url": "https://www.kumanichi.com/news/zenkoku?page=11"
+            }
+          ]
+        },
+        {
+          "id": "health-002",
+          "title": "バイエルと中国Ribo、心臓向けRNA治療で提携",
+          "summary": "心臓を対象とするRNA治療の開発で11億ドル規模の契約が報じられた。",
+          "importance": 4,
+          "event_date": "2026-12-16",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/chinas-suzhou-ribo-bayer-sign-11-billion-deal-heart-targeted-rna-therapy-2026-12-16/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "energy",
+      "name": "環境・エネルギー",
+      "importance": 4,
+      "items": [
+        {
+          "id": "energy-001",
+          "title": "原油価格約3％上昇",
+          "summary": "米原油在庫の予想外の減少と中東のタンカー攻撃を背景に原油価格が上昇した。",
+          "importance": 4,
+          "event_date": "2026-12-16",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/business/energy/oil-prices-edge-higher-us-inventory-draw-2026-12-16/"
+            }
+          ]
+        },
+        {
+          "id": "energy-002",
+          "title": "南鳥島沖レアアース、2031年商用生産目標",
+          "summary": "首相が海底レアアースの商用生産目標を表明した。",
+          "importance": 4,
+          "event_date": "2026-12-16",
+          "sources": [
+            {
+              "name": "共同通信",
+              "url": "https://www.kumanichi.com/news/zenkoku/politics"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "society",
+      "name": "教育・労働・人口・文化・その他社会",
+      "importance": 3,
+      "items": [
+        {
+          "id": "society-001",
+          "title": "藤田医科大学で約2万件の個人情報漏えいの恐れ",
+          "summary": "在学生・受験生・卒業生の情報が対象となる可能性が報じられた。",
+          "importance": 3,
+          "event_date": "2026-12-16",
+          "sources": [
+            {
+              "name": "共同通信",
+              "url": "https://www.kumanichi.com/news/zenkoku?page=11"
+            }
+          ]
+        },
+        {
+          "id": "society-002",
+          "title": "2026年度学校基本調査の結果公表",
+          "summary": "文部科学省が学校教育の基礎統計を公表した。個別数値は未確認。",
+          "importance": 3,
+          "event_date": "2026-12-16",
+          "sources": [
+            {
+              "name": "文部科学省",
+              "url": "https://www.mext.go.jp/b_menu/houdou/kyoiku/2026/index.html"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "warnings": [
+    "一部は日付付き報道・官公庁発表一覧で確認し、個別本文は未照合。海外報道の厳密な掲載時刻は未確認。",
+    "generated_atとwindow_endは実行開始時刻を使用。全分野の網羅性には限界がある。"
+  ]
+}
