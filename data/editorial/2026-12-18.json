@@ -1,0 +1,273 @@
+{
+  "schema_version": 1,
+  "edition_date": "2026-12-18",
+  "generated_at": "2026-12-18T08:00:00+09:00",
+  "window_start": "2026-12-17T08:00:00+09:00",
+  "window_end": "2026-12-18T08:00:00+09:00",
+  "lead": "欧州中央銀行の利上げと英国の据え置きが対照的となり、米国株は技術株主導で急反発した。中東の海上輸送への懸念から原油も上昇。国内では地方税収の再配分や地震被害想定の見直しが進み、デジタル規制とデータセンターの地域共生も課題となった。",
+  "sections": [
+    {
+      "id": "politics",
+      "name": "国内政治・法改正・行政",
+      "importance": 4,
+      "items": [
+        {
+          "id": "politics-001",
+          "title": "東京都の税収4800億円を地方へ再配分する方針",
+          "summary": "政府・与党が地域間の税収格差を縮小する方針を示した。",
+          "importance": 4,
+          "event_date": "2026-12-17",
+          "sources": [
+            {
+              "name": "毎日新聞",
+              "url": "https://www.sugotoku.docomo.ne.jp/cs/cpsite.html?url=https%3A%2F%2Fssl.mainichi.jp%2Fdocomo_sugotoku%2Fcontents.php%3Fget%3Dhttp%3A%2F%2Fsp.mainichi.jp%2Fp%2Fds%2Fm%2F%3Fg%3D01"
+            }
+          ]
+        },
+        {
+          "id": "politics-002",
+          "title": "政府が特別会計予算案の13分野を提示",
+          "summary": "政府が投資枠の対象となる13分野を示した。",
+          "importance": 4,
+          "event_date": "2026-12-17",
+          "sources": [
+            {
+              "name": "毎日新聞",
+              "url": "https://www.sugotoku.docomo.ne.jp/cs/cpsite.html?url=https%3A%2F%2Fssl.mainichi.jp%2Fdocomo_sugotoku%2Fcontents.php%3Fget%3Dhttp%3A%2F%2Fsp.mainichi.jp%2Fp%2Fds%2Fm%2F%3Fg%3D01"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "economy",
+      "name": "国内経済・産業",
+      "importance": 4,
+      "items": [
+        {
+          "id": "economy-001",
+          "title": "米上院、中国などの自動車販売禁止法案を可決",
+          "summary": "安全保障を理由に対象国メーカーの車両販売等を2042年まで禁止する法案が上院を通過し、下院で再採決が必要となる。",
+          "importance": 4,
+          "event_date": "2026-12-17",
+          "sources": [
+            {
+              "name": "NHK放送内容",
+              "url": "https://datazoo.jp/tv/%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9%E3%83%BB%E6%B0%97%E8%B1%A1%E6%83%85%E5%A0%B1/1912707"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "name": "金融・企業",
+      "importance": 5,
+      "items": [
+        {
+          "id": "finance-001",
+          "title": "ECBが預金金利を2.75％に引き上げ",
+          "summary": "欧州中央銀行は0.25ポイント利上げし、追加利上げの可能性も残した。",
+          "importance": 5,
+          "event_date": "2026-12-17",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/business/ecb-hike-rates-again-investors-look-ahead-2027-2026-12-16/"
+            }
+          ]
+        },
+        {
+          "id": "finance-002",
+          "title": "英中銀は金利据え置き",
+          "summary": "市場の利上げ予想に反して政策金利を維持し、インフレ次第で2月の利上げもあり得るとした。",
+          "importance": 4,
+          "event_date": "2026-12-17",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/business/finance/bank-england-wrong-foots-investors-by-holding-rates-could-move-february-2026-12-17/"
+            }
+          ]
+        },
+        {
+          "id": "finance-003",
+          "title": "ナスダック4.14％上昇",
+          "summary": "技術株主導で米株が大幅上昇し、S&P500は3.19％、ダウは2.21％上昇した。",
+          "importance": 4,
+          "event_date": "2026-12-17",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/business/wall-st-futures-rise-chips-extend-rally-micron-results-awaited-2026-12-17/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "realestate",
+      "name": "不動産・住宅・建設",
+      "importance": 4,
+      "items": [
+        {
+          "id": "realestate-001",
+          "title": "東京都が首都直下地震の被害想定を見直し",
+          "summary": "都が被害想定を一部改定し、最大死者数を5100人とした。",
+          "importance": 4,
+          "event_date": "2026-12-17",
+          "sources": [
+            {
+              "name": "毎日新聞",
+              "url": "https://www.sugotoku.docomo.ne.jp/cs/cpsite.html?url=https%3A%2F%2Fssl.mainichi.jp%2Fdocomo_sugotoku%2Fcontents.php%3Fget%3Dhttp%3A%2F%2Fsp.mainichi.jp%2Fp%2Fds%2Fm%2F%3Fg%3D01"
+            }
+          ]
+        },
+        {
+          "id": "realestate-002",
+          "title": "東京・小岩で高所作業用ゴンドラ落下",
+          "summary": "マンションでの作業事故により3人が死亡したと報じられた。",
+          "importance": 3,
+          "event_date": "2026-12-17",
+          "sources": [
+            {
+              "name": "毎日新聞",
+              "url": "https://www.sugotoku.docomo.ne.jp/cs/cpsite.html?url=https%3A%2F%2Fssl.mainichi.jp%2Fdocomo_sugotoku%2Fcontents.php%3Fget%3Dhttp%3A%2F%2Fsp.mainichi.jp%2Fp%2Fds%2Fm%2F%3Fg%3D01"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "name": "外交・国際情勢",
+      "importance": 5,
+      "items": [
+        {
+          "id": "world-001",
+          "title": "フィリピン副大統領の弾劾裁判で有罪",
+          "summary": "上院の弾劾裁判で副大統領に有罪判断が下されたと報じられた。",
+          "importance": 5,
+          "event_date": "2026-12-17",
+          "sources": [
+            {
+              "name": "朝日新聞アルキキ",
+              "url": "https://listen.style/p/pyjfhr6u/sx14tpio"
+            }
+          ]
+        },
+        {
+          "id": "world-002",
+          "title": "米大統領がエプスタイン関連文書公開法案に拒否権",
+          "summary": "追加の文書公開を求める法案に大統領が拒否権を行使した。",
+          "importance": 4,
+          "event_date": "2026-12-17",
+          "sources": [
+            {
+              "name": "朝日新聞アルキキ",
+              "url": "https://listen.style/p/pyjfhr6u/sx14tpio"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "technology",
+      "name": "科学・AI・技術",
+      "importance": 5,
+      "items": [
+        {
+          "id": "technology-001",
+          "title": "EUがTikTokに3310億円相当の制裁金",
+          "summary": "未成年者の心身への悪影響を巡りEUが制裁金を科したと報じられた。",
+          "importance": 5,
+          "event_date": "2026-12-17",
+          "sources": [
+            {
+              "name": "朝日新聞アルキキ",
+              "url": "https://listen.style/p/pyjfhr6u/sx14tpio"
+            }
+          ]
+        },
+        {
+          "id": "technology-002",
+          "title": "データセンターの騒音・排熱対策で新指針へ",
+          "summary": "政府が地域との共生に向け2027年に新指針を策定する方針と報じられた。",
+          "importance": 4,
+          "event_date": "2026-12-17",
+          "sources": [
+            {
+              "name": "朝日新聞アルキキ",
+              "url": "https://listen.style/p/pyjfhr6u/xjrdbs35"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "health",
+      "name": "医療・公衆衛生",
+      "importance": 3,
+      "items": [
+        {
+          "id": "health-001",
+          "title": "広島県医師会などが医療現場の暴力防止を訴え",
+          "summary": "歯科医院院長の殺害事件を受け、医療従事者への暴力防止を求める声明を出した。",
+          "importance": 3,
+          "event_date": "2026-12-17",
+          "sources": [
+            {
+              "name": "朝日新聞アルキキ",
+              "url": "https://listen.style/p/pyjfhr6u/h2ls9wpu"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "energy",
+      "name": "環境・エネルギー",
+      "importance": 5,
+      "items": [
+        {
+          "id": "energy-001",
+          "title": "中東のタンカー攻撃で原油価格4％上昇",
+          "summary": "供給への懸念から原油価格が上昇した。",
+          "importance": 5,
+          "event_date": "2026-12-17",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/business/energy/oil-prices-rise-middle-east-tanker-attacks-revive-supply-concerns-2026-12-17/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "society",
+      "name": "教育・労働・人口・文化・社会",
+      "importance": 4,
+      "items": [
+        {
+          "id": "society-001",
+          "title": "教員の盗撮画像共有事件で全員有罪",
+          "summary": "岡山の元教員に実刑判決が出され、共有グループ全員が有罪となった。",
+          "importance": 4,
+          "event_date": "2026-12-17",
+          "sources": [
+            {
+              "name": "朝日新聞アルキキ",
+              "url": "https://listen.style/p/pyjfhr6u/h2ls9wpu"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "warnings": [
+    "一部は報道一覧・番組概要による確認で個別記事や一次資料との照合は未実施。",
+    "海外記事の厳密な掲載時刻は未確認。時刻は配信基準時刻。",
+    "国内経済・医療・科学の網羅性は限定的。米上院法案の採決日は米国時間12月16日、掲載日は17日。"
+  ]
+}
