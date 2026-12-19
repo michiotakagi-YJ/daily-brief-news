@@ -1,0 +1,198 @@
+{
+  "schema_version": 1,
+  "edition_date": "2026-12-20",
+  "generated_at": "2026-12-20T08:00:34+09:00",
+  "window_start": "2026-12-19T08:00:00+09:00",
+  "window_end": "2026-12-20T08:00:34+09:00",
+  "lead": "国内では燃料補助の維持や国会運営の見直しが報じられた。国際面では日本の安保政策に対する中国の反応、英国の上院改革構想、国連の次期総長選出の遅れが注目される。北海道では後発地震への警戒が呼びかけられた。",
+  "sections": [
+    {
+      "id": "politics",
+      "name": "国内政治・法改正・行政",
+      "importance": 4,
+      "items": [
+        {
+          "id": "politics-001",
+          "title": "首相の国会出席見直し、自民が提言へ",
+          "summary": "自民党の提言骨子案が報じられた。",
+          "importance": 4,
+          "event_date": "2026-12-19",
+          "sources": [
+            {
+              "name": "長野朝日放送",
+              "url": "https://www.abn-tv.co.jp/news-ann/?current=3"
+            }
+          ]
+        },
+        {
+          "id": "politics-002",
+          "title": "羽田氏が新党結成",
+          "summary": "立憲民主党を離党した羽田氏が自由党を結成した。",
+          "importance": 3,
+          "event_date": "2026-12-19",
+          "sources": [
+            {
+              "name": "長野朝日放送",
+              "url": "https://www.abn-tv.co.jp/news-ann/?current=3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "economy",
+      "name": "経済・産業",
+      "importance": 4,
+      "items": [
+        {
+          "id": "economy-001",
+          "title": "ガソリン補助縮小を見送り",
+          "summary": "首相は基準価格175円を維持する方針を示した。",
+          "importance": 4,
+          "event_date": "2026-12-19",
+          "sources": [
+            {
+              "name": "長野朝日放送",
+              "url": "https://www.abn-tv.co.jp/news-ann/?current=3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "international",
+      "name": "外交・国際情勢",
+      "importance": 4,
+      "items": [
+        {
+          "id": "international-001",
+          "title": "中国が安保文書改定に抗議",
+          "summary": "中国側が日本の安全保障政策の変更に反発した。",
+          "importance": 4,
+          "event_date": "2026-12-19",
+          "sources": [
+            {
+              "name": "長野朝日放送",
+              "url": "https://www.abn-tv.co.jp/news-ann/?current=3"
+            }
+          ]
+        },
+        {
+          "id": "international-002",
+          "title": "英国で公選制上院構想",
+          "summary": "貴族院に代わる公選制上院の設置構想に野党などが反発した。",
+          "importance": 4,
+          "event_date": "2026-12-19",
+          "sources": [
+            {
+              "name": "長野朝日放送",
+              "url": "https://www.abn-tv.co.jp/news-ann/?current=3"
+            }
+          ]
+        },
+        {
+          "id": "international-003",
+          "title": "国連の次期総長選出が遅延",
+          "summary": "年内の次期事務総長選出を断念したと報じられた。",
+          "importance": 4,
+          "event_date": "2026-12-19",
+          "sources": [
+            {
+              "name": "共同通信",
+              "url": "https://kumanichi.com/news/zenkoku?page=160"
+            }
+          ]
+        },
+        {
+          "id": "international-004",
+          "title": "米大統領が米朝会談に期待",
+          "summary": "来年の米朝対話に期待を示し、韓国には駐留経費負担増を求めた。",
+          "importance": 4,
+          "event_date": "2026-12-19",
+          "sources": [
+            {
+              "name": "長野朝日放送",
+              "url": "https://www.abn-tv.co.jp/news-ann/?current=3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "health",
+      "name": "医療・公衆衛生",
+      "importance": 4,
+      "items": [
+        {
+          "id": "health-001",
+          "title": "新疆でMERS感染者3人",
+          "summary": "中国の新疆で感染が確認され、1人が死亡したと報じられた。",
+          "importance": 4,
+          "event_date": "2026-12-19",
+          "sources": [
+            {
+              "name": "長野朝日放送",
+              "url": "https://www.abn-tv.co.jp/news-ann/?current=3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "society",
+      "name": "教育・労働・人口・文化・社会",
+      "importance": 4,
+      "items": [
+        {
+          "id": "society-001",
+          "title": "AI普及と若年層雇用",
+          "summary": "ロイターはAI普及が若年層の雇用機会を圧迫している可能性を報じた。",
+          "importance": 4,
+          "event_date": "2026-12-19",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/business/world-at-work/young-people-fear-ai-is-taking-their-jobs-mounting-evidence-suggests-theyre-2026-12-19/"
+            }
+          ]
+        },
+        {
+          "id": "society-002",
+          "title": "北海道知事が後発地震への警戒呼びかけ",
+          "summary": "根室では壁の崩落も報じられた。",
+          "importance": 4,
+          "event_date": "2026-12-19",
+          "sources": [
+            {
+              "name": "共同通信",
+              "url": "https://kumanichi.com/news/zenkoku/main?c=92619697908483575&page=137"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "technology",
+      "name": "科学・AI・技術",
+      "importance": 4,
+      "items": [
+        {
+          "id": "technology-001",
+          "title": "台湾でAI半導体の中国向け横流し疑惑",
+          "summary": "エヌビディア製半導体の転売疑惑で台湾企業の従業員らが拘束されたと報じられた。",
+          "importance": 4,
+          "event_date": "2026-12-19",
+          "sources": [
+            {
+              "name": "毎日新聞",
+              "url": "https://www.sugotoku.docomo.ne.jp/cs/cpsite.html?url=https%3A%2F%2Fssl.mainichi.jp%2Fdocomo_sugotoku%2Fcontents.php%3Fget%3Dhttp%3A%2F%2Fsp.mainichi.jp%2Fp%2Fds%2Fm%2F%3Fg%3D05"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "warnings": [
+    "報道一覧中心で個別本文・一次資料は未照合。発生日不明の場合は報道日。海外記事の掲載時刻未確認。金融・不動産・環境の独立記事は確認不足。generated_atは開始時刻。"
+  ]
+}
