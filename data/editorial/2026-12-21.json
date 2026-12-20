@@ -1,0 +1,280 @@
+{
+  "schema_version": 1,
+  "edition_date": "2026-12-21",
+  "generated_at": "2026-12-21T08:00:38+09:00",
+  "window_start": "2026-12-20T08:00:00+09:00",
+  "window_end": "2026-12-21T08:00:38+09:00",
+  "lead": "国内では佐賀県知事選、検察の取り調べ検証へのAI導入、関西財界の訪中が報じられた。海外ではウクライナへのカナダの財政支援やイスラエルの政情が注目される。企業の情報管理、検索サービスの変化、予防医療へのAI活用、関東の降雪も取り上げた。",
+  "sections": [
+    {
+      "id": "politics",
+      "name": "国内政治・法改正・行政",
+      "importance": 4,
+      "items": [
+        {
+          "id": "politics-001",
+          "title": "佐賀県知事選、山口氏4選確実",
+          "summary": "現職の山口祥義氏が新人との選挙戦を制したと報じられた。",
+          "importance": 3,
+          "event_date": "2026-12-20",
+          "sources": [
+            {
+              "name": "朝日新聞",
+              "url": "https://listen.style/p/pyjfhr6u/utibpy6f"
+            }
+          ]
+        },
+        {
+          "id": "politics-002",
+          "title": "岩手選出の参院議員2人、新党参加に前向き",
+          "summary": "立憲民主党に離党届を提出した2議員が自由党への参加に前向きな姿勢を示した。",
+          "importance": 3,
+          "event_date": "2026-12-20",
+          "sources": [
+            {
+              "name": "朝日新聞",
+              "url": "https://listen.style/p/pyjfhr6u/utibpy6f"
+            }
+          ]
+        },
+        {
+          "id": "politics-003",
+          "title": "検察の取り調べ検証にAI導入",
+          "summary": "不適切な発言を検出する新システムの導入が報じられた。",
+          "importance": 4,
+          "event_date": "2026-12-20",
+          "sources": [
+            {
+              "name": "共同通信",
+              "url": "https://kumanichi.com/news/zenkoku/main?page=19"
+            }
+          ]
+        },
+        {
+          "id": "politics-004",
+          "title": "自衛隊の文民統制に懸念、共同通信調査",
+          "summary": "文民統制が揺らいでいるとの回答が66％に達した。",
+          "importance": 4,
+          "event_date": "2026-12-20",
+          "sources": [
+            {
+              "name": "共同通信",
+              "url": "https://kumanichi.com/news/zenkoku/main?page=19"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "economy",
+      "name": "経済・産業",
+      "importance": 4,
+      "items": [
+        {
+          "id": "economy-001",
+          "title": "関西財界の訪中団が北京到着",
+          "summary": "約2年ぶりの訪中で日中関係改善の糸口を探る。",
+          "importance": 4,
+          "event_date": "2026-12-20",
+          "sources": [
+            {
+              "name": "共同通信",
+              "url": "https://www.kumanichi.com/news/zenkoku/economy?page=12"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "name": "金融・企業",
+      "importance": 4,
+      "items": [
+        {
+          "id": "finance-001",
+          "title": "ドンキ系企業で74万件の顧客情報漏えい",
+          "summary": "カード情報や旅券番号も対象に含まれると報じられた。",
+          "importance": 4,
+          "event_date": "2026-12-20",
+          "sources": [
+            {
+              "name": "共同通信",
+              "url": "https://www.kumanichi.com/news/zenkoku/economy?page=12"
+            }
+          ]
+        },
+        {
+          "id": "finance-002",
+          "title": "ブラジルのライゼン、燃料事業売却を検討",
+          "summary": "燃料流通・潤滑油事業の売却に向け金融機関を起用したと報じられた。",
+          "importance": 3,
+          "event_date": "2026-12-20",
+          "sources": [
+            {
+              "name": "Seeking Alpha／Reuters",
+              "url": "https://seekingalpha.com/news/4684873-brazil-s-raizen-taps-moelis-citi-for-potential-9b-fuel-business-sale-reuters"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "international",
+      "name": "外交・国際情勢",
+      "importance": 5,
+      "items": [
+        {
+          "id": "international-001",
+          "title": "イスラエル新政権への抗議が激化",
+          "summary": "前首相の支持者らによる抗議を受け、新首相が暴力を非難した。",
+          "importance": 4,
+          "event_date": "2026-12-20",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/video/watch/idRW676620122026RP1/"
+            }
+          ]
+        },
+        {
+          "id": "international-002",
+          "title": "カナダ、ウクライナの2027年予算を支援へ",
+          "summary": "ゼレンスキー大統領は約31.5億ドルの支援確保につながると表明した。",
+          "importance": 5,
+          "event_date": "2026-12-20",
+          "sources": [
+            {
+              "name": "Reuters転載",
+              "url": "https://www.streetinsider.com/Reuters/European%2Bshares%2Bset%2Bfor%2Bfirst%2Bmonthly%2Bloss%2Bin%2Bsix%2Bas%2Bbond%2Byields%2Bweigh/x"
+            }
+          ]
+        },
+        {
+          "id": "international-003",
+          "title": "ブラジル次期外相にアウド・ファレイロ氏",
+          "summary": "ルラ大統領が次期政権の閣僚人事を発表した。",
+          "importance": 3,
+          "event_date": "2026-12-20",
+          "sources": [
+            {
+              "name": "Reuters転載",
+              "url": "https://www.streetinsider.com/Reuters/European%2Bshares%2Bset%2Bfor%2Bfirst%2Bmonthly%2Bloss%2Bin%2Bsix%2Bas%2Bbond%2Byields%2Bweigh/x"
+            }
+          ]
+        },
+        {
+          "id": "international-004",
+          "title": "セルビア工場爆発、米情報機関がロシア関与と分析との報道",
+          "summary": "米紙の報道をANNが伝えた。関与は独立確認されていない。",
+          "importance": 4,
+          "event_date": "2026-12-20",
+          "sources": [
+            {
+              "name": "ANN",
+              "url": "https://kbc.co.jp/news/anndate.php?date=1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "technology",
+      "name": "科学・AI・技術",
+      "importance": 4,
+      "items": [
+        {
+          "id": "technology-001",
+          "title": "検索後のゼロクリック率が7割超",
+          "summary": "AI要約表示に伴う外部サイトへの遷移減少が報じられた。",
+          "importance": 4,
+          "event_date": "2026-12-20",
+          "sources": [
+            {
+              "name": "共同通信",
+              "url": "https://kumanichi.com/news/zenkoku/main?page=19"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "health",
+      "name": "医療・公衆衛生",
+      "importance": 4,
+      "items": [
+        {
+          "id": "health-001",
+          "title": "エヌビディアとイスラエル医療機関が研究拠点設立へ",
+          "summary": "健康リスク予測や予防医療に向けたAIモデル開発を計画する。",
+          "importance": 4,
+          "event_date": "2026-12-20",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/nvidia-help-develop-research-centre-with-israels-sheba-medical-center-2026-12-20/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "environment",
+      "name": "環境・エネルギー",
+      "importance": 4,
+      "items": [
+        {
+          "id": "environment-001",
+          "title": "関東で降雪、交通に影響",
+          "summary": "東京都心で初雪が観測され、高速道路などに影響が出た。",
+          "importance": 4,
+          "event_date": "2026-12-20",
+          "sources": [
+            {
+              "name": "毎日新聞",
+              "url": "https://sp.mainichi.jp/p/ds/dm_index.html?inb=dnnm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "society",
+      "name": "教育・労働・人口・文化・社会",
+      "importance": 4,
+      "items": [
+        {
+          "id": "society-001",
+          "title": "ウズベキスタン技能人材1万人の日本就労構想",
+          "summary": "同国移民庁長官が日本での就労について明らかにした。",
+          "importance": 4,
+          "event_date": "2026-12-20",
+          "sources": [
+            {
+              "name": "共同通信",
+              "url": "https://www.kumanichi.com/news/zenkoku/economy?page=12"
+            }
+          ]
+        },
+        {
+          "id": "society-002",
+          "title": "年賀状の郵便局受付開始",
+          "summary": "作業効率化のため従来より5日遅い受付開始となった。",
+          "importance": 2,
+          "event_date": "2026-12-20",
+          "sources": [
+            {
+              "name": "共同通信",
+              "url": "https://kumanichi.com/news/zenkoku/main?page=19"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "warnings": [
+    "一部は報道一覧・転載一覧で確認し、個別本文や一次資料は未照合。",
+    "海外記事の厳密な掲載時刻は未確認。発生日が不明な場合は報道日を使用。",
+    "不動産・住宅・建設は採用なし。全分野の網羅性に限界あり。",
+    "generated_atは配信基準時刻。"
+  ]
+}
