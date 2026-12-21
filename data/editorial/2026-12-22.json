@@ -1,0 +1,165 @@
+{
+  "schema_version": 1,
+  "edition_date": "2026-12-22",
+  "generated_at": "2026-12-22T07:57:43+09:00",
+  "window_start": "2026-12-21T08:00:00+09:00",
+  "window_end": "2026-12-22T07:57:43+09:00",
+  "lead": "米株式市場は続伸する一方、米長期金利は5%台となり、インフレと追加利上げへの警戒が続く。中東の供給懸念から原油も上昇した。国内では省エネ住宅支援の追加受付、二地域居住の調査、ゲノム医療データ利用の進展が確認された。",
+  "sections": [
+    {
+      "id": "finance",
+      "name": "金融・企業",
+      "importance": 4,
+      "items": [
+        {
+          "id": "finance-001",
+          "title": "米株4営業日続伸",
+          "summary": "米主要株価指数はダウ0.45%、S&P500 0.66%、ナスダック0.52%上昇した。",
+          "importance": 4,
+          "event_date": "2026-12-21",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-21/"
+            }
+          ]
+        },
+        {
+          "id": "finance-002",
+          "title": "米10年債利回り5.02%",
+          "summary": "市場では1月の米利上げ確率が85%と織り込まれたと報じられた。",
+          "importance": 4,
+          "event_date": "2026-12-21",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-21/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "housing",
+      "name": "不動産・住宅・建設",
+      "importance": 4,
+      "items": [
+        {
+          "id": "housing-001",
+          "title": "みらいエコ住宅2026、追加受付へ",
+          "summary": "国交省は長期優良住宅・ZEH水準住宅の交付申請追加受付を発表した。",
+          "importance": 4,
+          "event_date": "2026-12-21",
+          "sources": [
+            {
+              "name": "国土交通省",
+              "url": "https://www.mlit.go.jp/report/press/houdou202612.html"
+            }
+          ]
+        },
+        {
+          "id": "housing-002",
+          "title": "二地域居住者200万人",
+          "summary": "国交省は関係人口2151万人、二地域居住者200万人との調査結果を公表した。",
+          "importance": 4,
+          "event_date": "2026-12-21",
+          "sources": [
+            {
+              "name": "国土交通省",
+              "url": "https://www.mlit.go.jp/report/press/houdou202612.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "technology",
+      "name": "科学・AI・技術",
+      "importance": 4,
+      "items": [
+        {
+          "id": "technology-001",
+          "title": "米下院、対中技術輸出規制法案を審議へ",
+          "summary": "中国による米国の機微技術へのアクセスを制限する法案の審議予定が報じられた。",
+          "importance": 4,
+          "event_date": "2026-12-21",
+          "sources": [
+            {
+              "name": "Reuters / Euronext",
+              "url": "https://live.euronext.com/en/financial-news/wall-street-climbs-investors-weigh-ai-inflation-risks"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "health",
+      "name": "医療・公衆衛生",
+      "importance": 4,
+      "items": [
+        {
+          "id": "health-001",
+          "title": "ゲノム医療データのプレ検索開始",
+          "summary": "日本ゲノム医療推進機構がデータ利活用サービスの簡易版・詳細版プレ検索を開始した。",
+          "importance": 4,
+          "event_date": "2026-12-21",
+          "sources": [
+            {
+              "name": "厚生労働省",
+              "url": "https://www.mhlw.go.jp/stf/houdou/houdou_list_202612.html"
+            }
+          ]
+        },
+        {
+          "id": "health-002",
+          "title": "輸入食品監視の中間報告公表",
+          "summary": "厚労省は2026年度輸入食品監視指導計画の中間結果を公表した。",
+          "importance": 3,
+          "event_date": "2026-12-21",
+          "sources": [
+            {
+              "name": "厚生労働省",
+              "url": "https://www.mhlw.go.jp/stf/houdou/houdou_list_202612.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "energy",
+      "name": "環境・エネルギー",
+      "importance": 4,
+      "items": [
+        {
+          "id": "energy-001",
+          "title": "中東の供給懸念で原油上昇",
+          "summary": "米原油は81.94ドル、ブレントは90.71ドルに上昇した。",
+          "importance": 4,
+          "event_date": "2026-12-21",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/business/energy/oil-prices-rise-supply-worries-stoked-by-middle-east-attacks-2026-12-21/"
+            }
+          ]
+        },
+        {
+          "id": "energy-002",
+          "title": "ギリシャ北部で暖房費負担増",
+          "summary": "エネルギー高騰で自治体が支出を削減し、一部世帯の冬季暖房費が6000ユーロに達する可能性が報じられた。",
+          "importance": 3,
+          "event_date": "2026-12-21",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/business/environment/europes-energy-costs-soar-siberia-greece-feels-pinch-2026-12-21/"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "warnings": [
+    "官公庁資料は発表一覧で確認し、個別資料の詳細は未確認。海外記事の厳密な掲載時刻は未確認。政治、国内産業、外交、教育・労働等の網羅性に制約。時刻は実行開始時点を使用。"
+  ]
+}
