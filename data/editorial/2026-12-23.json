@@ -1,0 +1,467 @@
+{
+  "schema_version": 1,
+  "edition_date": "2026-12-23",
+  "generated_at": "2026-12-23T08:02:17+09:00",
+  "window_start": "2026-12-22T08:00:00+09:00",
+  "window_end": "2026-12-23T08:02:17+09:00",
+  "lead": "2027年度予算編成が最終調整に入り、介護報酬の引き上げ方針や重要技術の流出対策が報じられた。海外では米議会が対中半導体規制強化法案を可決し、米半導体株が下落した。EU・IMFはウクライナへの資金支援を進め、米国とイスラエルの新首相が初会談した。中東の供給不安で原油が上昇する一方、国内では不動産投資家保護や再生資源供給網の制度検討が進む。",
+  "sections": [
+    {
+      "id": "politics",
+      "name": "国内政治・法改正・行政",
+      "importance": 5,
+      "items": [
+        {
+          "id": "politics-001",
+          "title": "2027年度予算案、150兆円超の規模で閣僚折衝開始",
+          "summary": "政府は一般会計総額を150兆円超とする方向で、22日から各省の予算項目の最終協議を始めた。",
+          "importance": 5,
+          "event_date": "2026-12-22",
+          "sources": [
+            {
+              "name": "NHK放送内容・TVでた蔵",
+              "url": "https://datazoo.jp/tv/%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9%E3%83%BB%E6%B0%97%E8%B1%A1%E6%83%85%E5%A0%B1/1913805"
+            }
+          ]
+        },
+        {
+          "id": "politics-002",
+          "title": "重要技術の国外流出防止へ外為法改正を検討",
+          "summary": "政府が重要技術の流出対策を強化し、罰則を引き上げる方向で外為法を改正すると報じられた。",
+          "importance": 4,
+          "event_date": "2026-12-22",
+          "sources": [
+            {
+              "name": "共同通信・熊本日日新聞（12月22日報道一覧）",
+              "url": "https://kumanichi.com/news/zenkoku?page=232"
+            }
+          ]
+        },
+        {
+          "id": "politics-003",
+          "title": "衆院定数削減法案、23日成立の公算と報道",
+          "summary": "衆議院の議員定数削減法案について23日に成立する可能性が報じられたが、22日時点の成立は確認されていない。",
+          "importance": 4,
+          "event_date": "2026-12-22",
+          "sources": [
+            {
+              "name": "共同通信・熊本日日新聞（12月22日報道一覧）",
+              "url": "https://kumanichi.com/news/zenkoku?page=232"
+            }
+          ]
+        },
+        {
+          "id": "politics-004",
+          "title": "国連サイバー犯罪条約への署名を閣議決定",
+          "summary": "政府はサイバー犯罪対策や重大犯罪に関する電子証拠共有の国際協力を強化する条約への署名を決めた。",
+          "importance": 4,
+          "event_date": "2026-12-22",
+          "sources": [
+            {
+              "name": "首相官邸",
+              "url": "https://www.kantei.go.jp/jp/kakugi/2026/kakugi-2026122201.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "economy",
+      "name": "国内経済・産業",
+      "importance": 4,
+      "items": [
+        {
+          "id": "economy-001",
+          "title": "地方の投資促進へ5年間の別枠予算を検討",
+          "summary": "政府が地域経済活性化を目的とした別枠予算を設け、5年間の投資支援を行う方針と報じられた。",
+          "importance": 4,
+          "event_date": "2026-12-22",
+          "sources": [
+            {
+              "name": "共同通信・熊本日日新聞（12月22日報道一覧）",
+              "url": "https://kumanichi.com/news/zenkoku?page=165"
+            }
+          ]
+        },
+        {
+          "id": "economy-002",
+          "title": "ダイハツ、軽自動車向け本格HVを2027年春発売へ",
+          "summary": "小型のシリーズ方式ハイブリッドを開発し、従来のガソリン車比で燃費を2～3割改善する新モデルを投入する計画を公表した。",
+          "importance": 4,
+          "event_date": "2026-12-22",
+          "sources": [
+            {
+              "name": "ダイハツ",
+              "url": "https://www.daihatsu.com/jp/news/2026/20261222-1.html"
+            },
+            {
+              "name": "Car Watch",
+              "url": "https://car.watch.impress.co.jp/docs/news/2166782.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "name": "金融・企業",
+      "importance": 4,
+      "items": [
+        {
+          "id": "finance-001",
+          "title": "ソニー、タムロンの完全子会社化提案を撤回",
+          "summary": "タムロンは22日、前日にソニーから撤回の連絡を受けたことを発表し、買収提案の検討を終了した。",
+          "importance": 3,
+          "event_date": "2026-12-22",
+          "sources": [
+            {
+              "name": "Reuters・ニューズウィーク日本版",
+              "url": "https://www.newsweekjapan.jp/articles/-/344072?display=b"
+            },
+            {
+              "name": "ITmedia",
+              "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004277/"
+            }
+          ]
+        },
+        {
+          "id": "finance-002",
+          "title": "米半導体株が急落、ナスダック1.1％安",
+          "summary": "対中半導体輸出規制強化を巡る懸念から、22日の米市場はナスダックが1.1％、S&P500が0.4％下落した。",
+          "importance": 4,
+          "event_date": "2026-12-22",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-22/"
+            }
+          ]
+        },
+        {
+          "id": "finance-003",
+          "title": "ウリ信用組合、14億円の着服隠蔽と報道",
+          "summary": "着服の隠蔽が報じられ、検査忌避の疑いによる告発も検討されていると伝えられた。",
+          "importance": 4,
+          "event_date": "2026-12-22",
+          "sources": [
+            {
+              "name": "共同通信・熊本日日新聞（12月22日報道一覧）",
+              "url": "https://kumanichi.com/news/zenkoku?page=232"
+            }
+          ]
+        },
+        {
+          "id": "finance-004",
+          "title": "大和証券グループ、株担保ローンの上限引き上げ方針",
+          "summary": "社長が株式担保ローンの上限を3000万円から10億円へ引き上げる方針を表明したと報じられた。",
+          "importance": 3,
+          "event_date": "2026-12-22",
+          "sources": [
+            {
+              "name": "朝日新聞アルキキ・19時版",
+              "url": "https://listen.style/p/pyjfhr6u/a5lhqzrq"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "real_estate",
+      "name": "不動産・住宅・建設",
+      "importance": 4,
+      "items": [
+        {
+          "id": "real_estate-001",
+          "title": "不動産特定共同事業の投資家保護を検討",
+          "summary": "国土交通省は開発型商品の増加などを踏まえ、投資家保護を強化する検討会を設置し、2027年1月19日に初会合を予定する。",
+          "importance": 4,
+          "event_date": "2026-12-22",
+          "sources": [
+            {
+              "name": "国土交通省",
+              "url": "https://www.mlit.go.jp/report/press/tochi_fudousan_kensetsugyo05_hh_000001_00288.html"
+            }
+          ]
+        },
+        {
+          "id": "real_estate-002",
+          "title": "新幹線整備の地方債償還期間を40年へ延長する方針",
+          "summary": "政府が新幹線整備に伴う自治体負担を軽減するため地方債の償還期間を40年とする方針を示したと報じられた。",
+          "importance": 3,
+          "event_date": "2026-12-22",
+          "sources": [
+            {
+              "name": "共同通信・熊本日日新聞（12月22日報道一覧）",
+              "url": "https://kumanichi.com/news/zenkoku?page=232"
+            }
+          ]
+        },
+        {
+          "id": "real_estate-003",
+          "title": "都市型水害対策に190億円計上へ",
+          "summary": "千葉県の豪雨被害を受け、政府が第2次補正予算案に都市型水害対策費190億円を計上する方向と報じられた。",
+          "importance": 4,
+          "event_date": "2026-12-22",
+          "sources": [
+            {
+              "name": "共同通信・熊本日日新聞（12月22日報道一覧）",
+              "url": "https://kumanichi.com/news/zenkoku?page=165"
+            }
+          ]
+        },
+        {
+          "id": "real_estate-004",
+          "title": "リーガロイヤルホテル大阪、建て替え後は複合施設へ",
+          "summary": "運営会社が建て替え後のホテルを複合ビルの一部とする計画を説明したと報じられた。",
+          "importance": 3,
+          "event_date": "2026-12-22",
+          "sources": [
+            {
+              "name": "朝日新聞アルキキ・17時版",
+              "url": "https://listen.style/p/pyjfhr6u/jq9rwvhl"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "international",
+      "name": "外交・国際情勢",
+      "importance": 5,
+      "items": [
+        {
+          "id": "international-001",
+          "title": "EUがウクライナに約98億ユーロ送金、IMFも16億ドル承認",
+          "summary": "EUは防衛向け83.7億ユーロと財政支援14.5億ユーロを実行し、IMFも約16億ドルの追加融資を承認した。",
+          "importance": 5,
+          "event_date": "2026-12-22",
+          "sources": [
+            {
+              "name": "欧州委員会",
+              "url": "https://defence-industry-space.ec.europa.eu/commission-disburses-nearly-eur10-billion-ukraine-under-eur90-billion-ukraine-support-loan-2026-12-22_en?prefLang=hu"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/europe/imf-approves-16-billion-ukraine-russian-attacks-strain-economy-2026-12-22/"
+            }
+          ]
+        },
+        {
+          "id": "international-002",
+          "title": "米大統領とイスラエル新首相が初会談",
+          "summary": "トランプ大統領とアイゼンコット首相が会談し、イラン問題やガザの和平計画などを協議することが報じられた。",
+          "importance": 5,
+          "event_date": "2026-12-22",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/middle-east/trump-israels-eisenkot-meet-first-time-with-iran-gaza-agenda-2026-12-22/"
+            }
+          ]
+        },
+        {
+          "id": "international-003",
+          "title": "キーウでロシアの攻撃、住宅やインフラ被害",
+          "summary": "22日、キーウで住宅や学校、インフラが被害を受け、電力・水道の供給にも障害が発生したと報じられた。",
+          "importance": 4,
+          "event_date": "2026-12-22",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/russian-attacks-kyiv-hit-apartment-buildings-injure-two-2026-12-22/"
+            }
+          ]
+        },
+        {
+          "id": "international-004",
+          "title": "北朝鮮、核戦力強化の継続方針を表明",
+          "summary": "金正恩氏が党中央委員会総会で核戦力強化を堅持する方針を示したと22日に報じられた。発言の正確な日時は未確認。",
+          "importance": 4,
+          "event_date": "2026-12-22",
+          "sources": [
+            {
+              "name": "朝日新聞アルキキ・14時版",
+              "url": "https://listen.style/p/pyjfhr6u/9tdgpmzd"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "technology",
+      "name": "科学・AI・技術",
+      "importance": 5,
+      "items": [
+        {
+          "id": "technology-001",
+          "title": "米議会、対中先端半導体輸出規制強化法案を可決",
+          "summary": "米下院が上院可決済みの法案を331対0で可決し、日本やオランダなどの同盟国にも規制強化を求める内容が含まれる。大統領署名は未確認。",
+          "importance": 5,
+          "event_date": "2026-12-22",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/china/global-markets-view-europe-2026-12-22/"
+            }
+          ]
+        },
+        {
+          "id": "technology-002",
+          "title": "NHK ONEで1871件の個人情報漏えい",
+          "summary": "NHKは21日に発生した不正アクセスについて、1937件のアカウントでパスワードが不正変更され、1871件の情報漏えいを確認したと22日に発表した。",
+          "importance": 4,
+          "event_date": "2026-12-21",
+          "sources": [
+            {
+              "name": "TBS",
+              "url": "https://newsdig.tbs.co.jp/articles/withbloomberg/3176462?display=1"
+            },
+            {
+              "name": "読売新聞・ライブドアニュース",
+              "url": "https://news.livedoor.com/article/detail/33128378/"
+            }
+          ]
+        },
+        {
+          "id": "technology-003",
+          "title": "電力・ガス取引監視等委員会に不正アクセス",
+          "summary": "電力・ガス会社員らのメールアドレスなど約2000件が漏えいした可能性が報じられた。",
+          "importance": 3,
+          "event_date": "2026-12-22",
+          "sources": [
+            {
+              "name": "朝日新聞アルキキ・19時版",
+              "url": "https://listen.style/p/pyjfhr6u/a5lhqzrq"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "health",
+      "name": "医療・公衆衛生",
+      "importance": 5,
+      "items": [
+        {
+          "id": "health-001",
+          "title": "介護報酬3.71％引き上げへ",
+          "summary": "政府が物価高などへの対応として介護報酬を3.71％引き上げる方針と報じられた。最終決定や配分の詳細は未確認。",
+          "importance": 5,
+          "event_date": "2026-12-22",
+          "sources": [
+            {
+              "name": "毎日新聞（12月22日報道一覧）",
+              "url": "https://www.sugotoku.docomo.ne.jp/cs/cpsite.html?url=https%3A%2F%2Fssl.mainichi.jp%2Fdocomo_sugotoku%2Fcontents.php%3Fget%3Dhttp%3A%2F%2Fsp.mainichi.jp%2Fp%2Fds%2Fm%2F%3Fg%3D01"
+            }
+          ]
+        },
+        {
+          "id": "health-002",
+          "title": "血管炎治療薬タブネオスの承認取り消し処分",
+          "summary": "厚生労働省は承認申請資料に重要な臨床試験情報の欠落があったとして、製造販売承認・希少疾病用医薬品指定の取り消しと業務改善命令を発表した。",
+          "importance": 4,
+          "event_date": "2026-12-22",
+          "sources": [
+            {
+              "name": "厚生労働省・大臣会見",
+              "url": "https://www.mhlw.go.jp/stf/kaiken/daijin/0000194708_01008.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "environment",
+      "name": "環境・エネルギー",
+      "importance": 5,
+      "items": [
+        {
+          "id": "environment-001",
+          "title": "中東の供給不安で原油3％超上昇",
+          "summary": "サウジアラビアのエネルギー施設などへの攻撃を受け、22日の原油先物はWTI84.34ドル、ブレント93.90ドルとなった。",
+          "importance": 5,
+          "event_date": "2026-12-22",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/business/energy/oil-holds-steady-middle-east-risks-offset-rising-supply-2026-12-22/"
+            },
+            {
+              "name": "Reuters・市場概況",
+              "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-22/"
+            }
+          ]
+        },
+        {
+          "id": "environment-002",
+          "title": "再生資源の供給網強化に向け報告書公表",
+          "summary": "環境省と経済産業省の検討会が、再資源化拠点の整備や投資を促す経済的支援の仕組みに関する議論を取りまとめた。",
+          "importance": 4,
+          "event_date": "2026-12-22",
+          "sources": [
+            {
+              "name": "環境省",
+              "url": "https://www.env.go.jp/press/press_05969.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "society",
+      "name": "教育・労働・人口・文化・その他社会",
+      "importance": 3,
+      "items": [
+        {
+          "id": "society-001",
+          "title": "彦根城の世界遺産推薦を閣議了解",
+          "summary": "政府は彦根城の正式な推薦書をユネスコに提出する方針を決め、2028年夏ごろの登録審査を目指す。",
+          "importance": 3,
+          "event_date": "2026-12-22",
+          "sources": [
+            {
+              "name": "文化庁",
+              "url": "https://www.bunka.go.jp/koho_hodo_oshirase/hodohappyo/94480201.html"
+            },
+            {
+              "name": "滋賀県",
+              "url": "https://www.pref.shiga.lg.jp/sd00/press-release/hikonejo/36065.html"
+            }
+          ]
+        },
+        {
+          "id": "society-002",
+          "title": "平日の通勤外出がコロナ前水準に回復",
+          "summary": "国土交通省の調査では平日の通勤による外出がコロナ禍前の水準に戻る一方、休日外出は特に20代で減少した。",
+          "importance": 3,
+          "event_date": "2026-12-22",
+          "sources": [
+            {
+              "name": "国土交通省（12月22日発表一覧）",
+              "url": "https://www.mlit.go.jp/report/press/houdou202612.html"
+            }
+          ]
+        },
+        {
+          "id": "society-003",
+          "title": "茨城大付属小のいじめ問題、第三者委報告書公表",
+          "summary": "茨城大学が第三者委員会の報告書公表を受け、付属小学校のいじめへの認識不足について謝罪したと報じられた。",
+          "importance": 3,
+          "event_date": "2026-12-22",
+          "sources": [
+            {
+              "name": "毎日新聞（12月22日報道一覧）",
+              "url": "https://www.sugotoku.docomo.ne.jp/cs/cpsite.html?url=https%3A%2F%2Fssl.mainichi.jp%2Fdocomo_sugotoku%2Fcontents.php%3Fget%3Dhttp%3A%2F%2Fsp.mainichi.jp%2Fp%2Fds%2Fm%2F%3Fg%3D01"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "warnings": [
+    "一部は日付付き報道一覧・放送概要で確認し、個別記事本文・一次資料の照合は未完了。",
+    "海外報道の厳密な掲載時刻と一部の発生日は未確認。発生日が特定できない場合は報道日を使用し、要旨にその旨を記載。",
+    "科学の基礎研究、アフリカ・中南米などの地域報道の網羅性には改善余地がある。",
+    "generated_atとwindow_endは配信基準の実行開始時刻。"
+  ]
+}
