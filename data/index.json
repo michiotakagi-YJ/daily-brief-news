@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-26T08:07:51.211339+09:00",
+  "updated_at": "2026-12-26T08:08:58.861608+09:00",
   "days": [
     {
       "date": "2026-12-26",
-      "count": 470,
+      "count": 472,
       "importance_A": 7,
-      "importance_B": 457
+      "importance_B": 459
     },
     {
       "date": "2026-12-25",
@@ -458,10 +458,11 @@
       "importance_B": 2
     }
   ],
-  "sources_ok": 14,
+  "sources_ok": 13,
   "sources_total": 15,
   "sources_failed": [
+    "nhk_headlines",
     "impress_crypto"
   ],
-  "new_items": 36
+  "new_items": 2
 }
