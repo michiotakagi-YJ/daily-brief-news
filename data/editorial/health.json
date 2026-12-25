@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-26T03:04:10+09:00",
+  "checked_at": "2026-12-26T08:05:18+09:00",
   "expected_date": "2026-12-26",
   "last_published": {
     "date": "2026-12-25",
@@ -8,6 +8,12 @@
   },
   "current_day_present": false,
   "invalid_editions": [],
-  "attempt": null,
+  "attempt": {
+    "schema_version": 1,
+    "date": "2026-12-26",
+    "source": "chatgpt_scheduled_task",
+    "status": "started",
+    "started_at": "2026-12-26T08:04:19+09:00"
+  },
   "status": "awaiting_edition"
 }
