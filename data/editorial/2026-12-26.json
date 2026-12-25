@@ -1,0 +1,455 @@
+{
+  "schema_version": 1,
+  "edition_date": "2026-12-26",
+  "generated_at": "2026-12-26T08:07:24+09:00",
+  "window_start": "2026-12-25T08:00:00+09:00",
+  "window_end": "2026-12-26T08:04:19+09:00",
+  "lead": "政府が2027年度予算案と税制改正大綱を閣議決定し、住宅ローン支援や新築マンション短期転売対策を打ち出した。国内の物価上昇が続く中、冬季賞与は過去最高となり、住宅着工も増加した。海外ではウクライナの停戦状況や台湾周辺の緊張、コンゴの洪水が注目される。技術面では自動運転の国際基準導入や廃棄シリコンの再資源化研究が進んだ。",
+  "sections": [
+    {
+      "id": "politics",
+      "name": "国内政治・法改正・行政",
+      "importance": 5,
+      "items": [
+        {
+          "id": "politics-001",
+          "title": "2027年度予算案、151兆6587億円で閣議決定",
+          "summary": "政府が過去最大の一般会計予算案を決め、国債費は34兆6657億円と前年度より3兆3900億円増える。",
+          "importance": 5,
+          "event_date": "2026-12-25",
+          "sources": [
+            {
+              "name": "首相官邸",
+              "url": "https://www.kantei.go.jp/jp/kakugi/2026/kakugi-2026122501.html"
+            },
+            {
+              "name": "財務省",
+              "url": "https://www.mof.go.jp/about_mof/mof_budget/budget/fy2027/20261225.html"
+            },
+            {
+              "name": "みんかぶ",
+              "url": "https://fx.minkabu.jp/news/388138"
+            }
+          ]
+        },
+        {
+          "id": "politics-002",
+          "title": "2027年度税制改正大綱を閣議決定",
+          "summary": "企業の事業再編や賃上げ・設備投資を促す税制、事業承継の新特例、家事支援費の税額控除などを盛り込んだ。",
+          "importance": 5,
+          "event_date": "2026-12-25",
+          "sources": [
+            {
+              "name": "財務省",
+              "url": "https://www.mof.go.jp/tax_policy/tax_reform/outline/fy2027/09taikou_gaiyou.pdf"
+            },
+            {
+              "name": "首相官邸",
+              "url": "https://www.kantei.go.jp/jp/kakugi/2026/kakugi-2026122501.html"
+            }
+          ]
+        },
+        {
+          "id": "politics-003",
+          "title": "新党「自由党」が正式発足",
+          "summary": "羽田次郎氏が党首、小沢一郎氏が幹事長となり、設立届が受理され、発足時に現職国会議員6人が所属する。",
+          "importance": 3,
+          "event_date": "2026-12-25",
+          "sources": [
+            {
+              "name": "TBS",
+              "url": "https://newsdig.tbs.co.jp/articles/withbloomberg/3184444?display=1"
+            },
+            {
+              "name": "共同通信",
+              "url": "https://kumanichi.com/articles/2072951"
+            }
+          ]
+        },
+        {
+          "id": "politics-004",
+          "title": "陸自隊員死亡事件の特別防衛監察、初期報告を公表",
+          "summary": "防衛相への報告に重要情報が十分反映されていなかったことなどが判明し、調査は継続する。",
+          "importance": 4,
+          "event_date": "2026-12-25",
+          "sources": [
+            {
+              "name": "防衛省",
+              "url": "https://www.mod.go.jp/j/press/kisha/2026/1225a.html"
+            },
+            {
+              "name": "FNN",
+              "url": "https://www.fnn.jp/articles/-/1178952"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "economy",
+      "name": "国内経済・産業",
+      "importance": 4,
+      "items": [
+        {
+          "id": "economy-001",
+          "title": "東京都区部の12月コアCPI、前年比3.1％上昇",
+          "summary": "生鮮食品を除く消費者物価の伸びが前月の改定値2.8％から拡大した。",
+          "importance": 4,
+          "event_date": "2026-12-25",
+          "sources": [
+            {
+              "name": "トレーダーズ・ウェブ",
+              "url": "https://www.traderswebfx.jp/news/article/1247871"
+            },
+            {
+              "name": "みんかぶ",
+              "url": "https://fx.minkabu.jp/news/388138"
+            }
+          ]
+        },
+        {
+          "id": "economy-002",
+          "title": "ガソリン補助金の追加財源1兆6472億円を計上",
+          "summary": "第2次補正予算案に燃料価格抑制策の財源を盛り込み、経産相は約半年分の支援が可能と説明した。",
+          "importance": 4,
+          "event_date": "2026-12-25",
+          "sources": [
+            {
+              "name": "ANN・KBC",
+              "url": "https://kbc.co.jp/news/detail.php?cat=finance&date=0&id=202612251602_0001"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "name": "金融・企業",
+      "importance": 4,
+      "items": [
+        {
+          "id": "finance-001",
+          "title": "ゆうちょ国際送金サービスで顧客情報漏えい",
+          "summary": "不正アクセスによって送金人379人、受取人360人の情報漏えいを確認し、サービスを停止して調査中である。",
+          "importance": 4,
+          "event_date": "2026-12-25",
+          "sources": [
+            {
+              "name": "ゆうちょ銀行",
+              "url": "https://www.jp-bank.japanpost.jp/news/2026/news_id002656.html"
+            },
+            {
+              "name": "共同通信",
+              "url": "https://kumanichi.com/articles/2073213"
+            }
+          ]
+        },
+        {
+          "id": "finance-002",
+          "title": "日経平均370円安、6万245円で終了",
+          "summary": "25日の東京市場は日経平均が60245.04円に下落し、新発10年国債利回りは15時台に2.715％、円相場は1ドル161円台後半だった。",
+          "importance": 3,
+          "event_date": "2026-12-25",
+          "sources": [
+            {
+              "name": "OANDA・市場ニュース",
+              "url": "https://www.oanda.jp/lab-education/market_news/mn_1050769_202612251538/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "realestate",
+      "name": "不動産・住宅・建設",
+      "importance": 4,
+      "items": [
+        {
+          "id": "realestate-001",
+          "title": "住宅ローン対策パッケージ、10年固定型を開発へ",
+          "summary": "住宅金融支援機構による10年固定型商品の開発やフラット35の金利優遇拡充を進め、2027年春から秋に順次実施する方針。",
+          "importance": 4,
+          "event_date": "2026-12-25",
+          "sources": [
+            {
+              "name": "国土交通省",
+              "url": "https://www.mlit.go.jp/report/press/house02_hh_000252.html"
+            }
+          ]
+        },
+        {
+          "id": "realestate-002",
+          "title": "11月新設住宅着工、前年同月比4.9％増",
+          "summary": "持家は減ったが貸家と分譲住宅が増え、季節調整済み年率換算値も前月比5.1％増加した。",
+          "importance": 4,
+          "event_date": "2026-12-25",
+          "sources": [
+            {
+              "name": "国土交通省",
+              "url": "https://www.mlit.go.jp/report/press/joho04_hh_001405.html"
+            }
+          ]
+        },
+        {
+          "id": "realestate-003",
+          "title": "新築マンション超短期売買の税率を39％から52％へ引き上げる方針",
+          "summary": "税制改正大綱は新築後1年未満の物件を取得年の翌年末までに売る場合の個人の譲渡所得税率（所得税・住民税合計）を引き上げる方針を示した。",
+          "importance": 4,
+          "event_date": "2026-12-25",
+          "sources": [
+            {
+              "name": "財務省",
+              "url": "https://www.mof.go.jp/tax_policy/tax_reform/outline/fy2027/09taikou_gaiyou.pdf"
+            }
+          ],
+          "context": "法改正前の大綱段階であり、都市部の一定地域で取得後1年以内に譲渡した場合の取得税特例除外も盛り込まれた。"
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "name": "外交・国際情勢",
+      "importance": 5,
+      "items": [
+        {
+          "id": "world-001",
+          "title": "ウクライナ停戦中、大規模遠距離攻撃の報告なし",
+          "summary": "米軍はクリスマス停戦開始後の大規模遠距離攻撃が報告されていないと説明する一方、前線では交戦が続き、双方の違反主張は独立確認されていない。",
+          "importance": 5,
+          "event_date": "2026-12-25",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/europe/several-people-injured-strikes-ukraines-zaporizhzhia-authorities-say-2026-12-25/"
+            }
+          ]
+        },
+        {
+          "id": "world-002",
+          "title": "フィンランド領空で撃墜した物体、ロシア巡航ミサイルの可能性高い",
+          "summary": "フィンランド政府は23日に領空内で撃墜した物体について25日に見解を示した。",
+          "importance": 4,
+          "event_date": "2026-12-25",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/business/aerospace-defense/finlands-president-says-object-shot-down-finland-was-russian-cruise-missile-2026-12-25/"
+            }
+          ]
+        },
+        {
+          "id": "world-003",
+          "title": "台湾、中国の海上交通規制指示に従わないよう船舶に要請",
+          "summary": "台湾当局が中国の台湾東方での海上活動に抗議し、中国側の交通管制に従わないよう求めた。",
+          "importance": 4,
+          "event_date": "2026-12-24",
+          "sources": [
+            {
+              "name": "Reuters転載",
+              "url": "https://malaysia.news.yahoo.com/china-launches-maritime-enforcement-east-021340875.html"
+            }
+          ]
+        },
+        {
+          "id": "world-004",
+          "title": "ローマ教皇、クリスマスに紛争終結とAIの慎重な活用を訴え",
+          "summary": "教皇レオ14世がガザ、スーダン、ウクライナの苦境に言及し、AIや経済的利益が人間の尊厳を損なわないよう警鐘を鳴らした。",
+          "importance": 3,
+          "event_date": "2026-12-25",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/europe/pope-leo-sounds-alarm-about-ai-christmas-sermon-2026-12-25/"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/25/pope-leo-laments-suffering-in-gaza-sudan-ukraine-in-christmas-blessing"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "technology",
+      "name": "科学・AI・技術",
+      "importance": 5,
+      "items": [
+        {
+          "id": "technology-001",
+          "title": "レベル4自動運転の国際基準を国内導入",
+          "summary": "国交省が安全性やメーカーの管理・市販後監視を定める保安基準改正を公布し、運転席のない車両にも対応する。",
+          "importance": 5,
+          "event_date": "2026-12-25",
+          "sources": [
+            {
+              "name": "国土交通省",
+              "url": "https://www.mlit.go.jp/report/press/jidosha10_hh_000367.html"
+            }
+          ],
+          "context": "原則2026年12月27日施行、運転席のない車両に関する一部改正は2027年1月30日施行。"
+        },
+        {
+          "id": "technology-002",
+          "title": "廃棄シリコンとCO2から多孔質シリカを合成",
+          "summary": "横浜国立大などが比表面積900平方メートル毎グラム超の材料を作り、ギ酸の併産と触媒担体への応用を確認した。",
+          "importance": 3,
+          "event_date": "2026-12-23",
+          "sources": [
+            {
+              "name": "JST・横浜国立大学",
+              "url": "https://www.jst.go.jp/pr/announce/20261225/index.html"
+            }
+          ],
+          "context": "論文掲載は23日現地時間、共同発表は25日。商業化の採算性は未確認。"
+        },
+        {
+          "id": "technology-003",
+          "title": "国交省のメールシステムに不正アクセス",
+          "summary": "職員のメールの一部が第三者に閲覧され、個人情報が流出した可能性を公表した。",
+          "importance": 4,
+          "event_date": "2026-12-16",
+          "sources": [
+            {
+              "name": "国土交通省",
+              "url": "https://www.mlit.go.jp/report/press/joho02_hh_000008.html"
+            }
+          ],
+          "context": "16日に判明、25日公表。影響範囲は調査中。"
+        }
+      ]
+    },
+    {
+      "id": "health",
+      "name": "医療・公衆衛生",
+      "importance": 4,
+      "items": [
+        {
+          "id": "health-001",
+          "title": "介護職員数215.2万人、前年より2.6万人増",
+          "summary": "厚労省が2025年10月1日時点の介護職員数を公表し、過去最多水準に近づいたことが分かった。",
+          "importance": 4,
+          "event_date": "2026-12-25",
+          "sources": [
+            {
+              "name": "厚生労働省",
+              "url": "https://www.mhlw.go.jp/stf/newpage_78204.html"
+            },
+            {
+              "name": "介護ニュースJoint",
+              "url": "https://www.joint-kaigo.com/articles/51557/"
+            }
+          ]
+        },
+        {
+          "id": "health-002",
+          "title": "冷蔵庫部品の自主回収、溶出試験結果を更新",
+          "summary": "厚労省は自主回収対象の部品についてビスフェノールA類の水への溶出が引き続き検出されず、直ちに健康影響を示す情報は得られていないと発表した。",
+          "importance": 3,
+          "event_date": "2026-12-25",
+          "sources": [
+            {
+              "name": "厚生労働省",
+              "url": "https://www.mhlw.go.jp/stf/newpage_78339.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "environment",
+      "name": "環境・エネルギー",
+      "importance": 4,
+      "items": [
+        {
+          "id": "environment-001",
+          "title": "コンゴ首都キンシャサの洪水、115人死亡",
+          "summary": "21日以降の豪雨で5600世帯以上が被災し、医療施設や衛生設備も損傷したと25日に報じられた。",
+          "importance": 4,
+          "event_date": "2026-12-24",
+          "sources": [
+            {
+              "name": "コンゴ通信ACP",
+              "url": "https://acp.cd/nation/rdc-115-morts-et-12-personnes-disparues-bilan-des-pluies-torrentielles-a-kinshasagouvernement/"
+            },
+            {
+              "name": "Reuters・ニューズウィーク日本版",
+              "url": "https://www.newsweekjapan.jp/articles/-/344457?display=b"
+            }
+          ]
+        },
+        {
+          "id": "environment-002",
+          "title": "北海道・三陸沖後発地震の特別な注意呼びかけ終了",
+          "summary": "25日22時で特別な備えの呼びかけ期間が終わったが、気象庁は引き続き日常の地震・津波対策を求めている。",
+          "importance": 4,
+          "event_date": "2026-12-25",
+          "sources": [
+            {
+              "name": "気象庁",
+              "url": "https://www.jma.go.jp/jma/press/2612/25e/202612251700.html"
+            },
+            {
+              "name": "FNN",
+              "url": "https://www.fnn.jp/articles/-/1179214"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "society",
+      "name": "教育・労働・人口・文化・その他社会",
+      "importance": 4,
+      "items": [
+        {
+          "id": "society-001",
+          "title": "11月完全失業率2.5％、有効求人倍率1.20倍",
+          "summary": "失業率は前月から0.1ポイント上昇する一方、有効求人倍率も1.19倍から小幅に上昇した。",
+          "importance": 4,
+          "event_date": "2026-12-25",
+          "sources": [
+            {
+              "name": "トレーダーズ・ウェブ",
+              "url": "https://www.traderswebfx.jp/news/article/1247871"
+            }
+          ]
+        },
+        {
+          "id": "society-002",
+          "title": "大手企業の冬季賞与、平均約105万円で最高更新",
+          "summary": "経団連の170社集計では平均妥結額104万9991円で、前年比4.49％増となった。",
+          "importance": 4,
+          "event_date": "2026-12-25",
+          "sources": [
+            {
+              "name": "共同通信",
+              "url": "https://www.oanda.jp/lab-education/market_news/kn_2026122501001217/"
+            },
+            {
+              "name": "アドバンスニュース",
+              "url": "https://www.advance-news.co.jp/news/2026/12/post-5315.html"
+            }
+          ]
+        },
+        {
+          "id": "society-003",
+          "title": "ナイジェリアで食料配布の誤情報に伴う群衆事故",
+          "summary": "南部カラバルで実施されていないコメ配布の情報を受けて人々が集まり、少なくとも19人が死亡したと警察が発表した。",
+          "importance": 3,
+          "event_date": "2026-12-25",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/africa/crowd-crush-kills-19-nigeria-after-false-report-christmas-food-handout-2026-12-25/"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "warnings": [
+    "時刻を確認できない海外記事・官公庁発表については公表日と現地日付を基準に選定。厳密な時間帯の照合には限界がある。",
+    "中南米、海外医療、文化・教育分野などの網羅性に改善余地がある。",
+    "一部の国内統計は報道値を採用。税制改正大綱は法律成立とは区別。"
+  ]
+}
