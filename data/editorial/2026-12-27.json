@@ -1,0 +1,325 @@
+{
+  "schema_version": 1,
+  "edition_date": "2026-12-27",
+  "generated_at": "2026-12-27T08:00:29+09:00",
+  "window_start": "2026-12-26T08:00:00+09:00",
+  "window_end": "2026-12-27T08:00:29+09:00",
+  "lead": "ウクライナのクリスマス停戦が終了し、首都への攻撃が再開された。イラクやキューバを巡る緊張も続く。コンゴ民主共和国のエボラ出血熱は死者7000人を超えた。国内では大雪が年末の交通を直撃し、市街地再開発の公的補助金増加や児童相談所の支援体制不足が調査で明らかになった。",
+  "sections": [
+    {
+      "id": "politics",
+      "name": "国内政治・法改正・行政",
+      "importance": 4,
+      "items": [
+        {
+          "id": "politics-001",
+          "title": "自民14道県連、2025年の政治資金パーティー収入8.09億円",
+          "summary": "共同通信が26日に収支報告書を分析し、開催した県連が前年の4から14に増えたことが判明した。",
+          "importance": 3,
+          "event_date": "2026-12-26",
+          "sources": [
+            {
+              "name": "共同通信・熊本日日新聞",
+              "url": "https://kumanichi.com/articles/2073387"
+            }
+          ]
+        },
+        {
+          "id": "politics-002",
+          "title": "児童相談所の75％が保護者支援不足と回答",
+          "summary": "全国243カ所のうち回答した93カ所を対象とする共同通信調査で、70カ所が虐待した保護者への支援体制が不十分と答えた。",
+          "importance": 4,
+          "event_date": "2026-12-26",
+          "sources": [
+            {
+              "name": "共同通信・熊本日日新聞",
+              "url": "https://www.kumanichi.com/articles/2073254"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "economy",
+      "name": "国内経済・産業",
+      "importance": 3,
+      "items": [
+        {
+          "id": "economy-001",
+          "title": "京成押上線、脱線事故から3日ぶり全線再開",
+          "summary": "26日に復旧と安全確認が完了し、減便しながら全線の運転を再開した。事故原因は調査中。",
+          "importance": 3,
+          "event_date": "2026-12-26",
+          "sources": [
+            {
+              "name": "FNN",
+              "url": "https://www.fnn.jp/articles/FNN/1179462"
+            },
+            {
+              "name": "京成電鉄",
+              "url": "https://www.keisei.co.jp/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "name": "金融・企業",
+      "importance": 4,
+      "items": [
+        {
+          "id": "finance-001",
+          "title": "ベネッセ、個人・学校向けデジタルサービス全面停止",
+          "summary": "24日に不正アクセスを検知したベネッセのサービス停止が26日に報じられた。漏えいの有無や復旧時期は調査中。",
+          "importance": 4,
+          "event_date": "2026-12-24",
+          "sources": [
+            {
+              "name": "共同通信",
+              "url": "https://news.livedoor.com/article/detail/33162935/"
+            },
+            {
+              "name": "ベネッセ",
+              "url": "https://company.benesse.co.jp/notice/post.html"
+            }
+          ]
+        },
+        {
+          "id": "finance-002",
+          "title": "中国の合成ダイヤ拡大、世界の天然石市場を圧迫",
+          "summary": "26日のロイター報道によると、中国は合成ダイヤ原石の世界生産能力の約63％を占め、天然石との価格差と需要低迷が業界を圧迫している。",
+          "importance": 3,
+          "event_date": "2026-12-26",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/business/retail-consumer/chinas-lab-grown-diamond-boom-fading-demand-squeeze-global-industry-2026-12-26/"
+            }
+          ]
+        },
+        {
+          "id": "finance-003",
+          "title": "米消防車の納車待ち最長4年、価格は約110万ドル",
+          "summary": "26日のロイター取材で、受注残と生産上の制約により消防車の調達期間が長期化し、自治体の負担が拡大していることが報じられた。",
+          "importance": 3,
+          "event_date": "2026-12-26",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/business/autos-transportation/us-fire-truck-maker-struggles-clear-backlog-despite-expansion-2026-12-26/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "real-estate",
+      "name": "不動産・住宅・建設",
+      "importance": 4,
+      "items": [
+        {
+          "id": "real-estate-001",
+          "title": "再開発143地区の補助金、当初比約3000億円増",
+          "summary": "共同通信の26日公表の調査では、2026年3月末時点の計画補助金が約1兆5600億円、事業費は約12兆円となり、約6割で計画期間が延びた。",
+          "importance": 4,
+          "event_date": "2026-12-26",
+          "sources": [
+            {
+              "name": "共同通信・熊本日日新聞",
+              "url": "https://www.kumanichi.com/articles/2073307"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "international",
+      "name": "外交・国際情勢",
+      "importance": 5,
+      "items": [
+        {
+          "id": "international-001",
+          "title": "ウクライナのクリスマス停戦終了、キーウへの攻撃再開",
+          "summary": "48時間の一時停戦終了後、26日にロシアがウクライナ首都への攻撃を再開した。",
+          "importance": 5,
+          "event_date": "2026-12-26",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/europe/mayor-says-missiles-struck-kyiv-after-christmas-ceasefire-2026-12-25/"
+            }
+          ]
+        },
+        {
+          "id": "international-002",
+          "title": "イラク、武装組織の脅迫を受け全土で最高警戒態勢",
+          "summary": "親イラン武装組織の脅迫を受け、イラク政府が26日に軍・治安部隊の警戒水準を最高段階へ引き上げた。",
+          "importance": 4,
+          "event_date": "2026-12-26",
+          "sources": [
+            {
+              "name": "Reuters・ThePrint",
+              "url": "https://theprint.in/world/iraq-puts-security-forces-on-highest-alert-nationwide-after-kataib-hezbollah-threats/3137187/"
+            }
+          ]
+        },
+        {
+          "id": "international-003",
+          "title": "キューバ沖で米軍艦確認、米キューバ間の緊張続く",
+          "summary": "ロイターが26日、24日にキューバ沖で撮影された米軍艦の存在を確認したと報道した。具体的な任務は不明。",
+          "importance": 4,
+          "event_date": "2026-12-24",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/americas/us-warship-spotted-off-cuba-fears-military-strike-mount-2026-12-26/"
+            }
+          ]
+        },
+        {
+          "id": "international-004",
+          "title": "韓国、原子力潜水艦の建造着手方針",
+          "summary": "韓国大統領は26日、原子力潜水艦の建造に近く着手し、必要な燃料の確保を巡って米国と協議を続けると述べた。",
+          "importance": 4,
+          "event_date": "2026-12-26",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/business/aerospace-defense/south-korea-begin-work-nuclear-powered-submarine-seeks-us-fuel-2026-12-26/"
+            }
+          ]
+        },
+        {
+          "id": "international-005",
+          "title": "バングラデシュのハシナ元首相、28日の帰国方針を表明",
+          "summary": "国外に滞在するハシナ元首相は26日、欠席裁判で死刑判決を受けている中で帰国する意向を示し、政府はその表明を批判した。",
+          "importance": 4,
+          "event_date": "2026-12-26",
+          "sources": [
+            {
+              "name": "Reuters・Investing.com",
+              "url": "https://www.investing.com/news/world-news/ousted-bangladeshi-pm-hasina-reaffirms-return-plan-government-dismisses-it-5104154"
+            }
+          ]
+        },
+        {
+          "id": "international-006",
+          "title": "パキスタン、アルジャジーラの活動許可を取り消し",
+          "summary": "24日付の政府命令を26日にロイターが報道。政府は規制要件を理由とし、放送局は報道の自由を損なうと反発した。",
+          "importance": 4,
+          "event_date": "2026-12-24",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/business/media-telecom/pakistan-shuts-down-al-jazeera-operations-over-barrick-mine-attack-coverage-2026-12-26/"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/25/al-jazeera-condemns-pakistan-decision-to-close-its-islamabad-bureau"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "health",
+      "name": "医療・公衆衛生",
+      "importance": 5,
+      "items": [
+        {
+          "id": "health-001",
+          "title": "コンゴ民主共和国のエボラ出血熱、死者7000人超",
+          "summary": "26日公表の政府統計で死者7021人、確認症例約1万4000人に達し、感染の封じ込めが難航している。",
+          "importance": 5,
+          "event_date": "2026-12-26",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/congo-ebola-death-toll-surpasses-7000-government-data-shows-2026-12-26/"
+            },
+            {
+              "name": "Reuters・ThePrint",
+              "url": "https://theprint.in/world/congo-says-ebola-outbreak-death-toll-tops-7000/3136957/"
+            }
+          ]
+        },
+        {
+          "id": "health-002",
+          "title": "マンジャロなどの添付文書改訂、重大な副作用を追記",
+          "summary": "厚労省は23日付で糖尿病・肥満症治療薬の添付文書改訂を指示したと26日に報じられた。マンジャロでは重度の食欲減退や下痢などが追加対象となった。",
+          "importance": 4,
+          "event_date": "2026-12-23",
+          "sources": [
+            {
+              "name": "読売新聞",
+              "url": "https://news.livedoor.com/article/detail/33160006/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "environment",
+      "name": "環境・エネルギー",
+      "importance": 4,
+      "items": [
+        {
+          "id": "environment-001",
+          "title": "年末の大雪で日航・全日空204便欠航、北海道JR488本運休",
+          "summary": "26日は大雪に伴い航空・鉄道に大規模な運休が発生し、毎日新聞によると日航と全日空の欠航で2万4000人超に影響した。",
+          "importance": 4,
+          "event_date": "2026-12-26",
+          "sources": [
+            {
+              "name": "毎日新聞",
+              "url": "https://www.sugotoku.docomo.ne.jp/cs/cpsite.html?url=https%3A%2F%2Fssl.mainichi.jp%2Fdocomo_sugotoku%2Fcontents.php%3Fget%3Dhttp%3A%2F%2Fsp.mainichi.jp%2Fp%2Fds%2Fm%2F%3Fg%3D01"
+            },
+            {
+              "name": "北海道運輸局",
+              "url": "https://wwwtb.mlit.go.jp/hokkaido/20260128_00001.html"
+            }
+          ]
+        },
+        {
+          "id": "environment-002",
+          "title": "米国の冬の嵐、北東部で8万戸超停電続く",
+          "summary": "26日朝のCBS/AP報道で、米国の冬の嵐による交通障害や停電が続き、北東部で8万超の電力契約先が停電していると伝えられた。",
+          "importance": 4,
+          "event_date": "2026-12-26",
+          "sources": [
+            {
+              "name": "CBS・AP",
+              "url": "https://www.cbsnews.com/news/winter-storm-damage-flooding-holiday-travel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "society",
+      "name": "教育・労働・人口・文化・その他社会",
+      "importance": 3,
+      "items": [
+        {
+          "id": "society-001",
+          "title": "新潟・湯沢で雪遊び中の3歳児死亡",
+          "summary": "26日、新潟県湯沢町の側溝で男児が見つかり、搬送後に死亡が確認された。詳しい経緯は未確認。",
+          "importance": 3,
+          "event_date": "2026-12-26",
+          "sources": [
+            {
+              "name": "毎日新聞",
+              "url": "https://www.sugotoku.docomo.ne.jp/cs/cpsite.html?url=https%3A%2F%2Fssl.mainichi.jp%2Fdocomo_sugotoku%2Fcontents.php%3Fget%3Dhttp%3A%2F%2Fsp.mainichi.jp%2Fp%2Fds%2Fm%2F%3Fg%3D03"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "warnings": [
+    "科学・AI・技術分野の独立した新規記事は十分に確認できなかった。国内の新規金融統計・企業発表、海外の一部地域、文化・教育分野も収集に制約がある。",
+    "一部記事の発生・公表日は調査対象期間以前だが、26日の新規報道を採用した。調査記事のevent_dateは報道・結果公表日。",
+    "一部は報道一覧で確認しており、海外記事の厳密な掲載時刻や官公庁の個別一次資料は全件確認できていない。"
+  ]
+}
