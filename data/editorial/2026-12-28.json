@@ -1,0 +1,436 @@
+{
+  "schema_version": 1,
+  "edition_date": "2026-12-28",
+  "generated_at": "2026-12-28T07:58:46+09:00",
+  "window_start": "2026-12-27T08:00:00+09:00",
+  "window_end": "2026-12-28T07:58:46+09:00",
+  "lead": "三井住友FGによるインドのイエス銀行子会社化の検討が報じられ、国内では個人情報漏えいの可能性が前年の約19倍に増えたとの調査が明らかになった。海外では米国のイラン直接協議提案が判明し、ウクライナで長距離攻撃の応酬が再開。中国の工業利益の伸びは鈍化した。コンゴのエボラ流行は続き、国内の大雪による交通影響も拡大した。",
+  "sections": [
+    {
+      "id": "politics",
+      "name": "国内政治・法改正・行政",
+      "importance": 4,
+      "items": [
+        {
+          "id": "politics-001",
+          "title": "宮崎県知事選、東国原英夫氏が返り咲き",
+          "summary": "27日の県知事選で元職の東国原氏が現職の河野氏らを破り、2回目の当選を果たした。",
+          "importance": 4,
+          "event_date": "2026-12-27",
+          "sources": [
+            {
+              "name": "UMKテレビ宮崎",
+              "url": "https://www.umk.co.jp/news/?date=20261227&id=35939"
+            },
+            {
+              "name": "宮崎市",
+              "url": "https://www.city.miyazaki.miyazaki.jp/city/public_relations/press_material/421370.html"
+            }
+          ],
+          "context": "宮崎市の確定開票結果でも東国原氏が118,227票、河野氏が70,193票だった。"
+        },
+        {
+          "id": "politics-002",
+          "title": "皇室典範改正の事前協議、参院が議事録を保有せず",
+          "summary": "27日までの共同通信の取材で、参院が衆参正副議長4者の非公開協議の議事録を作成・取得していないことが判明した。",
+          "importance": 4,
+          "event_date": "2026-12-27",
+          "sources": [
+            {
+              "name": "共同通信・熊本日日新聞",
+              "url": "https://www.kumanichi.com/articles/2073557"
+            }
+          ]
+        },
+        {
+          "id": "politics-003",
+          "title": "福岡県議会海外視察、前議長の業者選定関与を報道",
+          "summary": "海外視察の支出を巡り、複数の事務局関係者が前議長の意向を踏まえた業者選定を証言したと27日に報じられたが、本人は関与を否定している。",
+          "importance": 3,
+          "event_date": "2026-12-27",
+          "sources": [
+            {
+              "name": "共同通信",
+              "url": "https://news.livedoor.com/article/detail/33166849/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "economy",
+      "name": "国内経済・産業",
+      "importance": 4,
+      "items": [
+        {
+          "id": "economy-001",
+          "title": "年末年始のサイバー対策でサービス予防停止相次ぐ",
+          "summary": "27日報道によると、電力会社や自治体などが休暇中の不正アクセス被害を防ぐため、一部のオンラインサービスを一時停止する。",
+          "importance": 4,
+          "event_date": "2026-12-27",
+          "sources": [
+            {
+              "name": "共同通信・熊本日日新聞",
+              "url": "https://www.kumanichi.com/articles/2073481"
+            }
+          ]
+        },
+        {
+          "id": "economy-002",
+          "title": "中国の11月工業利益、前年比4.9％増に鈍化",
+          "summary": "27日発表の統計で、中国の工業企業利益は10月の20.1％増から11月は4.9％増に減速し、1〜11月累計は14.8％増となった。",
+          "importance": 4,
+          "event_date": "2026-12-27",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/markets/asia/chinas-industrial-profits-rise-148-january-november-2026-12-27/"
+            }
+          ],
+          "context": "AI関連電子機器の需要が利益を押し上げる一方、家具や自動車などの利益は弱い。"
+        },
+        {
+          "id": "economy-003",
+          "title": "中国、米国の貿易障壁に関する2件の調査を完了",
+          "summary": "中国商務省は27日、米国の貿易政策に対する2件の調査が終了したと発表したが、結論や対抗措置の内容は公表していない。",
+          "importance": 4,
+          "event_date": "2026-12-27",
+          "sources": [
+            {
+              "name": "Reuters・The Jakarta Post",
+              "url": "https://www.thejakartapost.com/world/2026/12/27/china-completes-us-trade-barrier-probes-holds-back-findings"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "name": "金融・企業",
+      "importance": 5,
+      "items": [
+        {
+          "id": "finance-001",
+          "title": "三井住友FG、インドのイエス銀行を子会社化する方針と報道",
+          "summary": "27日、三井住友FGが傘下の銀行を通じてイエス銀行への出資比率を24.99％から51％に引き上げる方針と報じられた。",
+          "importance": 5,
+          "event_date": "2026-12-27",
+          "sources": [
+            {
+              "name": "Reuters・ニューズウィーク日本版",
+              "url": "https://www.newsweekjapan.jp/articles/-/344552"
+            }
+          ],
+          "context": "日本経済新聞は既存出資を含む投資総額が1兆3000億円超になると報道。正式決定や買収完了は未確認。"
+        },
+        {
+          "id": "finance-002",
+          "title": "イスラエル中央銀行総裁、2027年3月に早期退任へ",
+          "summary": "ヤロン総裁は27日、任期満了を約2年残し、2027年3月までに退任する意向を公表した。",
+          "importance": 4,
+          "event_date": "2026-12-27",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.streetinsider.com/Reuters/Israels%2Bcentral%2Bbank%2Bgovernor%2Bto%2Bstep%2Bdown%2Bearly%2Bin%2BMarch%2Bafter%2Beight%2Byears/27514910.html"
+            }
+          ],
+          "context": "新政権の防衛支出拡大に伴う財政負担を総裁は警戒していた。"
+        },
+        {
+          "id": "finance-003",
+          "title": "エレクトロラックス、豪州通販の約1.8万人に情報漏えいの恐れ",
+          "summary": "27日、同社は豪州の5つの通販サイトへの不正アクセスで、約1万8000人の顧客情報が影響を受けた可能性を公表した。",
+          "importance": 3,
+          "event_date": "2026-12-27",
+          "sources": [
+            {
+              "name": "Reuters・Investing.com",
+              "url": "https://www.investing.com/news/stock-market-news/electrolux-says-cyberattack-on-australian-online-stores-may-impact-18000-customers-5104197"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "international",
+      "name": "外交・国際情勢",
+      "importance": 5,
+      "items": [
+        {
+          "id": "international-001",
+          "title": "米国のイラン直接協議提案が判明、返答なし",
+          "summary": "27日の報道とイラン高官の説明で、米副大統領らが12月上旬に直接協議を提案していたが、イランはまだ返答していないことが判明した。",
+          "importance": 5,
+          "event_date": "2026-12-27",
+          "sources": [
+            {
+              "name": "Reuters・ニューズウィーク日本版",
+              "url": "https://www.newsweekjapan.jp/articles/-/344553?display=b"
+            },
+            {
+              "name": "共同通信",
+              "url": "https://kumanichi.com/articles/2073629"
+            }
+          ],
+          "context": "核開発や海上輸送を巡る対立の打開を図る動きであり、協議開始は未確定。"
+        },
+        {
+          "id": "international-002",
+          "title": "ウクライナとロシア、長距離攻撃の応酬が本格再開",
+          "summary": "27日、ウクライナ大統領はロシア領内への国産兵器による攻撃を発表し、ロシアもウクライナのエネルギー施設を攻撃したと報じられた。",
+          "importance": 5,
+          "event_date": "2026-12-27",
+          "sources": [
+            {
+              "name": "共同通信・熊本日日新聞",
+              "url": "https://kumanichi.com/articles/2073621"
+            }
+          ]
+        },
+        {
+          "id": "international-003",
+          "title": "セルビア大統領選、学生運動が支持するサイチッチ氏が勝利見通し",
+          "summary": "27日の選挙で、民間調査機関Crtaの暫定集計によるサイチッチ氏の得票率は83.7％で、主要野党は選挙をボイコットした。",
+          "importance": 4,
+          "event_date": "2026-12-27",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/serbias-saicic-set-win-presidential-vote-pollster-2026-12-27/"
+            }
+          ],
+          "context": "暫定集計であり、公式確定結果ではない。"
+        },
+        {
+          "id": "international-004",
+          "title": "スーダン、国境付近の戦闘激化を受け駐エチオピア大使召還",
+          "summary": "27日、スーダン外相はエチオピア国境周辺での内戦激化を受け、協議のため駐エチオピア大使を召還したと明らかにした。",
+          "importance": 4,
+          "event_date": "2026-12-27",
+          "sources": [
+            {
+              "name": "Reuters・MarketScreener",
+              "url": "https://ca.marketscreener.com/news/sudan-says-it-recalled-ambassador-in-ethiopia-s-addis-ababa-after-border-conflict-ce7959dbdc8af020"
+            }
+          ]
+        },
+        {
+          "id": "international-005",
+          "title": "イラン次年度予算案、防衛費を一般予算の12.9％に",
+          "summary": "27日報道によると、イランの次年度予算案は防衛費を一般予算の12.9％とし、戦争による財政負担の増大に対応する方針だ。",
+          "importance": 4,
+          "event_date": "2026-12-27",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/middle-east/iran-prioritises-military-spending-war-squeezes-finances-2026-12-27/"
+            }
+          ],
+          "context": "11月の消費者物価は前年比91％上昇と報じられており、家計への負担も大きい。予算は審議前の案。"
+        },
+        {
+          "id": "international-006",
+          "title": "イエメンで市場が攻撃され、サウジとの緊張も高まる",
+          "summary": "27日、イエメンの市場への攻撃を巡りフーシ派と政府側が互いを非難し、フーシ派はサウジの電力施設への攻撃も主張した。",
+          "importance": 4,
+          "event_date": "2026-12-27",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/middle-east/eleven-killed-saudi-strike-yemen-houthi-run-tv-reports-2026-12-27/"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/middle-east/houthis-claim-responsibility-attack-saudi-power-station-2026-12-27/"
+            }
+          ],
+          "context": "攻撃の責任やサウジ側の被害状況は独立した確認が得られていない。"
+        }
+      ]
+    },
+    {
+      "id": "science",
+      "name": "科学・AI・技術",
+      "importance": 5,
+      "items": [
+        {
+          "id": "science-001",
+          "title": "2026年の個人情報漏えい可能性、延べ6億3792万件",
+          "summary": "27日報道のマクニカ調査で、年初から12月14日までに公表された642事案で漏えいの可能性がある情報は延べ約6.38億件と前年の約19倍になった。",
+          "importance": 5,
+          "event_date": "2026-12-27",
+          "sources": [
+            {
+              "name": "共同通信・熊本日日新聞",
+              "url": "https://kumanichi.com/articles/2073495"
+            }
+          ],
+          "context": "延べ情報件数であり、実人数や確定漏えい件数ではない。委託先への攻撃も被害拡大の要因となっている。"
+        },
+        {
+          "id": "science-002",
+          "title": "SKハイニックス、次世代AIメモリHBM4Eの量産開始",
+          "summary": "27日、SKハイニックスは8層HBM4Eの開発完了と早期量産開始を公表した。",
+          "importance": 4,
+          "event_date": "2026-12-27",
+          "sources": [
+            {
+              "name": "SK hynix公式発表",
+              "url": "https://news.skhynix.com/en/mass-production-hbm4e/"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/asia-pacific/sk-hynix-starts-hbm4e-chip-production-samsung-rivalry-intensifies-2026-12-27/"
+            }
+          ],
+          "context": "同社によれば1ピン当たり16Gbps超、電力効率20％超改善。顧客への大量出荷時期は未確認。"
+        },
+        {
+          "id": "science-003",
+          "title": "中国の決済会社50社超にAI悪用の不正アクセスか",
+          "summary": "27日のReuters報道によると、中国メディア財新は24日夜に第三者決済会社50社超の決済口座がAIを悪用した攻撃を受けたと伝えた。",
+          "importance": 4,
+          "event_date": "2026-12-24",
+          "sources": [
+            {
+              "name": "Reuters・Investing.com",
+              "url": "https://www.investing.com/news/stock-market-news/aipowered-hack-hits-over-50-chinese-payment-firms-caixin-reports-5104183"
+            }
+          ],
+          "context": "被害総額や対象企業の全容は未確認。"
+        }
+      ]
+    },
+    {
+      "id": "health",
+      "name": "医療・公衆衛生",
+      "importance": 5,
+      "items": [
+        {
+          "id": "health-001",
+          "title": "コンゴのエボラ感染確認1万4001人、死者7066人",
+          "summary": "27日公表の政府データで、コンゴ民主共和国のエボラ出血熱の感染確認者は8州で1万4001人、死者は7066人となった。",
+          "importance": 5,
+          "event_date": "2026-12-27",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/congo-ebola-cases-top-14000-government-data-show-2026-12-27/"
+            },
+            {
+              "name": "AP",
+              "url": "https://apnews.com/article/340a0d0c71874f7caeff21def06ea418"
+            }
+          ],
+          "context": "流行しているブンディブギョウ種に承認済みのワクチンや特異的治療薬がなく、紛争による医療活動の妨害も収束を難しくしている。"
+        }
+      ]
+    },
+    {
+      "id": "environment",
+      "name": "環境・エネルギー",
+      "importance": 4,
+      "items": [
+        {
+          "id": "environment-001",
+          "title": "大雪の交通影響、26日の航空欠航280便・新千歳に3900人滞留",
+          "summary": "27日10時の国交省集計で、26日の航空欠航は280便、27日午前2時半の新千歳空港内滞留者は約3900人と判明した。",
+          "importance": 4,
+          "event_date": "2026-12-27",
+          "sources": [
+            {
+              "name": "国土交通省",
+              "url": "https://www.mlit.go.jp/common/002053002.pdf"
+            }
+          ],
+          "context": "27日8時半時点で在来線12路線が運転見合わせとなった。"
+        },
+        {
+          "id": "environment-002",
+          "title": "豪クイーンズランド北部、熱帯低気圧による大雨・洪水警戒",
+          "summary": "27日、豪州気象当局は北部沿岸に接近する熱帯低気圧に関し、強風や大雨、洪水への警戒を呼びかけた。",
+          "importance": 4,
+          "event_date": "2026-12-27",
+          "sources": [
+            {
+              "name": "ABC News",
+              "url": "https://www.abc.net.au/news/2026-12-27/tropical-low-intensify-cyclone-category-one-far-north-qld/107538712"
+            }
+          ],
+          "context": "28日朝の上陸が予想されていたが、実際の上陸・被害は未確認。"
+        }
+      ]
+    },
+    {
+      "id": "society",
+      "name": "教育・労働・人口・文化・その他社会",
+      "importance": 4,
+      "items": [
+        {
+          "id": "society-001",
+          "title": "35地方議会、労働時間規制の見直しに労働者保護を要請",
+          "summary": "27日の共同通信調査によると、少なくとも11都府県の35議会が2026年中に健康・休息確保などを求める意見書を政府や国会に提出した。",
+          "importance": 4,
+          "event_date": "2026-12-27",
+          "sources": [
+            {
+              "name": "共同通信・熊本日日新聞",
+              "url": "https://kumanichi.com/articles/2073471"
+            }
+          ],
+          "context": "裁量労働制の対象拡大などが検討される中、勤務間インターバルや生産性との両立を求める声がある。"
+        },
+        {
+          "id": "society-002",
+          "title": "韓国で大学入試の見直し議論、記述式も検討",
+          "summary": "27日報道によると、AI機器を悪用した不正受験を背景に、韓国で大学修学能力試験への記述式問題導入などが検討されている。",
+          "importance": 3,
+          "event_date": "2026-12-27",
+          "sources": [
+            {
+              "name": "共同通信",
+              "url": "https://news.livedoor.com/article/detail/33166229/"
+            }
+          ],
+          "context": "制度改正は検討段階。"
+        },
+        {
+          "id": "society-003",
+          "title": "北海道岩内町の住宅火災、4人の遺体を発見",
+          "summary": "27日、北海道岩内町で店舗兼住宅と周辺建物が焼け、4人の遺体が見つかり、警察が身元確認と原因調査を進めている。",
+          "importance": 3,
+          "event_date": "2026-12-27",
+          "sources": [
+            {
+              "name": "FNN",
+              "url": "https://www.fnn.jp/articles/-/1179887"
+            },
+            {
+              "name": "共同通信",
+              "url": "https://www.kumanichi.com/articles/2073443"
+            }
+          ]
+        },
+        {
+          "id": "society-004",
+          "title": "カメルーンのコンサート前に群衆事故、当局が調査",
+          "summary": "27日報道によると、カメルーンのコンサート会場で群衆事故が起き、少なくとも21人が死亡し、当局が原因を調査している。",
+          "importance": 3,
+          "event_date": "2026-12-27",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/27/crowd-crush-kills-at-least-21-before-rapper-tiakolas-concert-in-cameroon"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "warnings": [
+    "不動産・住宅・建設は対象期間中の新規性の高い独立記事を確認できず掲載なし。国内経済統計、基礎科学、中南米、文化の網羅性に限界あり。",
+    "報道記事は確認したが、すべての一次資料・厳密な配信時刻・発生日を確認できたわけではない。発生日不詳の調査報道は報道日を記載。期間外発生でも期間中に新たに判明した事案を含む。",
+    "調査終了・JSON生成の基準時刻は07:58:46 JSTで、8時直前の追加報道は未収集。"
+  ]
+}
