@@ -1,0 +1,378 @@
+{
+  "schema_version": 1,
+  "edition_date": "2026-12-29",
+  "generated_at": "2026-12-29T07:59:00+09:00",
+  "window_start": "2026-12-28T08:00:00+09:00",
+  "window_end": "2026-12-29T07:59:00+09:00",
+  "lead": "米国のキューバへの軍事行動で外交的緊張が高まり、世界株が下落した。米対中半導体規制法案では大統領が署名方針を変更した。国内では文科相の辞任、日銀会合意見の公表、鉱工業生産の小幅回復とコメ価格下落が注目される。福岡の不正生コン問題では公共契約からの排除措置が発表された。",
+  "sections": [
+    {
+      "id": "politics",
+      "name": "国内政治・法改正・行政",
+      "importance": 4,
+      "items": [
+        {
+          "id": "politics-001",
+          "title": "関文科相が辞任、後任に高階恵美子氏",
+          "summary": "政治資金パーティー問題を受け関芳弘文科相が辞任し、政府は高階恵美子氏の任命を決めた。",
+          "importance": 4,
+          "event_date": "2026-12-28",
+          "sources": [
+            {
+              "name": "首相官邸",
+              "url": "https://www.kantei.go.jp/jp/kakugi/2026/kakugi-2026122802.html"
+            },
+            {
+              "name": "TBS",
+              "url": "https://newsdig.tbs.co.jp/articles/-/3188626?display=1"
+            }
+          ]
+        },
+        {
+          "id": "politics-002",
+          "title": "法務省、確定死刑囚2人の刑を執行",
+          "summary": "法務省は相模原の障害者施設殺傷事件の確定死刑囚を含む2人の死刑執行を公表した。",
+          "importance": 4,
+          "event_date": "2026-12-28",
+          "sources": [
+            {
+              "name": "法務省",
+              "url": "https://www.moj.go.jp/hisho/kouhou/hisho08_01206.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "economy",
+      "name": "国内経済・産業",
+      "importance": 4,
+      "items": [
+        {
+          "id": "economy-001",
+          "title": "11月鉱工業生産、前月比0.2％増",
+          "summary": "経産省の速報値は102.6で、半導体製造装置などが押し上げ、基調判断は一進一退に据え置かれた。",
+          "importance": 4,
+          "event_date": "2026-12-28",
+          "sources": [
+            {
+              "name": "時事通信",
+              "url": "https://news.mixi.jp/view_news.pl?id=9085657&media_id=4"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.newsweekjapan.jp/articles/-/344564?display=b"
+            }
+          ]
+        },
+        {
+          "id": "economy-002",
+          "title": "コメ店頭価格、年初比約4割下落",
+          "summary": "農水省への取材によるとスーパーのコメ5kg平均価格は年初の4416円から12月14～20日の2727円へ下落した。",
+          "importance": 4,
+          "event_date": "2026-12-28",
+          "sources": [
+            {
+              "name": "共同通信",
+              "url": "https://kumanichi.com/articles/2073823"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "name": "金融・企業",
+      "importance": 5,
+      "items": [
+        {
+          "id": "finance-001",
+          "title": "日銀12月会合、追加利上げ継続を求める意見",
+          "summary": "28日公表の会合意見では、政策金利が引き締め領域に達するまで距離があるとの見方と、景気への慎重論が示された。",
+          "importance": 5,
+          "event_date": "2026-12-28",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.newsweekjapan.jp/articles/-/344572"
+            },
+            {
+              "name": "Reuters英語版",
+              "url": "https://www.reuters.com/business/boj-debated-inflationary-impact-weak-yen-december-meeting-summary-shows-2026-12-28/"
+            },
+            {
+              "name": "日銀公表予定",
+              "url": "https://www.boj.or.jp/about/calendar"
+            }
+          ]
+        },
+        {
+          "id": "finance-002",
+          "title": "世界株下落、円は一時1ドル162.61円",
+          "summary": "米国のキューバ攻撃や対中半導体規制を背景に世界株指数が0.21％下落し、円は7月下旬以来の安値を付けた。",
+          "importance": 4,
+          "event_date": "2026-12-28",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-28/"
+            },
+            {
+              "name": "Reuters為替",
+              "url": "https://www.reuters.com/markets/europe/euro-set-worst-year-since-2015-yen-intervention-watch-2026-12-28/"
+            }
+          ]
+        },
+        {
+          "id": "finance-003",
+          "title": "ニデックの上場維持判断、越年の見通し",
+          "summary": "不正会計問題を受けた自主規制法人の審査は年内に結論を出さない見通しと報じられた。",
+          "importance": 4,
+          "event_date": "2026-12-28",
+          "sources": [
+            {
+              "name": "共同通信",
+              "url": "https://www.oanda.jp/lab-education/market_news/kn_2026122801000797/"
+            }
+          ]
+        },
+        {
+          "id": "finance-004",
+          "title": "イオンネットスーパー、不正アクセスで停止",
+          "summary": "イオンリテールが不正アクセスを公表し、影響範囲を調査中で復旧時期は未定としている。",
+          "importance": 4,
+          "event_date": "2026-12-28",
+          "sources": [
+            {
+              "name": "ITmedia",
+              "url": "https://www.itmedia.co.jp/news/article/2612/28/2000004466/"
+            },
+            {
+              "name": "TBS",
+              "url": "https://newsdig.tbs.co.jp/articles/withbloomberg/3188916?display=1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "realestate",
+      "name": "不動産・住宅・建設",
+      "importance": 4,
+      "items": [
+        {
+          "id": "realestate-001",
+          "title": "福岡市、麻生コンクリート工業を公共契約から1年排除",
+          "summary": "不正生コンの出荷を受け、市は公共工事などから同社を排除し、再開発ビルでの使用も追加公表した。",
+          "importance": 4,
+          "event_date": "2026-12-28",
+          "sources": [
+            {
+              "name": "RKB",
+              "url": "https://newsdig.tbs.co.jp/articles/rkb/3188391?display=1"
+            },
+            {
+              "name": "共同通信",
+              "url": "https://www.kumanichi.com/articles/2073721"
+            }
+          ]
+        },
+        {
+          "id": "realestate-002",
+          "title": "マンション修繕積立金で個人向け国債購入が可能に",
+          "summary": "12月から管理組合なども個人向け国債を購入できるようになり、積立金の運用選択肢が増えたと28日に報じられた。",
+          "importance": 4,
+          "event_date": "2026-12",
+          "sources": [
+            {
+              "name": "共同通信",
+              "url": "https://kumanichi.com/articles/2073741"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "name": "外交・国際情勢",
+      "importance": 5,
+      "items": [
+        {
+          "id": "world-001",
+          "title": "米国がキューバを攻撃、各国が反応",
+          "summary": "米大統領がキューバの軍事施設への攻撃を発表し、キューバや中国、ロシア、フランスなどが反発した。",
+          "importance": 5,
+          "event_date": "2026-12-28",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/americas/trump-says-us-military-launched-precision-strike-against-cuba-2026-12-28/"
+            },
+            {
+              "name": "Reuters各国反応",
+              "url": "https://www.reuters.com/world/china/us-attack-cuba-divides-washingtons-allies-2026-12-28/"
+            }
+          ]
+        },
+        {
+          "id": "world-002",
+          "title": "バングラデシュ元首相の帰国阻止、衝突発生",
+          "summary": "ハシナ元首相はインドからの帰国を阻まれたと述べ、支持派と反対派の衝突で両国関係の緊張が増した。",
+          "importance": 4,
+          "event_date": "2026-12-28",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/asia-pacific/hundreds-rally-near-india-border-hasinas-planned-return-bangladesh-2026-12-28/"
+            }
+          ]
+        },
+        {
+          "id": "world-003",
+          "title": "タイ最高裁、上院議員25人の職務停止",
+          "summary": "2024年の上院選出手続きでの不正疑惑について最高裁が選管の申し立てを受理し、現職25人が職務停止となった。",
+          "importance": 4,
+          "event_date": "2026-12-28",
+          "sources": [
+            {
+              "name": "Reuters転載",
+              "url": "https://www.devdiscourse.com/article/international/4026248-reuters-world-news-summary"
+            }
+          ]
+        },
+        {
+          "id": "world-004",
+          "title": "キューバ周辺の航空運航に制限",
+          "summary": "米航空当局が対象空域への運航を禁止し、欧州当局も回避を勧告した。",
+          "importance": 3,
+          "event_date": "2026-12-28",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/americas/skies-over-cuba-empty-after-us-strikes-airspace-bans-2026-12-28/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "science",
+      "name": "科学・AI・技術",
+      "importance": 5,
+      "items": [
+        {
+          "id": "science-001",
+          "title": "米対中AI半導体規制法案、大統領は署名せず成立容認へ",
+          "summary": "トランプ氏が従来の署名方針を変更し、署名しないまま法案が成立することを容認すると述べた。",
+          "importance": 5,
+          "event_date": "2026-12-27",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://theprint.in/world/trump-will-not-sign-china-ai-chip-bill-but-will-let-it-become-law/3137852/"
+            },
+            {
+              "name": "AP",
+              "url": "https://apnews.com/article/c71d4ef00d5decd2a4ab04734edd265d"
+            }
+          ]
+        },
+        {
+          "id": "science-002",
+          "title": "韓国政府支援の無料AIサービス、誤回答の改善急ぐ",
+          "summary": "韓国のAI for Allで基本的な誤りが報告され、開発側は利用者の試験結果を踏まえて改善を進める。",
+          "importance": 3,
+          "event_date": "2026-12-28",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/business/media-telecom/south-korea-mounts-all-out-efforts-fix-errors-homegrown-ai-service-2026-12-28/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "health",
+      "name": "医療・公衆衛生",
+      "importance": 4,
+      "items": [
+        {
+          "id": "health-001",
+          "title": "米FDA、コロナ関連医療機器の緊急使用許可終了を公表",
+          "summary": "検査機器や防護具などに残っていた緊急使用許可が26日に失効したとFDAが28日に発表した。",
+          "importance": 4,
+          "event_date": "2026-12-28",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/legal/litigation/us-fda-ends-all-covid-19-medical-device-emergency-use-authorizations-2026-12-28/"
+            }
+          ]
+        },
+        {
+          "id": "health-002",
+          "title": "炎症性疾患向け治験抗体、中国などで開発・販売権契約",
+          "summary": "Everest Medicinesの子会社がSinocelltech系企業から治験薬の地域独占権を取得する契約を公表した。",
+          "importance": 3,
+          "event_date": "2026-12-28",
+          "sources": [
+            {
+              "name": "Reuters転載",
+              "url": "https://www.devdiscourse.com/article/international/4025997-reuters-health-news-summary"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "environment",
+      "name": "環境・エネルギー",
+      "importance": 4,
+      "items": [
+        {
+          "id": "environment-001",
+          "title": "原油価格反落、ブレント90.15ドル",
+          "summary": "キューバ攻撃後に一時上昇した原油価格はその後下落し、ブレント原油は90.15ドルで取引を終えた。",
+          "importance": 4,
+          "event_date": "2026-12-28",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/business/energy/oil-falls-us-push-direct-talks-with-iran-reduces-middle-east-tensions-2026-12-28/"
+            },
+            {
+              "name": "Reuters市場総括",
+              "url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-28/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "society",
+      "name": "教育・労働・人口・文化・その他社会",
+      "importance": 3,
+      "items": [
+        {
+          "id": "society-001",
+          "title": "都市部の休日外出率48.9％、初の5割未満",
+          "summary": "国交省の2025年調査について休日外出率が前回から3.6ポイント低下したことが28日に報じられた。",
+          "importance": 3,
+          "event_date": "2026-12-28",
+          "sources": [
+            {
+              "name": "共同通信",
+              "url": "https://kumanichi.com/articles/2073778"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "warnings": [
+    "配信前の07:59を調査終了基準としたため直前の報道は未収集。海外報道の厳密な掲載時刻は一部未確認。",
+    "一部は通信社の転載・ニュース概要を使用。基礎科学、教育、アフリカの新規報道の網羅性には限界がある。",
+    "修繕積立金の国債購入は制度開始月のみ確認し、28日の新規報道として採用。対中半導体規制は27日米国時間の発言を28日報道で採用。休日外出率は既報の調査について新たに示された具体値を採用。"
+  ]
+}
