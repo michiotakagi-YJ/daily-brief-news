@@ -1,0 +1,306 @@
+{
+  "schema_version": 1,
+  "edition_date": "2026-12-30",
+  "generated_at": "2026-12-30T08:06:05+09:00",
+  "window_start": "2026-12-29T08:00:00+09:00",
+  "window_end": "2026-12-30T08:04:41+09:00",
+  "lead": "米国によるキューバ攻撃を巡り国連安保理で米英仏の立場に溝が生じ、日本は全土への渡航中止を勧告した。国内では来年春までの食品値上げ予定が前年を大きく上回り、小学館の大規模な情報漏えい懸念も公表された。米市場では株安と長期金利上昇が続き、GoogleのAI関連コード窃取や米国の麻疹拡大が注目される。",
+  "sections": [
+    {
+      "id": "politics",
+      "name": "国内政治・法改正・行政",
+      "importance": 4,
+      "items": [
+        {
+          "id": "politics-001",
+          "title": "キューバ全土に渡航中止勧告、邦人約40人の安全確認",
+          "summary": "外務省は29日、キューバ全土の危険情報をレベル3に引き上げ、現地の邦人約40人全員の安全確認も発表した。",
+          "importance": 4,
+          "event_date": "2026-12-29",
+          "sources": [
+            {
+              "name": "外務省・危険情報",
+              "url": "https://www.anzen.mofa.go.jp/info/pchazardspecificinfo_2026T109.html"
+            },
+            {
+              "name": "外務省・大臣メッセージ",
+              "url": "https://www.mofa.go.jp/mofaj/fp/nsp/pageit_000001_00009.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "economy",
+      "name": "国内経済・産業",
+      "importance": 4,
+      "items": [
+        {
+          "id": "economy-001",
+          "title": "食品値上げ、2027年1～4月に4919品目",
+          "summary": "帝国データバンクが29日に公表した主要195社の調査では、2026年の値上げは延べ20368品目、2027年4月までの予定は4919品目で前年同時期を約4割上回った。",
+          "importance": 4,
+          "event_date": "2026-12-29",
+          "sources": [
+            {
+              "name": "帝国データバンク",
+              "url": "https://www.tdb.co.jp/report/economic/20261229-neage26y-all/"
+            },
+            {
+              "name": "FNN",
+              "url": "https://www.fnn.jp/articles/-/1180513"
+            }
+          ],
+          "context": "同じ商品の複数回の値上げや実質値上げも集計対象。"
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "name": "金融・企業",
+      "importance": 4,
+      "items": [
+        {
+          "id": "finance-001",
+          "title": "イトーヨーカ堂、中国現地法人の株式90％を譲渡",
+          "summary": "29日の共同通信報道によると、イトーヨーカ堂は四川省などで店舗を展開する現地法人の株式90％を中国企業に譲渡し、店舗の営業は継続する。",
+          "importance": 4,
+          "event_date": "2026-12-29",
+          "sources": [
+            {
+              "name": "共同通信・熊本日日新聞",
+              "url": "https://www.kumanichi.com/articles/2074166"
+            }
+          ],
+          "context": "29日に判明した事案で、譲渡の正確な実行日は未確認。"
+        },
+        {
+          "id": "finance-002",
+          "title": "米国株続落、米10年債利回り5.105％",
+          "summary": "29日の米国市場ではAI投資の採算性や金利上昇への警戒からS&P500が0.34％、ナスダックが0.61％下落し、10年債利回りは5.105％に上昇したと報じられた。",
+          "importance": 4,
+          "event_date": "2026-12-29",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/business/us-stock-futures-slip-ai-trade-cuba-jitters-persist-yields-jump-2026-12-29/"
+            }
+          ]
+        },
+        {
+          "id": "finance-003",
+          "title": "ドル指数が22カ月ぶり高値",
+          "summary": "29日、米金融政策の追加引き締め観測などを背景にドル指数が22カ月ぶりの高値を付け、円安に対する介入観測も再燃した。",
+          "importance": 4,
+          "event_date": "2026-12-29",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/africa/dollar-stands-strong-strikes-cuba-lift-safe-haven-demand-yen-lingers-2026-12-29/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "real_estate",
+      "name": "不動産・住宅・建設",
+      "importance": 3,
+      "items": [
+        {
+          "id": "real_estate-001",
+          "title": "ポーランド政府、マンション管理制度の改革法案を承認",
+          "summary": "ポーランド政府は29日、管理組合の意思決定や維持費の配分、区分所有者の情報アクセスを改善する法案を承認した。",
+          "importance": 3,
+          "event_date": "2026-12-29",
+          "sources": [
+            {
+              "name": "ポーランド首相府",
+              "url": "https://www.gov.pl/web/premier/projekt-ustawy-o-zmianie-ustawy-o-wlasnosci-lokali-oraz-niektorych-innych-ustaw"
+            },
+            {
+              "name": "CEO Magazine Poland",
+              "url": "https://ceo.com.pl/en/poland-housing-association-reform-voting-fees-repairs-78178/"
+            }
+          ],
+          "context": "法案段階であり成立・施行は未確認。"
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "name": "外交・国際情勢",
+      "importance": 5,
+      "items": [
+        {
+          "id": "world-001",
+          "title": "キューバ攻撃巡り国連安保理で米英仏に溝",
+          "summary": "29日の報道では、国連安保理の緊急会合で英仏が米国によるキューバ攻撃を支持せず、中露も非難し、米国内では民主党が軍事行動を制限する決議を進める方針と伝えられた。",
+          "importance": 5,
+          "event_date": "2026-12-29",
+          "sources": [
+            {
+              "name": "Reuters・安保理",
+              "url": "https://www.reuters.com/world/americas/france-uk-make-rare-break-with-nato-ally-us-over-cuba-strikes-un-2026-12-29/"
+            },
+            {
+              "name": "Reuters・米議会",
+              "url": "https://www.reuters.com/legal/government/trump-faces-mounting-questions-over-cuba-strikes-us-weighs-next-steps-2026-12-29/"
+            }
+          ],
+          "context": "米側は攻撃を正当化し、キューバ側は反発している。決議の成立は未確認。"
+        },
+        {
+          "id": "world-002",
+          "title": "韓国大統領、公共機関の地方移転を推進する方針",
+          "summary": "29日の閣議で韓国の李在明大統領は、公共機関の地方移転を進める必要性を強調した。",
+          "importance": 3,
+          "event_date": "2026-12-29",
+          "sources": [
+            {
+              "name": "韓国SBS",
+              "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008914312"
+            }
+          ],
+          "context": "個別機関の移転先や日程は未確認。"
+        }
+      ]
+    },
+    {
+      "id": "technology",
+      "name": "科学・AI・技術",
+      "importance": 5,
+      "items": [
+        {
+          "id": "technology-001",
+          "title": "Google、Geminiの2モデルに関連するコードの窃取を公表",
+          "summary": "Googleは29日、クラウド試験環境への不正アクセスでGemini 4 HydrogenとCarbonに関連するコードが窃取されたと明らかにした。",
+          "importance": 5,
+          "event_date": "2026-12-29",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/technology/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29/"
+            },
+            {
+              "name": "Reuters転載・Euronext",
+              "url": "https://live.euronext.com/en/financial-news/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach"
+            }
+          ],
+          "context": "侵入はクリスマス休暇中。モデルの重みが窃取されたかなど詳細は未確認。"
+        },
+        {
+          "id": "technology-002",
+          "title": "小学館IDの不正アクセス、約228万人に影響の可能性",
+          "summary": "小学館は29日、25日に検知した不正アクセスで氏名やメールアドレスなど約228万人分に影響が及んだ可能性を公表した。",
+          "importance": 4,
+          "event_date": "2026-12-29",
+          "sources": [
+            {
+              "name": "小学館・公式発表",
+              "url": "https://www.shogakukan.co.jp/storage/files/article/2026/security_incident_261225.pdf"
+            },
+            {
+              "name": "MediaDogs",
+              "url": "https://mediadogs.jp/2026/12/29/shogakukan-id-unauthorized-access/"
+            }
+          ],
+          "context": "人数は調査段階の推計であり、漏えい確定人数ではない。カード情報の漏えいはないと説明し、小学館IDは再開済み。"
+        }
+      ]
+    },
+    {
+      "id": "health",
+      "name": "医療・公衆衛生",
+      "importance": 5,
+      "items": [
+        {
+          "id": "health-001",
+          "title": "米国の麻疹、2026年の確定症例9934件に",
+          "summary": "米CDCは29日、28日までの2026年の麻疹確定症例が9934件に達したと公表し、2025年通年の2289件を大幅に上回った。",
+          "importance": 5,
+          "event_date": "2026-12-29",
+          "sources": [
+            {
+              "name": "米CDC",
+              "url": "https://www.cdc.gov/measles/data-research/index.html"
+            },
+            {
+              "name": "Contagion Live",
+              "url": "https://www.contagionlive.com/view/measles-update-december-29-2026"
+            }
+          ],
+          "context": "前回集計から724件増加したが、祝日のため比較期間は11日間であり通常の週次比較ではない。"
+        }
+      ]
+    },
+    {
+      "id": "environment",
+      "name": "環境・エネルギー",
+      "importance": 4,
+      "items": [
+        {
+          "id": "environment-001",
+          "title": "湾岸の船舶攻撃にもかかわらず原油反落",
+          "summary": "29日の原油市場ではホルムズ海峡周辺の船舶への攻撃による供給懸念が残る一方、ブレントは89.37ドル、WTIは78.93ドルで取引を終えた。",
+          "importance": 4,
+          "event_date": "2026-12-29",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/business/energy/oil-edges-up-hormuz-attacks-stoke-supply-concern-2026-12-29/"
+            }
+          ]
+        },
+        {
+          "id": "environment-002",
+          "title": "北海道、元日から2日にかけ猛吹雪・暴風に警戒",
+          "summary": "札幌管区気象台は29日、2027年1月1～2日に強い冬型の気圧配置で荒天となる見通しを示し、交通障害などへの警戒を求めた。",
+          "importance": 4,
+          "event_date": "2026-12-29",
+          "sources": [
+            {
+              "name": "札幌管区気象台発表・国際気象海洋転載",
+              "url": "https://www.imoc.co.jp/SmartPhone/a/ljhd.php?Area=daitou&Area2=0&Lang=Jpn&No=1"
+            },
+            {
+              "name": "日本気象協会・mixiニュース",
+              "url": "https://news.mixi.jp/view_news.pl?from=recent_list&id=9087274&media_id=174"
+            }
+          ],
+          "context": "発生済みの被害ではなく予報。"
+        }
+      ]
+    },
+    {
+      "id": "society",
+      "name": "教育・労働・人口・文化・その他社会",
+      "importance": 3,
+      "items": [
+        {
+          "id": "society-001",
+          "title": "JR予讃線の踏切事故、66本運休・約6800人に影響",
+          "summary": "29日、高松市で特急列車とトラックが衝突し、運転士が軽傷を負い、帰省客など約6800人に影響したが同日午後に運転を再開した。",
+          "importance": 3,
+          "event_date": "2026-12-29",
+          "sources": [
+            {
+              "name": "共同通信・熊本日日新聞",
+              "url": "https://kumanichi.com/articles/2074146"
+            },
+            {
+              "name": "瀬戸内海放送",
+              "url": "https://news.ksb.co.jp/article/17172222"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "warnings": [
+    "一部の海外報道は現地日付で、厳密な初報時刻は未確認。公表・判明日をevent_dateとする記事がある。",
+    "国内の不動産・住宅、教育・文化、基礎科学、中南米・アフリカの独立した新規記事は十分に収集できなかった。",
+    "一部報道の一次資料は未取得。北海道の気象情報は転載で確認。",
+    "調査対象の終了時刻は実行開始時刻を基準とした。"
+  ]
+}
