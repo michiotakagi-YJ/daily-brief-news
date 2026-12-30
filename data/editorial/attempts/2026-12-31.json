@@ -2,6 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-31",
   "source": "chatgpt_scheduled_task",
-  "status": "started",
-  "started_at": "2026-12-31T07:57:05+09:00"
+  "status": "published",
+  "started_at": "2026-12-31T07:57:05+09:00",
+  "published_commit_sha": "814813c225b0304911af8f0a74b22a619aee768c",
+  "published_at": "2026-12-31T07:58:25+09:00"
 }
