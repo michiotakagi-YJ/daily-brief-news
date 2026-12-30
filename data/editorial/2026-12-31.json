@@ -1,0 +1,385 @@
+{
+  "schema_version": 1,
+  "edition_date": "2026-12-31",
+  "generated_at": "2026-12-31T07:58:25+09:00",
+  "window_start": "2026-12-30T08:00:00+09:00",
+  "window_end": "2026-12-31T07:58:25+09:00",
+  "lead": "三井住友FGがインドのYES BANK子会社化を正式決定し、日経平均は6万1060円で年内の取引を終えた。米国では追加利上げ観測が株価を圧迫した。ロシアとウクライナは捕虜交換を経て年末年始の一時停戦に入り、キューバ情勢の緊張は続く。国内では住宅ローン金利の動向、能登の住宅再建の難しさ、正月の大雪への警戒が注目される。",
+  "sections": [
+    {
+      "id": "politics",
+      "name": "国内政治・法改正・行政",
+      "importance": 4,
+      "items": [
+        {
+          "id": "politics-001",
+          "title": "秋田・岡山県議会、海外視察報告書をウェブ非公開",
+          "summary": "共同通信の調査で、2024～25年度に海外視察を行った29道府県議会のうち秋田・岡山では報告書の入手に来訪や開示請求が必要と判明した。",
+          "importance": 3,
+          "event_date": "2026-12-30",
+          "sources": [
+            {
+              "name": "共同通信・熊本日日新聞",
+              "url": "https://www.kumanichi.com/articles/2074337"
+            }
+          ]
+        },
+        {
+          "id": "politics-002",
+          "title": "防衛相、隊員死亡事件を受け訓練・報告体制の見直しを表明",
+          "summary": "小泉防衛相は年末訓示で重大情報の把握体制を反省し、教育訓練と大臣への報告の仕組みを期限を区切って見直すと説明した。",
+          "importance": 4,
+          "event_date": "2026-12-30",
+          "sources": [
+            {
+              "name": "ANN・KBC",
+              "url": "https://kbc.co.jp/news/detail.php?cat=politics&date=0&id=202612232006_0001"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "economy",
+      "name": "国内経済・産業",
+      "importance": 4,
+      "items": [
+        {
+          "id": "economy-001",
+          "title": "インド高速鉄道、日本車両の欧州式信号対応を検討",
+          "summary": "インド西部の高速鉄道で日本から譲渡予定の車両を欧州式信号に適合させる改造案が検討されていると報じられた。",
+          "importance": 4,
+          "event_date": "2026-12-30",
+          "sources": [
+            {
+              "name": "共同通信・熊本日日新聞",
+              "url": "https://kumanichi.com/articles/2074417"
+            }
+          ]
+        },
+        {
+          "id": "economy-002",
+          "title": "ANA・JAL、元日からモバイルバッテリー容量上限を100Whに",
+          "summary": "航空安全基準の強化に伴い、2027年1月1日から機内持ち込みを100Wh以下、1人2個までとする変更が報じられた。",
+          "importance": 3,
+          "event_date": "2026-12-30",
+          "sources": [
+            {
+              "name": "ANN・長野朝日放送",
+              "url": "https://www.abn-tv.co.jp/news-ann/?current=3"
+            },
+            {
+              "name": "JAL公式",
+              "url": "https://www.jal.co.jp/jp/ja/dom/baggage/limit/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "name": "金融・企業",
+      "importance": 5,
+      "items": [
+        {
+          "id": "finance-001",
+          "title": "三井住友FG、インドYES BANK子会社化を正式決定",
+          "summary": "三井住友銀行はTOB、インド拠点の合併、第三者割当増資の引受けを通じて出資比率を24.9％から62～74％に引き上げる契約を締結した。",
+          "importance": 5,
+          "event_date": "2026-12-30",
+          "sources": [
+            {
+              "name": "三井住友FG・公式発表",
+              "url": "https://www.smfg.co.jp/news/pdf/j20261230_01.pdf#page=1"
+            },
+            {
+              "name": "Reuters・Yahoo!ファイナンス",
+              "url": "https://finance.yahoo.co.jp/news/detail/9db119a8f961083331b83e9154e1a2eb7a6e4716"
+            }
+          ],
+          "context": "増資引受けは最大約8700億円、拠点合併の対価は約2750億円相当の株式。増資額はTOB結果に応じ調整され、最終取得価額は未定。株主・当局の承認を条件に2027年中の完了を予定。"
+        },
+        {
+          "id": "finance-002",
+          "title": "日本郵政、楽天株で718億円の特別損失",
+          "summary": "日本郵政は保有する楽天グループ株の下落に伴い2026年4～12月期に718億円の特別損失を計上すると発表した。",
+          "importance": 4,
+          "event_date": "2026-12-30",
+          "sources": [
+            {
+              "name": "時事通信・Yahoo!ファイナンス",
+              "url": "https://finance.yahoo.co.jp/news/detail/0f8d5213927cbb4d7af3c48c544c14cf4bfdba0d"
+            }
+          ]
+        },
+        {
+          "id": "finance-003",
+          "title": "大納会、日経平均6万1060円46銭",
+          "summary": "2026年最後の取引で日経平均株価は前日比304円65銭高（0.50％高）で終了した。",
+          "importance": 4,
+          "event_date": "2026-12-30",
+          "sources": [
+            {
+              "name": "日経平均プロフィル",
+              "url": "https://indexes.nikkei.co.jp/nkave/archives/summary?dt=20261230&idx=nk225"
+            }
+          ]
+        },
+        {
+          "id": "finance-004",
+          "title": "米FOMC議事要旨、2027年の追加利上げを多数が支持",
+          "summary": "12月会合の議事要旨を受けインフレへの警戒が続き、米主要株価指数は約0.8～1％下落したとReutersが報じた。",
+          "importance": 5,
+          "event_date": "2026-12-30",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-30/"
+            },
+            {
+              "name": "FRB・公表日程",
+              "url": "https://www.federalreserve.gov/newsevents/2026-december.htm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "real_estate",
+      "name": "不動産・住宅・建設",
+      "importance": 4,
+      "items": [
+        {
+          "id": "real_estate-001",
+          "title": "大手銀行の住宅ローン、1月の10年固定金利は3行が引き下げ",
+          "summary": "三菱UFJ・みずほ・三井住友信託が10年固定の最優遇金利を引き下げ、りそなは固定・変動とも引き上げる。",
+          "importance": 4,
+          "event_date": "2026-12-30",
+          "sources": [
+            {
+              "name": "共同通信・熊本日日新聞",
+              "url": "https://www.kumanichi.com/articles/2074373"
+            }
+          ],
+          "context": "10年固定は三菱UFJ3.430％、みずほ3.350％、三井住友信託4.275％、三井住友3.600％、りそな4.145％。"
+        },
+        {
+          "id": "real_estate-002",
+          "title": "能登地震、仮設住宅の回答者38％が自宅再建断念・見通しなし",
+          "summary": "能登6市町の仮設住宅で暮らす113人への共同通信調査では43人が自宅再建を断念または見通せないと回答した。",
+          "importance": 4,
+          "event_date": "2026-12-30",
+          "sources": [
+            {
+              "name": "共同通信・熊本日日新聞",
+              "url": "https://kumanichi.com/articles/2074365"
+            }
+          ],
+          "context": "再建断念23人、見通しなし20人。断念の理由では再建費用の高さが最多。回答者に限る集計で全被災者の割合ではない。"
+        }
+      ]
+    },
+    {
+      "id": "international",
+      "name": "外交・国際情勢",
+      "importance": 5,
+      "items": [
+        {
+          "id": "international-001",
+          "title": "ロシア・ウクライナ、捕虜350人ずつ交換し年末停戦入り",
+          "summary": "12月30日に双方が350人ずつの捕虜を交換し、日本時間31日6時1分から48時間の一時停戦に入った。",
+          "importance": 5,
+          "event_date": "2026-12-31",
+          "sources": [
+            {
+              "name": "Reuters・Investing.com",
+              "url": "https://www.investing.com/news/world-news/russian-air-attack-strikes-buildings-in-kyiv-mayor-says-5106894"
+            },
+            {
+              "name": "共同通信・岐阜新聞",
+              "url": "https://www.gifu-np.co.jp/list/kyodo/%E4%B8%BB%E8%A6%81"
+            }
+          ],
+          "context": "停戦前にはエネルギーインフラなどへの攻撃が続いており、恒久和平ではない。"
+        },
+        {
+          "id": "international-002",
+          "title": "米国・キューバの緊張続く、教皇が対話を要請",
+          "summary": "米大統領は追加攻撃の可能性を残す一方、教皇レオ14世は12月30日の一般謁見で両国当局の対話を急ぐよう訴えた。",
+          "importance": 5,
+          "event_date": "2026-12-30",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/americas/trump-vows-free-cuba-he-defends-attack-summit-latin-american-allies-2026-12-30/"
+            },
+            {
+              "name": "Vatican News",
+              "url": "https://www.vaticannews.va/ja/pope/news/2026-12/udienza-generale-appello-cuba-usa-dialogo-pace-20261230.html"
+            }
+          ]
+        },
+        {
+          "id": "international-003",
+          "title": "トルコ、ロシア製防空システムの国外搬出を発表",
+          "summary": "トルコ国防省はロシア製防空システムを国外に搬出したと発表し、対米防衛協力の障害解消を目指すが搬出先は未公表。",
+          "importance": 4,
+          "event_date": "2026-12-30",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/middle-east/turkey-says-its-russian-s-400-defence-systems-have-left-country-2026-12-30/"
+            },
+            {
+              "name": "AP",
+              "url": "https://apnews.com/article/b685fdc39d6bb59ed51bd9c34d0d2cd6"
+            }
+          ]
+        },
+        {
+          "id": "international-004",
+          "title": "バングラデシュ、元首相帰国阻止後に全国治安作戦",
+          "summary": "ハシナ元首相の帰国失敗に伴う衝突を受け、政府が軍・警察などを動員する全国規模の治安作戦を開始したと報じられた。",
+          "importance": 4,
+          "event_date": "2026-12-29",
+          "sources": [
+            {
+              "name": "Reuters・Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/30/bangladesh-launches-security-crackdown-after-sheikh-hasinas-failed-return"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "technology",
+      "name": "科学・AI・技術",
+      "importance": 4,
+      "items": [
+        {
+          "id": "technology-001",
+          "title": "GMOへの不正アクセス、北朝鮮系IT労働者との関連疑い",
+          "summary": "共同通信と専門家による分析で、不審なSNSアカウントと北朝鮮系IT労働者のつながりを示す痕跡が見つかったと報じられた。",
+          "importance": 4,
+          "event_date": "2026-12-30",
+          "sources": [
+            {
+              "name": "共同通信・熊本日日新聞",
+              "url": "https://kumanichi.com/articles/2074421"
+            }
+          ],
+          "context": "攻撃主体の確定には至っていない。"
+        }
+      ]
+    },
+    {
+      "id": "health",
+      "name": "医療・公衆衛生",
+      "importance": 4,
+      "items": [
+        {
+          "id": "health-001",
+          "title": "コンゴ東部ベニに40床のエボラ治療施設",
+          "summary": "コンゴ民主共和国のベニで12月29日に新たな治療施設が稼働し、既存2施設の負担軽減を目指すと30日に報じられた。",
+          "importance": 4,
+          "event_date": "2026-12-29",
+          "sources": [
+            {
+              "name": "Radio Okapi",
+              "url": "https://www.radiookapi.net/2026/12/30/actualite/sante/un-nouveau-centre-de-traitement-ebola-de-40-lits-mis-en-service-beni"
+            },
+            {
+              "name": "コンゴ通信ACP",
+              "url": "https://acp.cd/province/beni-un-troisieme-centre-de-traitement-ebola-inaugure-pour-renforcer-la-prise-en-charge/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "environment",
+      "name": "環境・エネルギー",
+      "importance": 4,
+      "items": [
+        {
+          "id": "environment-001",
+          "title": "原油下落、米在庫500万バレル増",
+          "summary": "米原油在庫の予想外の増加を受け、ブレント原油は2.62％安の87.03ドル、WTIは3.26％安の76.36ドルとなった。",
+          "importance": 4,
+          "event_date": "2026-12-30",
+          "sources": [
+            {
+              "name": "Reuters・Euronext",
+              "url": "https://live.euronext.com/en/financial-news/oil-down-3-us-inventories-rise-prices-still-sharply-year"
+            }
+          ]
+        },
+        {
+          "id": "environment-002",
+          "title": "正月三が日、北日本から西日本で大雪・暴風警戒",
+          "summary": "気象庁は1月1日から3日ごろにかけて強い冬型の気圧配置となる見込みを示し、交通障害への警戒を呼びかけた。",
+          "importance": 4,
+          "event_date": "2026-12-30",
+          "sources": [
+            {
+              "name": "共同通信・ライブドアニュース",
+              "url": "https://news.livedoor.com/article/detail/33189035/"
+            }
+          ]
+        },
+        {
+          "id": "environment-003",
+          "title": "米カリフォルニアで暴風雨・洪水警戒、年越し行事中止",
+          "summary": "大雨や雪崩の危険を受けてロサンゼルスの主要な年越し行事が中止され、北部のスキー場でも営業停止が相次いだ。",
+          "importance": 4,
+          "event_date": "2026-12-30",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/business/environment/flash-floods-avalanches-possible-california-braces-multi-day-storm-system-2026-12-30/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "society",
+      "name": "教育・労働・人口・文化・その他社会",
+      "importance": 4,
+      "items": [
+        {
+          "id": "society-001",
+          "title": "米大学スポーツ、外国人選手の登録割合を原則20％以下にする法案",
+          "summary": "米大統領が1月4日に署名する予定と報じられた法案は、2029年から対象チームの外国人選手割合を原則20％以下とする規定を含む。",
+          "importance": 4,
+          "event_date": "2026-12-29",
+          "sources": [
+            {
+              "name": "共同通信・熊本日日新聞",
+              "url": "https://kumanichi.com/articles/2074331"
+            }
+          ],
+          "context": "30日の日本語報道を採用。署名・成立は未確認。"
+        },
+        {
+          "id": "society-002",
+          "title": "日本レコード大賞、Mrs. GREEN APPLEが史上初の4連覇",
+          "summary": "第68回日本レコード大賞で同バンドの楽曲「Brand New」が大賞となり、4年連続受賞を達成した。",
+          "importance": 2,
+          "event_date": "2026-12-30",
+          "sources": [
+            {
+              "name": "共同通信・熊本日日新聞",
+              "url": "https://www.kumanichi.com/articles/2074428"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "warnings": [
+    "年末の官公庁発表が少なく、基礎科学・国内医療・教育労働・中南米の網羅性に限界がある。",
+    "一部の海外記事の初報時刻および一次資料は未確認。期間前に発生した事案は期間中の新規報道を明示して採用。",
+    "一部の出典は日付付きニュース一覧。終了時刻は生成基準時刻。"
+  ]
+}
