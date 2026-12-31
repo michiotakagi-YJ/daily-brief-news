@@ -1,0 +1,399 @@
+{
+  "schema_version": 1,
+  "edition_date": "2027-01-01",
+  "generated_at": "2027-01-01T08:06:03+09:00",
+  "window_start": "2026-12-31T08:00:00+09:00",
+  "window_end": "2027-01-01T08:06:03+09:00",
+  "lead": "年末の国際市場は米国の対イラン軍事行動再開観測と原油高で揺れた。米国の中国車規制・銅関税、中国の金融法可決とAI法草案公表が相次いだ。国内では新成人110万人の推計、正月の大雪対策、高齢化地域の災害対応が注目される。中国のMERSについてはWHOが新たな抗体検査結果を公表し、感染経路の調査を続けている。",
+  "sections": [
+    {
+      "id": "politics",
+      "name": "国内政治・法改正・行政",
+      "importance": 3,
+      "items": [
+        {
+          "id": "politics-001",
+          "title": "高市首相、年頭所感で官民投資の推進を表明",
+          "summary": "2027年度予算案を踏まえ、日本成長戦略と地域未来戦略による官民投資を進める方針を年頭所感で示した。",
+          "importance": 3,
+          "event_date": "2027-01-01",
+          "sources": [
+            {
+              "name": "首相官邸",
+              "url": "https://www.kantei.go.jp/jp/105/statement/2027/0101nentou.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "economy",
+      "name": "国内経済・産業（海外経済含む）",
+      "importance": 5,
+      "items": [
+        {
+          "id": "economy-001",
+          "title": "中国製造業PMI、49.5で3カ月連続の縮小圏",
+          "summary": "中国国家統計局の12月調査では生産指数51.2に対し新規受注49.3と、需要の弱さが続いた。",
+          "importance": 4,
+          "event_date": "2026-12-31",
+          "sources": [
+            {
+              "name": "中国国家統計局",
+              "url": "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261231_1966220.html"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/chinas-factory-sector-extends-contraction-december-pmi-shows-2026-12-31/"
+            }
+          ]
+        },
+        {
+          "id": "economy-002",
+          "title": "米国、中国系自動車の販売禁止法に大統領が署名と報道",
+          "summary": "中国系メーカーの自動車の輸入・販売を15年間禁止する法案に米大統領が署名したと報じられた。",
+          "importance": 5,
+          "event_date": "2026-12-30",
+          "sources": [
+            {
+              "name": "時事通信",
+              "url": "https://finance.yahoo.co.jp/news/detail/50602196e43fe9adcc6121f9d0ace14997becbf5"
+            },
+            {
+              "name": "Bloomberg",
+              "url": "https://newsdig.tbs.co.jp/articles/withbloomberg/3191342?display=1"
+            }
+          ],
+          "context": "現地30日署名、31日日本時間報道。正式発表原文は未確認。"
+        },
+        {
+          "id": "economy-003",
+          "title": "米国、精製銅の輸入関税を15％に",
+          "summary": "米政府は2027年1月1日から精製銅の輸入に15％、2028年から30％の関税を課す大統領布告を発出した。",
+          "importance": 4,
+          "event_date": "2026-12-30",
+          "sources": [
+            {
+              "name": "米ホワイトハウス",
+              "url": "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.investing.com/news/forex-news/trump-signs-proclamation-imposing-15-import-duty-on-refined-copper-from-january-1-5108443"
+            }
+          ],
+          "context": "米東部時間1月1日午前0時1分（日本時間同日14時1分）から適用。"
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "name": "金融・企業",
+      "importance": 5,
+      "items": [
+        {
+          "id": "finance-001",
+          "title": "中国、金融法を可決し監督・投資家保護を強化",
+          "summary": "中国全人代常務委員会が金融分野の包括的な法律を可決し、2027年4月1日施行予定となった。",
+          "importance": 5,
+          "event_date": "2026-12-31",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.investing.com/news/economy-news/china-passes-financial-sector-law-to-tighten-oversight-protect-investors-5108506"
+            }
+          ],
+          "context": "越境金融活動や無許可の金融商品提供への監督も強化する。"
+        },
+        {
+          "id": "finance-002",
+          "title": "米国株、年末に4日続落",
+          "summary": "原油高やインフレ懸念が重なり、米国株式市場は2026年最後の取引を下落で終えた。",
+          "importance": 4,
+          "event_date": "2026-12-31",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/business/wall-st-set-weakest-year-since-2022-ai-jitters-rate-hikes-dent-appetite-2026-12-31/"
+            },
+            {
+              "name": "Reuters・Euronext",
+              "url": "https://live.euronext.com/en/financial-news/oil-and-copper-jump-trump-imposes-tariffs-us-stocks-pull-back"
+            }
+          ]
+        },
+        {
+          "id": "finance-003",
+          "title": "台湾株、年間34.08％上昇",
+          "summary": "台湾加権指数の年末終値は38835.27となり、AI関連半導体株を中心に年間34.08％上昇した。",
+          "importance": 4,
+          "event_date": "2026-12-31",
+          "sources": [
+            {
+              "name": "共同通信・OANDA",
+              "url": "https://www.oanda.jp/lab-education/market_news/kn_2026123101000606/"
+            },
+            {
+              "name": "台湾中央通信社",
+              "url": "https://www.cna.com.tw/news/afe/202612310139.aspx"
+            }
+          ],
+          "context": "当日単独では0.62％下落した。"
+        }
+      ]
+    },
+    {
+      "id": "realestate",
+      "name": "不動産・住宅・建設",
+      "importance": 4,
+      "items": [
+        {
+          "id": "realestate-001",
+          "title": "米30年固定住宅ローン金利、7.25％で越年",
+          "summary": "フレディマックの週次金利を引用した報道によると、平均30年固定金利が前週7.21％から7.25％へ上昇し、前年末の6.15％を上回った。",
+          "importance": 4,
+          "event_date": "2026-12-31",
+          "sources": [
+            {
+              "name": "Realtor.com",
+              "url": "https://www.realtor.com/research/freddie-mac-mortgage-rates-december-31-2026/"
+            },
+            {
+              "name": "MarketWatch",
+              "url": "https://www.marketwatch.com/story/mortgage-rates-stuck-above-7-cap-a-tough-year-for-home-buyers-2027-might-not-be-much-better-a3e0258a"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "international",
+      "name": "外交・国際情勢",
+      "importance": 5,
+      "items": [
+        {
+          "id": "international-001",
+          "title": "米国、対イラン攻撃再開を検討、イランは反発",
+          "summary": "米政権が対イラン軍事行動の再開を検討する中、イラン側は新たな攻撃に対抗する姿勢を示した。",
+          "importance": 5,
+          "event_date": "2026-12-31",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/middle-east/iran-says-new-us-attack-would-threaten-whole-region-2026-12-31/"
+            }
+          ],
+          "context": "攻撃再開の決定は確認されていない。"
+        },
+        {
+          "id": "international-002",
+          "title": "米情報当局、キューバの対米ミサイル開発を確認せずと報道",
+          "summary": "米情報当局の評価はキューバが米本土を攻撃可能なミサイルを開発しているとの大統領の主張を裏付けていないとReutersが関係者の話として報じた。",
+          "importance": 5,
+          "event_date": "2026-12-31",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/business/aerospace-defense/us-intelligence-has-not-found-that-cuba-is-developing-missiles-cited-by-trump-2026-12-31/"
+            }
+          ],
+          "context": "情報評価の全容は非公開であり、開発が存在しないと確定したわけではない。"
+        },
+        {
+          "id": "international-003",
+          "title": "国連レバノン暫定軍、任務終了し撤収へ",
+          "summary": "国連はUNIFILの任務が12月31日に終了し、今後1年以内の撤収を進めると発表した。",
+          "importance": 4,
+          "event_date": "2026-12-31",
+          "sources": [
+            {
+              "name": "国連PKO",
+              "url": "https://peacekeeping.un.org/en/news/statement-attributable-to-the-spokesperson-for-the-secretary-general-on-the-conclusion-of-unifils-mandate"
+            }
+          ]
+        },
+        {
+          "id": "international-004",
+          "title": "国連、2027年通常予算33.9億ドルを採択",
+          "summary": "国連総会は財政制約と組織改革を背景に縮小した2027年予算を採択した。",
+          "importance": 4,
+          "event_date": "2026-12-30",
+          "sources": [
+            {
+              "name": "国連",
+              "url": "https://www.un.org/en/general-assembly-adopts-trimmed-339-billion-budget-2027"
+            }
+          ],
+          "context": "国連の31日公表。"
+        },
+        {
+          "id": "international-005",
+          "title": "ロシア・ウクライナ、捕虜交換計画を完了",
+          "summary": "両国は31日に計700人を引き渡し、12月15日以降の交換人数が計3404人に達したと報じられた。",
+          "importance": 4,
+          "event_date": "2026-12-31",
+          "sources": [
+            {
+              "name": "共同通信",
+              "url": "https://kumanichi.com/articles/2074657"
+            }
+          ]
+        },
+        {
+          "id": "international-006",
+          "title": "東シナ海、日中共同開発区域近くで中国が試掘と報道",
+          "summary": "衛星データの分析により、2026年2月に共同開発区域から約2キロの地点でガス燃焼とみられる熱源が検出されたと共同通信が報じた。",
+          "importance": 4,
+          "event_date": "2026-02-16",
+          "sources": [
+            {
+              "name": "共同通信",
+              "url": "https://kumanichi.com/articles/2074618"
+            }
+          ],
+          "context": "12月31日新規報道。試掘の状況は衛星データに基づく分析。"
+        }
+      ]
+    },
+    {
+      "id": "science",
+      "name": "科学・AI・技術",
+      "importance": 5,
+      "items": [
+        {
+          "id": "science-001",
+          "title": "中国、包括的AI法の草案全文を公表",
+          "summary": "中国全人代がAIの発展促進とリスク管理に関する81条の草案を公表し、2027年1月29日まで意見を募集する。",
+          "importance": 5,
+          "event_date": "2026-12-31",
+          "sources": [
+            {
+              "name": "共同通信",
+              "url": "https://kumanichi.com/articles/2074656"
+            }
+          ],
+          "context": "審議中の草案であり成立済みではない。"
+        }
+      ]
+    },
+    {
+      "id": "health",
+      "name": "医療・公衆衛生",
+      "importance": 4,
+      "items": [
+        {
+          "id": "health-001",
+          "title": "中国のMERS、無症状の同居家族で抗体陽性",
+          "summary": "WHOはウルムチの確定患者3人のうち1人の同居家族で中和抗体陽性が判明し、追加感染や人から人への感染の可能性を調査中と発表した。",
+          "importance": 4,
+          "event_date": "2026-12-31",
+          "sources": [
+            {
+              "name": "WHO",
+              "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON639"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/who-says-household-contact-mers-patient-china-tests-positive-2026-12-31/"
+            }
+          ],
+          "context": "確定症例は3人のままで、経過観察を終えた331人から二次感染は確認されていない。"
+        }
+      ]
+    },
+    {
+      "id": "environment",
+      "name": "環境・エネルギー・災害",
+      "importance": 5,
+      "items": [
+        {
+          "id": "environment-001",
+          "title": "原油価格急騰、対イラン軍事行動再開への懸念",
+          "summary": "米国の対イラン攻撃再開観測などを背景に12月31日の原油相場が約7％上昇した。",
+          "importance": 5,
+          "event_date": "2026-12-31",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/business/energy/oil-prices-rise-more-than-2-after-fresh-houthi-strikes-riyadh-2026-12-31/"
+            }
+          ]
+        },
+        {
+          "id": "environment-002",
+          "title": "正月の大雪に備え政府が情報連絡室、JR西は計画運休",
+          "summary": "政府は31日に官邸危機管理センターに情報連絡室を設置し、JR西日本は元日の日本海側を中心とする計画運休を発表した。",
+          "importance": 4,
+          "event_date": "2026-12-31",
+          "sources": [
+            {
+              "name": "FNN",
+              "url": "https://www.fnn.jp/articles/-/1181258"
+            },
+            {
+              "name": "共同通信",
+              "url": "https://www.kumanichi.com/articles/2074594"
+            }
+          ]
+        },
+        {
+          "id": "environment-003",
+          "title": "インド側カシミールの雪崩、少なくとも65人死亡と当局",
+          "summary": "大雪で孤立した村で数日前に発生した雪崩について31日に被害が判明し、救助と行方不明者の捜索が続く。",
+          "importance": 4,
+          "event_date": "2026-12-31",
+          "sources": [
+            {
+              "name": "Reuters・ニューズウィーク",
+              "url": "https://www.newsweekjapan.jp/articles/-/344817"
+            },
+            {
+              "name": "TBS",
+              "url": "https://newsdig.tbs.co.jp/articles/withbloomberg/3191529?display=1"
+            }
+          ],
+          "context": "発生は28～29日ごろとみられ、31日は被害判明日。"
+        }
+      ]
+    },
+    {
+      "id": "society",
+      "name": "教育・労働・人口・文化・その他社会",
+      "importance": 4,
+      "items": [
+        {
+          "id": "society-001",
+          "title": "18歳の新成人、2027年元日時点で110万人",
+          "summary": "総務省は新成人人口を前年より1万人多い110万人と推計した。",
+          "importance": 4,
+          "event_date": "2026-12-31",
+          "sources": [
+            {
+              "name": "総務省統計局",
+              "url": "https://www.stat.go.jp/data/jinsui/topics/topi1500.html"
+            }
+          ]
+        },
+        {
+          "id": "society-002",
+          "title": "南海トラフ防災指定地域、83市町村で2030年に高齢者が半数以上へ",
+          "summary": "共同通信の集計によると指定723市町村のうち83市町村で2030年の高齢化率が50％以上となる見通しで、避難支援の人材確保が課題となる。",
+          "importance": 4,
+          "event_date": "2026-12-31",
+          "sources": [
+            {
+              "name": "共同通信",
+              "url": "https://www.kumanichi.com/articles/2074619"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "warnings": [
+    "国内の独立した不動産・企業・医療、基礎科学、教育・労働・文化、アフリカ・中南米の網羅性に制約。",
+    "一部の海外報道は正確な初報時刻を確認できず、現地日付と日本時間の報道日を区別した。",
+    "既発事案は対象期間の新規公表・報道を採用し、発生日が特定できない場合は判明日を明記した。",
+    "米中国車禁止法、中国金融法の法令原文は未確認。米住宅ローン金利は公表値を引用した報道を使用。"
+  ]
+}
