@@ -1,0 +1,433 @@
+{
+  "schema_version": 1,
+  "edition_date": "2027-01-02",
+  "generated_at": "2027-01-02T08:00:26+09:00",
+  "window_start": "2027-01-01T08:00:00+09:00",
+  "window_end": "2027-01-02T08:00:26+09:00",
+  "lead": "元日の国内では郵便料金の再値上げ方針や年賀郵便の急減、能登半島地震から3年を迎えた被災地の住宅再建が注目された。海外では米国のカナダ車関税引き上げ、中国の対抗措置、ウクライナ停戦の実効性やイラン情勢が焦点。AIではニューヨーク州の安全法施行、Anthropicの個人情報管理見直しが報じられ、英国では世代別たばこ販売禁止が始まった。",
+  "sections": [
+    {
+      "id": "economy",
+      "name": "国内経済・産業",
+      "importance": 5,
+      "items": [
+        {
+          "id": "economy-001",
+          "title": "郵便はがき120円・手紙140円に値上げ方針",
+          "summary": "日本郵便が10月をめどに通常はがきを85円から120円、定形郵便を110円から140円に引き上げる方針と報じられた。",
+          "importance": 4,
+          "event_date": "2027-01-01",
+          "sources": [
+            {
+              "name": "共同通信",
+              "url": "https://kumanichi.com/articles/2074706"
+            }
+          ],
+          "context": "年賀はがきとレターパックは据え置く方針。正式発表・認可は未確認。"
+        },
+        {
+          "id": "economy-002",
+          "title": "元日の年賀郵便、初の3億通割れ",
+          "summary": "日本郵便の速報値では全国2億8843万通で前年比20.6％減となり、紙の年始挨拶の縮小が続いた。",
+          "importance": 4,
+          "event_date": "2027-01-01",
+          "sources": [
+            {
+              "name": "日本郵便東北支社",
+              "url": "https://files.japanpost.jp/assets/34d9d11432734cfaa759e78fe395b688/42de46d889984cae867ea2271e2bc87b/20270101_03_01.pdf#page=1"
+            },
+            {
+              "name": "coki",
+              "url": "https://coki.jp/article/column/105327/"
+            }
+          ]
+        },
+        {
+          "id": "economy-003",
+          "title": "米国、カナダ製乗用車などの関税を35％へ",
+          "summary": "米政府はカナダ製乗用車・主要部品への関税を25％から35％に引き上げる方針を示し、北米自動車供給網への影響が懸念される。",
+          "importance": 5,
+          "event_date": "2026-12-31",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/us-raises-tariff-canadian-passenger-vehicles-35-25-2026-12-31/"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2027/1/1/us-raises-tariffs-on-canadian-autos-from-25-to-35-percent"
+            }
+          ],
+          "context": "USMCAの優遇条件を満たす製品では非米国産部分が課税対象となる。発動日は未確認。"
+        },
+        {
+          "id": "economy-004",
+          "title": "中国、米国の中国車販売禁止法に対抗措置を予告",
+          "summary": "中国商務省は中国系自動車を米市場から排除する法律に反発し、対抗措置を後日公表するとした。",
+          "importance": 5,
+          "event_date": "2027-01-01",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/china/china-vows-countermeasures-over-us-law-banning-chinese-cars-2027-01-01/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "name": "金融・企業",
+      "importance": 4,
+      "items": [
+        {
+          "id": "finance-001",
+          "title": "政府系投資家の対米投資減少、AI・アジアへの投資増",
+          "summary": "Global SWFの年次報告によると2026年の対米投資は1070億ドルと前年1320億ドルから減少し、技術分野への投資は623億ドルに増えた。",
+          "importance": 4,
+          "event_date": "2027-01-01",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/china/sovereign-funds-cut-us-investments-asia-ai-attract-more-capital-2027-01-01/"
+            }
+          ],
+          "context": "政府系ファンドの運用資産は初めて17兆ドルを超えたと報告された。"
+        },
+        {
+          "id": "finance-002",
+          "title": "レーカーズ買収契約、125億ドルと報道",
+          "summary": "ジョシュア・クシュナー氏らが米プロバスケットボールのレーカーズを125億ドルで買収する契約を締結したと報じられ、NBA理事会の承認が今後必要となる。",
+          "importance": 4,
+          "event_date": "2026-12-31",
+          "sources": [
+            {
+              "name": "共同通信",
+              "url": "https://news.livedoor.com/article/detail/33198944/?from_page=internal"
+            }
+          ]
+        },
+        {
+          "id": "finance-003",
+          "title": "Binance Wallet、外部サービスのセキュリティ事故で一部停止",
+          "summary": "外部提供元Relay Protocolの事故を受け、Binance Walletは同社経由のブロックチェーン間資産移動サービスを停止した。",
+          "importance": 3,
+          "event_date": "2027-01-01",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/business/finance/binance-wallet-suspends-crypto-relay-services-after-security-incident-2027-01-01/"
+            },
+            {
+              "name": "Reuters・Euronext",
+              "url": "https://live.euronext.com/en/financial-news/binance-wallet-suspends-crypto-relay-services-after-security-incident"
+            }
+          ],
+          "context": "Binanceは自社の当該サービス利用者の損失を確認していないと説明。復旧時期は未定。"
+        }
+      ]
+    },
+    {
+      "id": "realestate",
+      "name": "不動産・住宅・建設",
+      "importance": 4,
+      "items": [
+        {
+          "id": "realestate-001",
+          "title": "能登半島地震から3年、なお1万2000人余りが仮住まい",
+          "summary": "被災地で追悼が行われ、奥能登4市町の人口は地震前より2割以上減少し、住宅と生業の再建が課題となっている。",
+          "importance": 4,
+          "event_date": "2027-01-01",
+          "sources": [
+            {
+              "name": "MRO北陸放送",
+              "url": "https://news.livedoor.com/article/detail/33199749/"
+            },
+            {
+              "name": "共同通信",
+              "url": "https://www.nikkansports.com/m/general/news/202701010000444_m.html"
+            }
+          ],
+          "context": "高市首相は近く被災地を訪問する意向を示した。"
+        }
+      ]
+    },
+    {
+      "id": "international",
+      "name": "外交・国際情勢",
+      "importance": 5,
+      "items": [
+        {
+          "id": "international-001",
+          "title": "ロシア・ウクライナ、年末年始停戦を巡り双方が違反を主張",
+          "summary": "両国は一時停戦中の違反が数千件に上ると互いに主張しており、停戦の実効性に疑問が残る。",
+          "importance": 5,
+          "event_date": "2027-01-01",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/europe/russia-kills-six-violation-ceasefire-ukraine-says-2027-01-01/"
+            }
+          ],
+          "context": "双方の主張は独立して確認されたものではない。"
+        },
+        {
+          "id": "international-002",
+          "title": "台湾総統、現状維持と対話を訴え、EUも一方的変更に反対",
+          "summary": "台湾の頼清徳総統が新年演説で中国との関係に言及し、EUも台湾海峡の現状を一方的に変更することに反対すると表明した。",
+          "importance": 5,
+          "event_date": "2027-01-01",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/china/taiwan-president-says-taiwan-is-taiwan-china-is-china-after-trump-remark-2027-01-01/"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/china/eu-opposes-any-unilateral-change-across-taiwan-strait-spokesperson-says-2027-01-01/"
+            }
+          ]
+        },
+        {
+          "id": "international-003",
+          "title": "イラン、周辺国との緊張緩和協議を準備",
+          "summary": "米国による攻撃再開の可能性が残る中、イランは新たな攻撃への対抗姿勢を示しつつ周辺国との協議を準備している。",
+          "importance": 5,
+          "event_date": "2027-01-01",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/europe/iran-renews-threats-hit-global-economy-if-us-strikes-again-2027-01-01/"
+            },
+            {
+              "name": "Reuters・Arab News",
+              "url": "https://www.arabnews.pk/middle-east/donald-trump-says-iran-strikes-not-imminent-as-tehran-seeks-regional-talks-3011635"
+            }
+          ],
+          "context": "米大統領は攻撃が差し迫っているわけではないと述べた。"
+        },
+        {
+          "id": "international-004",
+          "title": "米情報当局、キューバの無人機開発に中国の関与と分析",
+          "summary": "公開された米情報評価はキューバが中国に大きく依存して無人機開発を進めているとしたが、米国への攻撃準備を認定したものではない。",
+          "importance": 4,
+          "event_date": "2027-01-01",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/china/cuba-nicaragua-depending-china-drone-systems-us-intelligence-says-2027-01-01/"
+            }
+          ],
+          "context": "キューバは防衛目的と説明し、中国も第三国を標的とする協力ではないとしている。"
+        },
+        {
+          "id": "international-005",
+          "title": "北朝鮮、国防技術へのロシア支援を否定",
+          "summary": "金正恩氏は国防技術の独自開発を主張し、ロシアからの技術支援を受けているとの見方を否定したと北朝鮮メディアが報じた。",
+          "importance": 4,
+          "event_date": "2026-12-30",
+          "sources": [
+            {
+              "name": "共同通信",
+              "url": "https://kumanichi.com/articles/2074692"
+            }
+          ],
+          "context": "報道は1月1日。主張の真偽は独立確認できていない。"
+        },
+        {
+          "id": "international-006",
+          "title": "ガザでイスラエルの攻撃、死者が発生",
+          "summary": "ガザでイスラエル軍の攻撃による死者が出たと現地保健当局が発表し、住民の安全確保が引き続き課題となっている。",
+          "importance": 4,
+          "event_date": "2027-01-01",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/middle-east/israeli-strikes-kill-nine-gaza-palestinian-health-officials-say-2027-01-01/"
+            }
+          ]
+        },
+        {
+          "id": "international-007",
+          "title": "コロンビア、武装組織への軍事作戦を実施",
+          "summary": "コロンビア大統領は北部で武装組織を対象とする軍事作戦を実施し、多数の死者が出たとの暫定評価を公表した。",
+          "importance": 4,
+          "event_date": "2027-01-01",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/americas/least-29-members-colombia-armed-group-killed-bombing-president-says-2027-01-01/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "technology",
+      "name": "科学・AI・技術",
+      "importance": 5,
+      "items": [
+        {
+          "id": "technology-001",
+          "title": "NY州AI安全法施行、重大事故の72時間以内報告を義務化",
+          "summary": "米ニューヨーク州で先端AI開発企業に重大な安全上の事故の迅速報告やモデル公開時の透明性報告を求める法律が施行された。",
+          "importance": 5,
+          "event_date": "2027-01-01",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/legal/litigation/new-yorks-ai-safety-law-takes-effect-requiring-developers-report-critical-2027-01-01/"
+            }
+          ],
+          "context": "大規模開発企業には安全管理体制の公表、定期的なリスク評価、登録なども要求される。"
+        },
+        {
+          "id": "technology-002",
+          "title": "Anthropic、個人情報の取り扱いと委託先を監査へ",
+          "summary": "Claudeのチャットなどのタイトルと一部の位置情報が不正防止業務の委託先に渡った問題を受け、Anthropicがデータ収集・委託先管理を見直す。",
+          "importance": 4,
+          "event_date": "2027-01-01",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/business/anthropic-audit-data-practices-vendor-ties-after-privacy-incidents-2027-01-01/"
+            },
+            {
+              "name": "Reuters・Dawn",
+              "url": "https://www.dawn.com/news/2055235"
+            }
+          ],
+          "context": "同社によれば会話全文は共有されていない。対象データの削除を進めるとしている。"
+        },
+        {
+          "id": "technology-003",
+          "title": "米次期下院議長、先端AI開発の一時停止を提唱",
+          "summary": "ジェフリーズ氏は安全性を確保できるまで先端AIの開発を一時停止するよう求めたとFTが報じた。",
+          "importance": 4,
+          "event_date": "2027-01-01",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/legal/litigation/incoming-us-house-speaker-jeffries-urges-ai-pause-ft-reports-2027-01-01/"
+            }
+          ],
+          "context": "政治家の提案であり、法的な開発停止が決まったわけではない。"
+        }
+      ]
+    },
+    {
+      "id": "health",
+      "name": "医療・公衆衛生",
+      "importance": 5,
+      "items": [
+        {
+          "id": "health-001",
+          "title": "英国、2009年以降生まれへのたばこ販売禁止を施行",
+          "summary": "英国は2009年1月1日以降に生まれた人へのたばこ販売を禁止し、世代単位で喫煙開始を抑える制度を導入した。",
+          "importance": 5,
+          "event_date": "2027-01-01",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/britain-becomes-first-europe-enforce-generational-tobacco-sales-ban-2027-01-01/"
+            },
+            {
+              "name": "Reuters・Arab News",
+              "url": "https://www.arabnews.com/world/britain-becomes-first-in-europe-to-enforce-generational-tobacco-sales-ban-3018486"
+            }
+          ],
+          "context": "喫煙行為自体を禁止するものではない。小売業者の年齢確認と違法流通への対応が課題。"
+        }
+      ]
+    },
+    {
+      "id": "environment",
+      "name": "環境・エネルギー・災害",
+      "importance": 4,
+      "items": [
+        {
+          "id": "environment-001",
+          "title": "日本列島、3日にかけ警報級大雪・暴風に警戒",
+          "summary": "気象庁は北日本・東日本の大雪や広域の暴風による交通障害への警戒を呼びかけた。",
+          "importance": 4,
+          "event_date": "2027-01-01",
+          "sources": [
+            {
+              "name": "共同通信",
+              "url": "https://news.livedoor.com/article/detail/33198765/"
+            }
+          ]
+        },
+        {
+          "id": "environment-002",
+          "title": "フランスで暴風雨、約40万世帯が停電",
+          "summary": "暴風雨エリックによりフランス北部を中心に停電が広がり、鉄道や航空便にも影響が出た。",
+          "importance": 4,
+          "event_date": "2027-01-01",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/business/environment/storm-eric-cuts-power-hundreds-thousands-france-disrupts-transport-2027-01-01/"
+            }
+          ]
+        },
+        {
+          "id": "environment-003",
+          "title": "米カリフォルニア、暴風雨で約4万9000世帯停電",
+          "summary": "強い雨と竜巻により停電や道路障害が発生し、当局は洪水・土砂災害への警戒を呼びかけた。",
+          "importance": 4,
+          "event_date": "2027-01-01",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/business/environment/prolonged-winter-storm-drenches-california-new-years-day-2027-01-01/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "society",
+      "name": "教育・労働・人口・文化・その他社会",
+      "importance": 3,
+      "items": [
+        {
+          "id": "society-001",
+          "title": "元日の住宅火災、横浜・長野・福島で7人死亡",
+          "summary": "元日未明から朝にかけて3地域で住宅火災が相次ぎ、横浜で3人、長野と福島で各2人の死亡が確認されたと報じられた。",
+          "importance": 3,
+          "event_date": "2027-01-01",
+          "sources": [
+            {
+              "name": "朝日新聞",
+              "url": "https://smart.asahi.com/v/article/ASW1112M7W11UTIL001M.php"
+            },
+            {
+              "name": "テレビ神奈川",
+              "url": "https://www.tvk-yokohama.com/tvknews-archive/2027/01/01/20934.php"
+            }
+          ]
+        },
+        {
+          "id": "society-002",
+          "title": "ニューイヤー駅伝会場周辺の強風で6人負傷",
+          "summary": "群馬県は前橋市の会場周辺で看板などが飛散し、16時時点で6人が負傷したと発表した。",
+          "importance": 3,
+          "event_date": "2027-01-01",
+          "sources": [
+            {
+              "name": "群馬県",
+              "url": "https://www.pref.gunma.jp/site/houdou/788921.html"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "warnings": [
+    "国内政治・法改正・行政は独立した重要な新規記事を十分に確認できず掲載なし。教育・労働、基礎科学、国内医療、アフリカの網羅性に限界がある。",
+    "海外報道の一部は厳密な初報時刻未確認。現地日付または報道日を採用した記事がある。",
+    "日本郵便の公式PDFは抽出テキストを確認したがページ画像取得はエラー。米英の法令原文は未照合。",
+    "分野の重要度は掲載記事の最高値。生成時刻は確認した調査基準時刻。"
+  ]
+}
